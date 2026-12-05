@@ -1,0 +1,11 @@
+id	name_en	name_pt	name_zh	name_es	name_fr	name_de	name_hi	name_ar	name_ru	name_he	endonym	bcp47	dir	script	roman	enabled	order	color	color2	tile	scale
+en	English	Inglês	英语	Inglés	Anglais	Englisch	अंग्रेज़ी	الإنجليزية	Английский	אנגלית	English	en-US	ltr	Latn		yes	1	#2563EB	#7C3AED	EN	1
+zh	Mandarin Chinese	Chinês (mandarim)	中文（普通话）	Chino mandarín	Chinois mandarin	Mandarin-Chinesisch	मंदारिन चीनी	الصينية الماندرينية	Китайский (путунхуа)	סינית מנדרינית	中文	zh-CN	ltr	Hans	pinyin	yes	2	#DC2626	#F59E0B	中	1.22
+pt	Portuguese	Português	葡萄牙语	Portugués	Portugais	Portugiesisch	पुर्तगाली	البرتغالية	Португальский	פורטוגזית	Português	pt-BR	ltr	Latn		yes	3	#059669	#84CC16	PT	1
+hi	Hindi	Híndi	印地语	Hindi	Hindi	Hindi	हिन्दी	الهندية	Хинди	הינדי	हिन्दी	hi-IN	ltr	Deva	IAST	yes	4	#EA580C	#16A34A	हि	1.18
+es	Spanish	Espanhol	西班牙语	Español	Espagnol	Spanisch	स्पेनिश	الإسبانية	Испанский	ספרדית	Español	es-ES	ltr	Latn		yes	5	#DC2626	#FACC15	ES	1
+fr	French	Francês	法语	Francés	Français	Französisch	फ़्रेंच	الفرنسية	Французский	צרפתית	Français	fr-FR	ltr	Latn		yes	6	#1D4ED8	#E11D48	FR	1
+ar	Arabic	Árabe	阿拉伯语	Árabe	Arabe	Arabisch	अरबी	العربية	Арабский	ערבית	العربية	ar-SA	rtl	Arab	translit	yes	7	#15803D	#0F766E	ع	1.2
+de	German	Alemão	德语	Alemán	Allemand	Deutsch	जर्मन	الألمانية	Немецкий	גרמנית	Deutsch	de-DE	ltr	Latn		yes	8	#1F2937	#F59E0B	DE	1
+ru	Russian	Russo	俄语	Ruso	Russe	Russisch	रूसी	الروسية	Русский	רוסית	Русский	ru-RU	ltr	Cyrl	translit	yes	9	#1E40AF	#DC2626	РУ	1.05
+he	Hebrew	Hebraico	希伯来语	Hebreo	Hébreu	Hebräisch	हिब्रू	العبرية	Иврит	עברית	עברית	he-IL	rtl	Hebr	translit	yes	10	#1D4ED8	#38BDF8	עב	1.15

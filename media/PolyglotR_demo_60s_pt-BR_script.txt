@@ -1,0 +1,12 @@
+PolyglotR demo film, Brazilian Portuguese: voice-over script (Kokoro-82M pf_dora, Brazilian Portuguese (synthetic, offline))
+
+[01.00-05.06]  Aprender um idioma deveria parecer um jogo, e funcionar como um método.
+[05.66-12.40]  O PolyglotR ensina inglês, mandarim e português a partir da língua que você já fala, com a interface em dez idiomas.
+[12.95-18.51]  Conte o que você quer fazer (viajar, trabalhar, ver filmes) e a sua trilha põe primeiro o que importa.
+[19.01-24.95]  Lições curtas misturam palavras novas, escuta, frases e fala, e mostram a regra quando você erra.
+[25.39-28.12]  Deixe a voz mais lenta, ou tire o som, com um toque.
+[28.62-34.10]  Cada palavra vira um cartão, e a repetição espaçada o traz de volta pouco antes de você esquecer.
+[34.60-41.66]  No mandarim, o treinador de tons desenha a altura da sua voz sobre cada tom, e cada palavra do HSK 1 e 2 é acompanhada.
+[42.16-47.46]  O progresso mostra o que você praticou, e um teste adaptativo mede onde você realmente está.
+[47.96-52.92]  Instale no celular e ele funciona sem internet, ou rode no Shiny para uma turma inteira.
+[53.72-55.92]  PolyglotR. Línguas, aprendidas.

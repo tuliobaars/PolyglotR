@@ -1,0 +1,51 @@
+id	order	level	icon	color	color2	title_en	title_pt	title_zh	title_es	title_fr	title_de	title_hi	title_ar	title_ru	title_he	kind	objective
+greetings	1	A1	hand	#2563EB	#7C3AED	Greetings	Cumprimentos	问候	Saludos	Salutations	Begrüßungen	अभिवादन	التحيات	Приветствия	ברכות	path	
+numbers	2	A1	hash	#0EA5E9	#2563EB	Numbers	Números	数字	Números	Nombres	Zahlen	संख्याएँ	الأرقام	Числа	מספרים	path	
+questions	3	A1	question	#8B5CF6	#0EA5E9	Questions	Perguntas	提问	Preguntas	Questions	Fragen	प्रश्न	الأسئلة	Вопросы	שאלות	path	
+family	4	A1	users	#EC4899	#F97316	Family and people	Família e pessoas	家人和人物	Familia y personas	Famille et personnes	Familie und Menschen	परिवार और लोग	العائلة والناس	Семья и люди	משפחה ואנשים	path	
+food	5	A1	apple	#F97316	#F59E0B	Food and drink	Comida e bebida	食物和饮料	Comida y bebida	Nourriture et boissons	Essen und Trinken	खाना और पेय	الطعام والشراب	Еда и напитки	אוכל ושתייה	path	
+home	6	A1	home	#10B981	#059669	Home and things	Casa e objetos	家和物品	Casa y objetos	Maison et objets	Zuhause und Dinge	घर और चीज़ें	المنزل والأشياء	Дом и вещи	בית וחפצים	path	
+time	7	A1	clock	#6366F1	#0EA5E9	Time and days	Horas e dias	时间和日期	Horas y días	Heures et jours	Uhrzeit und Tage	समय और दिन	الوقت والأيام	Время и дни	שעות וימים	path	
+describe	8	A1	palette	#A855F7	#EC4899	Colors and descriptions	Cores e descrições	颜色和描述	Colores y descripciones	Couleurs et descriptions	Farben und Beschreibungen	रंग और वर्णन	الألوان والأوصاف	Цвета и описания	צבעים ותיאורים	path	
+actions	9	A1	run	#F43F5E	#F97316	Everyday actions	Ações do dia a dia	日常动作	Acciones cotidianas	Actions du quotidien	Alltägliche Tätigkeiten	रोज़ के काम	أفعال يومية	Повседневные действия	פעולות יומיומיות	path	
+city	10	A1	building	#0EA5E9	#10B981	City and travel	Cidade e viagem	城市和出行	Ciudad y viajes	Ville et voyage	Stadt und Reisen	शहर और यात्रा	المدينة والسفر	Город и поездки	עיר וטיולים	path	
+moves	11	A1	car	#14B8A6	#0EA5E9	Getting around	Indo e vindo	交通和方向	Desplazarse	Se déplacer	Unterwegs	आना-जाना	التنقّل	Передвижение	להתנייד	path	
+body	12	A1	pulse	#EF4444	#EC4899	Body and health	Corpo e saúde	身体和健康	Cuerpo y salud	Corps et santé	Körper und Gesundheit	शरीर और स्वास्थ्य	الجسم والصحة	Тело и здоровье	גוף ובריאות	path	
+clothes	13	A1	shirt	#DB2777	#F472B6	Clothes	Roupas	衣服	Ropa	Vêtements	Kleidung	कपड़े	الملابس	Одежда	בגדים	path	
+routine	14	A1	alarm	#0891B2	#22D3EE	Daily routine	Rotina diária	日常作息	Rutina diaria	Routine quotidienne	Tagesablauf	दिनचर्या	الروتين اليومي	Распорядок дня	שגרה יומית	path	
+jobs	15	A1	badge	#4F46E5	#818CF8	Jobs	Profissões	职业	Profesiones	Métiers	Berufe	पेशे	المهن	Профессии	מקצועות	path	
+weather	16	A2	cloudsun	#38BDF8	#6366F1	Weather and seasons	Clima e estações	天气和季节	Tiempo y estaciones	Météo et saisons	Wetter und Jahreszeiten	मौसम और ऋतुएँ	الطقس والفصول	Погода и времена года	מזג אוויר ועונות	path	
+office	17	A2	briefcase	#64748B	#2563EB	Work and school	Trabalho e escola	工作和学习	Trabajo y escuela	Travail et école	Arbeit und Schule	काम और स्कूल	العمل والمدرسة	Работа и учёба	עבודה ובית ספר	path	
+shopping	18	A2	bag	#F59E0B	#EF4444	Shopping and money	Compras e dinheiro	购物和钱	Compras y dinero	Achats et argent	Einkaufen und Geld	ख़रीदारी और पैसा	التسوّق والمال	Покупки и деньги	קניות וכסף	path	
+leisure	19	A2	music	#22C55E	#0EA5E9	Free time	Tempo livre	休闲时光	Tiempo libre	Loisirs	Freizeit	ख़ाली समय	وقت الفراغ	Досуг	פנאי	path	
+feelings	20	A2	smile	#F472B6	#A855F7	Feelings	Sentimentos	感受	Sentimientos	Sentiments	Gefühle	भावनाएँ	المشاعر	Чувства	רגשות	path	
+nature	21	A2	leaf	#16A34A	#84CC16	Nature and animals	Natureza e animais	自然和动物	Naturaleza y animales	Nature et animaux	Natur und Tiere	प्रकृति और जानवर	الطبيعة والحيوانات	Природа и животные	טבע ובעלי חיים	path	
+trips	22	A2	plane	#0284C7	#38BDF8	Trips and holidays	Viagens e férias	旅行和假期	Viajes y vacaciones	Voyages et vacances	Reisen und Urlaub	यात्रा और छुट्टियाँ	الرحلات والعطلات	Поездки и отпуск	טיולים וחופשות	path	
+dining	23	A2	utensils	#EA580C	#FB923C	At the restaurant	No restaurante	在餐厅	En el restaurante	Au restaurant	Im Restaurant	रेस्तराँ में	في المطعم	В ресторане	במסעדה	path	
+wellbeing	24	A2	pill	#DC2626	#F87171	Health and well-being	Saúde e bem-estar	健康	Salud y bienestar	Santé et bien-être	Gesundheit und Wohlbefinden	स्वास्थ्य और तंदुरुस्ती	الصحة والعافية	Здоровье и самочувствие	בריאות ורווחה	path	
+chores	25	A2	broom	#65A30D	#A3E635	Housework	Tarefas de casa	家务	Tareas de casa	Tâches ménagères	Hausarbeit	घर के काम	الأعمال المنزلية	Домашние дела	עבודות בית	path	
+sports	26	A2	ball	#16A34A	#4ADE80	Sports and fitness	Esportes e exercício	运动和健身	Deportes y ejercicio	Sport et forme	Sport und Fitness	खेल और कसरत	الرياضة واللياقة	Спорт и фитнес	ספורט וכושר	path	
+memories	27	A2	hourglass	#9333EA	#C084FC	Memories and the past	Lembranças e passado	回忆和过去	Recuerdos y pasado	Souvenirs et passé	Erinnerungen und Vergangenheit	यादें और अतीत	الذكريات والماضي	Воспоминания и прошлое	זיכרונות ועבר	path	
+society	28	B1	newspaper	#475569	#0F766E	Society and news	Sociedade e notícias	社会和新闻	Sociedad y noticias	Société et actualité	Gesellschaft und Nachrichten	समाज और समाचार	المجتمع والأخبار	Общество и новости	חברה וחדשות	path	
+tech	29	B1	laptop	#7C3AED	#2563EB	Technology	Tecnologia	科技	Tecnología	Technologie	Technik	तकनीक	التقنية	Технологии	טכנולוגיה	path	
+ideas	30	B1	bulb	#EAB308	#F97316	Ideas and opinions	Ideias e opiniões	想法和观点	Ideas y opiniones	Idées et opinions	Ideen und Meinungen	विचार और राय	الأفكار والآراء	Идеи и мнения	רעיונות ודעות	path	
+career	31	B1	clipboard	#1D4ED8	#60A5FA	Work life	Vida profissional	职场生活	Vida laboral	Vie professionnelle	Berufsleben	कामकाजी जीवन	الحياة المهنية	Работа и карьера	חיי עבודה	path	
+education	32	B1	school	#7C3AED	#A78BFA	Education	Educação	教育	Educación	Éducation	Bildung	शिक्षा	التعليم	Образование	חינוך	path	
+media	33	B1	tv	#DB2777	#F9A8D4	Media and entertainment	Mídia e entretenimento	媒体和娱乐	Medios y entretenimiento	Médias et divertissement	Medien und Unterhaltung	मीडिया और मनोरंजन	الإعلام والترفيه	СМИ и развлечения	תקשורת ובידור	path	
+ecology	34	B1	sprout	#059669	#34D399	The environment	O meio ambiente	环境	El medio ambiente	L’environnement	Die Umwelt	पर्यावरण	البيئة	Окружающая среда	הסביבה	path	
+relationships	35	B1	heart	#E11D48	#FB7185	Relationships	Relacionamentos	人际关系	Relaciones	Relations	Beziehungen	रिश्ते	العلاقات	Отношения	מערכות יחסים	path	
+finance	36	B1	wallet	#CA8A04	#FACC15	Money and finance	Dinheiro e finanças	金钱和理财	Dinero y finanzas	Argent et finances	Geld und Finanzen	पैसा और वित्त	المال والتمويل	Деньги и финансы	כסף וכספים	path	
+science	37	B2	flask	#0F766E	#2DD4BF	Science and research	Ciência e pesquisa	科学和研究	Ciencia e investigación	Science et recherche	Wissenschaft und Forschung	विज्ञान और शोध	العلوم والبحث	Наука и исследования	מדע ומחקר	path	
+politics	38	B2	landmark	#334155	#64748B	Politics and citizenship	Política e cidadania	政治和公民	Política y ciudadanía	Politique et citoyenneté	Politik und Bürgerschaft	राजनीति और नागरिकता	السياسة والمواطنة	Политика и гражданство	פוליטיקה ואזרחות	path	
+business	39	B2	trend	#0369A1	#0EA5E9	Business and the economy	Negócios e economia	商业和经济	Negocios y economía	Affaires et économie	Wirtschaft und Handel	व्यापार और अर्थव्यवस्था	الأعمال والاقتصاد	Бизнес и экономика	עסקים וכלכלה	path	
+arts	40	B2	brush	#A21CAF	#E879F9	Arts and culture	Artes e cultura	艺术和文化	Arte y cultura	Arts et culture	Kunst und Kultur	कला और संस्कृति	الفنون والثقافة	Искусство и культура	אמנות ותרבות	path	
+debate	41	B2	debate	#B45309	#F59E0B	Making your case	Defendendo ideias	辩论与说理	Argumentar	Argumenter	Argumentieren	तर्क रखना	الحِجاج والنقاش	Аргументация	לטעון ולשכנע	path	
+justice	42	B2	scale	#475569	#94A3B8	Law and justice	Lei e justiça	法律和正义	Ley y justicia	Droit et justice	Recht und Gerechtigkeit	कानून और न्याय	القانون والعدالة	Закон и правосудие	חוק וצדק	path	
+m_survival	101	A1	lifebuoy	#DC2626	#F97316	Survival kit	Kit de sobrevivência	生存必备	Kit de supervivencia	Kit de survie	Überlebenspaket	बुनियादी किट	عُدّة النجاة	Набор выживания	ערכת הישרדות	mission	survival
+m_travel	102	A1	compass	#0EA5E9	#14B8A6	On the road	Pé na estrada	出门在外	En la carretera	Sur la route	Unterwegs auf Reisen	सफ़र पर	على الطريق	В дороге	בדרכים	mission	travel
+m_flirt	103	A2	heart	#EC4899	#F43F5E	Sparks and dates	Paquera e encontros	约会与搭讪	Chispas y citas	Flirt et rendez-vous	Flirten und Dates	मुलाक़ातें और डेट	الإعجاب والمواعيد	Флирт и свидания	ניצוצות ודייטים	mission	flirt
+m_work	104	A2	briefcase	#4F46E5	#0EA5E9	At work	No trabalho	职场交流	En el trabajo	Au travail	Bei der Arbeit	काम पर	في العمل	На работе	בעבודה	mission	work
+m_movies	105	A2	film	#7C3AED	#DB2777	Movie talk	Papo de cinema	影视口语	Charla de cine	Parler cinéma	Filmsprache	फ़िल्मी बातें	حديث الأفلام	Разговоры о кино	שיחות על סרטים	mission	movies
+m_comics	106	A2	burst	#F59E0B	#EF4444	Comic-book speech	Fala de quadrinhos	漫画语言	Lenguaje de cómic	Langage de BD	Comicsprache	कॉमिक्स की भाषा	لغة القصص المصوّرة	Язык комиксов	שפת קומיקס	mission	comics
+m_news	107	B1	newspaper	#475569	#2563EB	Reading the news	Lendo as notícias	读新闻	Leer las noticias	Lire l'actualité	Nachrichten lesen	समाचार पढ़ना	قراءة الأخبار	Читаем новости	קוראים חדשות	mission	news
+m_study	108	B1	school	#7C3AED	#06B6D4	Campus life	Vida acadêmica	校园生活	Vida universitaria	Vie étudiante	Studienleben	कैंपस जीवन	الحياة الجامعية	Студенческая жизнь	חיי קמפוס	mission	study

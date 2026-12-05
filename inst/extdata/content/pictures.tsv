@@ -1,0 +1,315 @@
+# Photos of concrete words (picture exercises, flashcards, vocabulary). One row per photographable word of lexicon.tsv.
+# query: what data-raw/fetch_pictures.py searches for (English). The other columns are filled in by that script
+# (or by hand): the file in ../pictures/ and the credit of the photo. Licences: cc0, pdm, by, by-sa, pexels, pixabay,
+# unsplash, own (by-nc and by-nc-sa are accepted with a warning; no-derivatives licences are refused: photos are cropped).
+# The four photos shipped (cat, coffee, coin, universe) are CC0 / public-domain images from scikit-image's sample data; fetch the others with the script.
+id	query	file	title	creator	license	license_url	source_url	provider
+child	child playing							
+family	family portrait							
+baby	baby							
+water	glass of water							
+rice	bowl of rice							
+bread	loaf of bread							
+coffee	cup of coffee	coffee.jpg	Coffee cup, courtesy of Pikolo Espresso Bar	Rachel Michetti	cc0	https://creativecommons.org/publicdomain/zero/1.0/	https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coffee	scikit-image sample data
+tea	teapot and tea cup							
+milk	glass of milk							
+fruit	fruit bowl							
+meat	raw steak meat							
+fish	fresh fish market							
+egg	eggs							
+apple	red apple							
+vegetables	fresh vegetables							
+soup	bowl of soup							
+breakfast	breakfast table							
+house	house exterior							
+door	wooden door							
+window	window							
+table	wooden table							
+chair	chair							
+bed	bed bedroom							
+book	book							
+phone	smartphone							
+key	keys							
+car	car							
+computer	desktop computer							
+bag	handbag							
+clock	wall clock							
+eat	person eating							
+drink	person drinking water							
+sleep	person sleeping							
+read	person reading a book							
+write	hand writing with a pen							
+city	city skyline							
+street	street							
+airport	airport terminal							
+hotel	hotel building							
+restaurant	restaurant interior							
+hospital	hospital building							
+shop	shop front							
+school	school building							
+train	train							
+bus	city bus							
+ticket	train ticket							
+map	paper map							
+hand	hand							
+eye	eye close-up							
+mouth	mouth lips							
+ear	human ear							
+nose	nose							
+foot	bare foot							
+doctor	doctor							
+medicine	medicine pills							
+sun	sun in the sky							
+rain	rain							
+snow	snow							
+cloud	clouds							
+spring	spring blossom							
+autumn	autumn leaves							
+temperature	thermometer							
+umbrella	umbrella							
+teacher	teacher in classroom							
+office	office							
+meeting	business meeting							
+exam	students taking an exam							
+money	banknotes							
+clothes	clothes rack							
+shoes	shoes							
+shirt	shirt							
+market	market stalls							
+card	credit card							
+music	musician playing guitar							
+movie	cinema screen							
+soccer	soccer match							
+swim	swimmer							
+dance	couple dancing							
+sing	singer with microphone							
+game	board game							
+park	park							
+beach	beach							
+party	party							
+dog	dog							
+cat	cat	cat.jpg	Chelsea the cat	Stefan van der Walt	cc0	https://creativecommons.org/publicdomain/zero/1.0/	https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.chelsea	scikit-image sample data
+bird	bird							
+horse	horse							
+tree	tree							
+flower	flower							
+river	river							
+mountain	mountain							
+sea	sea							
+sky	blue sky							
+forest	forest							
+moon	moon							
+star	starry night sky							
+screen	computer screen							
+battery	battery							
+keyboard	computer keyboard							
+pharmacy	pharmacy							
+police	police car							
+bathroom	bathroom							
+passport	passport							
+luggage	suitcase							
+museum	museum gallery							
+tourist	tourist with camera							
+smile	smiling face							
+comic	comic book							
+dish	plate of food							
+cup	empty cup							
+watermelon	watermelon slice							
+waiter	waiter							
+tv	television set							
+watch	wristwatch							
+walk	people walking on the street							
+taxi	taxi							
+plane	airplane							
+bicycle	bicycle							
+train_station	train station platform							
+classroom	empty classroom							
+newspaper	newspaper							
+basketball	basketball game							
+run	runner running							
+dress	dress on a hanger							
+skirt	skirt							
+trousers	trousers							
+jeans	blue jeans							
+jacket	jacket							
+coat	winter coat							
+sweater	wool sweater							
+tshirt	t-shirt							
+hat	hat							
+cap	baseball cap							
+socks	socks							
+boots	boots							
+sneakers	sneakers							
+scarf	scarf							
+gloves	gloves							
+belt	leather belt							
+tie	necktie							
+suit	business suit							
+glasses	eyeglasses							
+shower	shower head with running water							
+brush_teeth	toothbrush with toothpaste							
+lunch	lunch plate							
+dinner	family dinner table							
+cook	cooking in a kitchen							
+alarm	alarm clock							
+toothbrush	toothbrush							
+towel	bath towel							
+soap	bar of soap							
+nurse	nurse							
+chef	chef in a kitchen							
+driver	bus driver							
+engineer	engineer with helmet							
+farmer	farmer in a field							
+worker	construction worker							
+salesperson	shop assistant							
+journalist	journalist with microphone							
+artist	painter at an easel							
+musician	musician playing violin							
+pilot	airline pilot							
+programmer	programmer at a computer							
+factory	factory							
+farm	farm							
+uniform	uniform							
+backpack	backpack							
+tent	camping tent							
+island	tropical island							
+lake	lake							
+village	village							
+guide	tour guide with a group							
+souvenir	souvenir shop							
+pack	packing a suitcase							
+boat	boat on a lake							
+harbour	harbour with boats							
+view	mountain view landscape							
+sunscreen	sunscreen bottle							
+sunglasses	sunglasses							
+menu	restaurant menu							
+fork	fork							
+knife	table knife							
+spoon	spoon							
+chopsticks	chopsticks							
+bottle	glass bottle							
+napkin	paper napkin							
+dessert	dessert plate							
+salad	salad bowl							
+chicken	roast chicken							
+noodles	bowl of noodles							
+dumplings	dumplings							
+injection	syringe							
+pill	pills							
+weight	bathroom scale							
+dentist	dentist at work							
+ambulance	ambulance							
+vacuum	vacuum cleaner							
+iron_clothes	iron on an ironing board							
+washing_machine	washing machine							
+dishes	dirty dishes in a sink							
+broom	broom							
+rubbish	trash bin							
+sink	kitchen sink							
+fridge	refrigerator							
+oven	kitchen oven							
+sofa	sofa							
+floor	wooden floor							
+shelf	bookshelf							
+garden	garden							
+plant	potted plant							
+gym	gym							
+ball	ball							
+match	football match							
+goal	football goal net							
+athlete	athlete on a track							
+fan	stadium fans							
+stadium	stadium							
+volleyball	volleyball match							
+cycle	cyclist on a road							
+yoga	yoga class							
+marathon	marathon runners							
+medal	gold medal							
+race	running race							
+helmet	bicycle helmet							
+grandfather	grandfather portrait							
+grandmother	grandmother portrait							
+toy	old wooden toy							
+album	old photo album							
+letter	handwritten letter							
+diary	diary notebook							
+wedding	wedding							
+interview	job interview							
+contract	signing a contract							
+university	university campus							
+lecture	lecture hall							
+library	library shelves							
+dictionary	dictionary							
+notebook	notebook and pen							
+pen	pen							
+maths	maths on a blackboard							
+graduate	graduation caps in the air							
+advert	billboard advertisement							
+podcast	podcast microphone							
+audience	theatre audience							
+magazine	magazine							
+radio	old radio							
+camera	camera							
+pollution	air pollution smog							
+recycle	recycling bins							
+plastic	plastic bottles							
+solar_power	solar panels							
+wind_power	wind turbines							
+drought	dry cracked earth							
+flood	flooded street							
+ocean	ocean waves							
+deforestation	deforestation							
+electric_car	electric car charging							
+relative	big family gathering							
+best_friend	two friends laughing							
+engaged	engagement ring							
+save_money	piggy bank							
+coin	coins	coin.jpg	Greek coins from Pompeii	Brooklyn Museum	pdm	https://creativecommons.org/publicdomain/mark/1.0/	https://www.brooklynmuseum.org/opencollection/archives/image/51611	scikit-image sample data
+cash	banknotes and coins							
+receipt	shop receipt							
+atm	ATM machine							
+scientist	scientist in a laboratory							
+laboratory	laboratory							
+experiment	chemistry experiment							
+measure	measuring tape							
+vaccine	vaccine vial							
+brain	brain model							
+universe	galaxy	universe.jpg	Hubble eXtreme Deep Field	NASA	pdm	https://creativecommons.org/publicdomain/mark/1.0/	http://hubblesite.org/newscenter/archive/releases/2012/37/image/a/	scikit-image sample data
+planet	planet							
+telescope	telescope							
+vote	ballot box							
+parliament	parliament building							
+protest	protest march							
+volunteer	volunteers working							
+export	container ship							
+deal	business handshake							
+headquarters	office skyscraper							
+painting	painting in a museum							
+sculpture	marble sculpture							
+exhibition	art exhibition							
+gallery	art gallery							
+theatre	theatre stage							
+concert	concert crowd							
+orchestra	orchestra							
+court	courtroom							
+judge	judge's gavel							
+prison	prison cell							
+fine_penalty	parking ticket on a car							
+cctv	security camera							
+campus	students on a university lawn							
+certificate	certificate with a seal							
+arm	human arm							
+leg	legs							
+finger	finger pointing							
+face	face portrait							
+hair	long hair							
+storm	storm clouds							
+fog	foggy road							
+rabbit	rabbit							
+lion	lion							
+snake	snake							
+insect	insect on a leaf							
+grass	green grass							
+stone	stones							
+population	crowd of people							

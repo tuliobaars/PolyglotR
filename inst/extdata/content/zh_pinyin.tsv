@@ -1,0 +1,4024 @@
+char	pinyin	rank
+一	yi1 yi2 yi4	1
+是	shi4 ti2	2
+人	ren2	3
+了	le5 liao3 liao4	4
+不	bu4 fou3 fou1 fu1	5
+在	zai4	6
+有	you3 you4 wei3	7
+大	da4 dai4 tai4	8
+中	zhong1 zhong4	9
+国	guo2	10
+和	he2 he4 hu2 huo2	11
+为	wei4 wei2	12
+这	zhe4 zhei4	13
+上	shang4 shang3	14
+他	ta1 tuo2	15
+个	ge4 ge3 gan4	16
+地	di4 de5	17
+年	nian2 ning4	18
+来	lai2	19
+我	wo3	20
+会	hui4 kuai4	21
+以	yi3 si4	22
+到	dao4	23
+时	shi2	24
+要	yao4 yao1 yao3	25
+出	chu1	26
+的	de5 di1 di2 di4	27
+生	sheng1	28
+学	xue2	29
+说	shuo1 shui4 yue4	30
+道	dao4 dao3	31
+民	min2	32
+家	jia1 jia5 jia4 jie5	33
+子	zi5 zi3	34
+也	ye3 yi2	35
+成	cheng2	36
+行	xing2 hang2 heng2 xing4	37
+下	xia4	38
+们	men5 men2	39
+于	yu2 wei2 yu1 xu1	40
+后	hou4	41
+就	jiu4	42
+发	fa1 fa4	43
+自	zi4	44
+之	zhi1 zhu1 zhi4	45
+对	dui4	46
+得	de2 de5 dei3	47
+主	zhu3 zhu4	48
+长	zhang3 chang2	49
+可	ke3 ke4 ge1	50
+过	guo4 guo1	51
+天	tian1	52
+作	zuo4 zuo1 zuo2	53
+分	fen1 fen4 fen2	54
+方	fang1 fang2 fang3 pang2	55
+用	yong4	56
+多	duo1	57
+你	ni3	58
+着	zhe5 zhao1 zhao2 zhuo2	59
+部	bu4 pou3	60
+能	neng2 tai2 nai2 nai4	61
+市	shi4 fu2	62
+等	deng3	63
+业	ye4	64
+全	quan2	65
+里	li3 li5	66
+工	gong1	67
+公	gong1	68
+经	jing1 jing4	69
+本	ben3 ben1	70
+都	dou1 du1	71
+而	er2 neng2	72
+高	gao1 gao4	73
+政	zheng4 zheng1	74
+法	fa3	75
+面	mian4	76
+门	men2	77
+动	dong4	78
+日	ri4	79
+进	jin4	80
+区	qu1 ou1	81
+事	shi4 zi4	82
+代	dai4	83
+那	na4 na1 nuo2 nuo4	84
+去	qu4 qu1	85
+心	xin1	86
+小	xiao3	87
+同	tong2 tong4	88
+北	bei3 bei4	89
+定	ding4	90
+开	kai1	91
+产	chan3	92
+前	qian2 jian3	93
+其	qi2 ji1 ji4	94
+军	jun1	95
+还	hai2 huan2 fu2	96
+然	ran2	97
+起	qi3	98
+种	zhong3 chong2 zhong4	99
+所	suo3	100
+如	ru2	101
+现	xian4	102
+理	li3	103
+机	ji1 wei4	104
+体	ti3 ti1 ben4 cui4	105
+表	biao3	106
+力	li4	107
+好	hao3 hao4	108
+外	wai4	109
+与	yu3 yu4 yu2	110
+文	wen2	111
+当	dang1 dang4	112
+两	liang3	113
+实	shi2	114
+重	zhong4 chong2 tong2	115
+新	xin1	116
+三	san1	117
+么	me5 yao1 mo2 ma5	118
+只	zhi3 zhi1	119
+山	shan1	120
+水	shui3	121
+关	guan1	122
+明	ming2 meng4	123
+从	cong2 zong4	124
+化	hua4 hua1 huo4	125
+平	ping2 pian2 bing4 beng1	126
+建	jian4	127
+又	you4	128
+制	zhi4	129
+南	nan2 na1	130
+内	nei4 na4 rui4	131
+西	xi1	132
+没	mei2 mo4 me5	133
+此	ci3	134
+将	jiang1 jiang4 qiang1	135
+员	yuan2 yun4 yun2	136
+名	ming2 ming4	137
+手	shou3	138
+最	zui4 cuo1	139
+东	dong1	140
+头	tou2 tou5	141
+者	zhe3	142
+月	yue4 ru4	143
+间	jian1 jian4	144
+无	wu2 mo2	145
+安	an1	146
+看	kan4 kan1	147
+见	jian4 xian4	148
+各	ge4 ge3	149
+城	cheng2	150
+十	shi2	151
+相	xiang1 xiang4	152
+但	dan4 tan3 yan4	153
+已	yi3 si4	154
+些	xie1 suo4 suo1	155
+正	zheng4 zheng1	156
+口	kou3	157
+通	tong1 tong4	158
+想	xiang3	159
+度	du4 duo2 zhai2	160
+加	jia1	161
+第	di4	162
+她	ta1 jie3 chi2	163
+合	he2 ge3	164
+院	yuan4	165
+物	wu4	166
+性	xing4	167
+战	zhan4	168
+由	you2 yao1	169
+位	wei4 li4	170
+常	chang2	171
+点	dian3	172
+海	hai3	173
+意	yi4 yi1	174
+场	chang3 chang2	175
+武	wu3	176
+使	shi3	177
+次	ci4 zi1 ci2	178
+二	er4	179
+向	xiang4	180
+治	zhi4 chi2	181
+因	yin1	182
+立	li4 wei4	183
+数	shu4 shu3 shuo4	184
+样	yang4 yang2	185
+身	shen1 juan1	186
+情	qing2	187
+入	ru4	188
+原	yuan2	189
+问	wen4	190
+把	ba3 ba4 pa2	191
+路	lu4 luo4	192
+被	bei4 bi4 pi1 pi4	193
+并	bing4 bing1	194
+利	li4	195
+石	shi2 dan4	196
+老	lao3	197
+教	jiao4 jiao1	198
+万	wan4 mo4	199
+知	zhi1 zhi4	200
+级	ji2	201
+量	liang4 liang2	202
+任	ren4 ren2 lin4	203
+江	jiang1	204
+及	ji2	205
+应	ying1 ying4	206
+省	sheng3 xing3 xian3	207
+资	zi1	208
+委	wei3 wei1 wei4	209
+务	wu4	210
+元	yuan2	211
+美	mei3	212
+特	te4	213
+期	qi1 ji1	214
+世	shi4	215
+湖	hu2	216
+回	hui2	217
+系	xi4 ji4	218
+比	bi3 bi4 pi2 pi3	219
+气	qi4 qi3	220
+汉	han4	221
+总	zong3	222
+展	zhan3	223
+电	dian4	224
+科	ke1 ke4	225
+金	jin1 jin4	226
+先	xian1	227
+声	sheng1 qing4	228
+提	ti2 di1 chi2 shi2	229
+品	pin3	230
+设	she4	231
+或	huo4 yu4	232
+义	yi4	233
+王	wang2 wang4 yu4	234
+社	she4	235
+很	hen3	236
+统	tong3	237
+处	chu4 chu3	238
+四	si4	239
+首	shou3	240
+共	gong4 gong1 gong3 hong2	241
+马	ma3	242
+形	xing2	243
+己	ji3 qi3	244
+儿	er2 er5 ren2	245
+司	si1 ci2 si4	246
+太	tai4 ta1	247
+目	mu4	248
+基	ji1	249
+领	ling3	250
+队	dui4	251
+直	zhi2	252
+计	ji4	253
+别	bie2 bie4	254
+女	nv3 nv4 ru3	255
+权	quan2	256
+话	hua4	257
+少	shao3 shao4	258
+流	liu2	259
+命	ming4	260
+至	zhi4 die2	261
+报	bao4	262
+米	mi3	263
+给	gei3 ji3	264
+打	da3 da2	265
+变	bian4	266
+果	guo3 luo3 guan4	267
+书	shu1	268
+清	qing1 qing4	269
+活	huo2 guo1	270
+几	ji3 ji1	271
+州	zhou1	272
+华	hua2 hua4 hua1	273
+解	jie3 jie4 xie4	274
+议	yi4	275
+更	geng4 geng1	276
+称	cheng1 chen4 cheng4	277
+程	cheng2	278
+今	jin1	279
+决	jue2	280
+张	zhang1	281
+导	dao3	282
+术	shu4 zhu2 shu2	283
+府	fu3	284
+才	cai2 zai1	285
+保	bao3	286
+交	jiao1	287
+放	fang4 fang3 fang1	288
+管	guan3	289
+结	jie2 jie1	290
+师	shi1	291
+便	bian4 pian2 bian1	292
+走	zou3	293
+达	da2 ti4 ta4	294
+族	zu2 sou3 cou4 zou4	295
+反	fan3 fan4	296
+再	zai4	297
+题	ti2	298
+色	se4 shai3	299
+五	wu3	300
+京	jing1	301
+河	he2	302
+接	jie1 xie2 sha4 cha1	303
+条	tiao2	304
+规	gui1	305
+式	shi4 te4	306
+县	xian4	307
+白	bai2 bo2	308
+它	ta1 tuo2 yi2	309
+改	gai3	310
+风	feng1	311
+光	guang1 guang4	312
+运	yun4 yun3	313
+信	xin4 shen1	314
+受	shou4 dao4	315
+什	shen2 shi2	316
+组	zu3	317
+听	ting1 yin3 yi2	318
+布	bu4	319
+百	bai3 bo2 mo4	320
+济	ji4 ji3	321
+党	dang3	322
+指	zhi3 zhi1 zhi2	323
+论	lun4 lun2	324
+强	qiang2 jiang4 qiang3	325
+做	zuo4	326
+取	qu3 qu1	327
+技	ji4 qi2	328
+黄	huang2	329
+神	shen2 shen1	330
+选	xuan3	331
+记	ji4	332
+斯	si1 shi3	333
+真	zhen1	334
+却	que4	335
+职	zhi2	336
+号	hao4 hao2 xiao1	337
+界	jie4	338
+件	jian4 mou2	339
+花	hua1	340
+类	lei4	341
+何	he2 he4	342
+眼	yan3 wen3	343
+兵	bing1	344
+传	chuan2 zhuan4	345
+带	dai4	346
+空	kong1 kong4 kong3	347
+干	gan4 gan1 an4	348
+农	nong2	349
+边	bian1 bian5	350
+据	ju4 ju1	351
+集	ji2	352
+联	lian2	353
+古	gu3 gu4 ku1	354
+广	guang3 yan3 an1	355
+完	wan2 kuan1	356
+质	zhi4	357
+阳	yang2	358
+难	nan2 nan4	359
+增	zeng1 zeng4 ceng2	360
+历	li4	361
+史	shi3	362
+专	zhuan1	363
+官	guan1	364
+每	mei3	365
+住	zhu4	366
+商	shang1	367
+即	ji2	368
+步	bu4	369
+认	ren4	370
+车	che1 ju1	371
+台	tai2 tai1 yi2 si4	372
+林	lin2	373
+必	bi4	374
+死	si3	375
+游	you2 liu2	376
+举	ju3	377
+线	xian4	378
+言	yan2 yan4 yin2	379
+皇	huang2 wang3	380
+土	tu3 du4 cha3 tu2	381
+团	tuan2 qiu2	382
+收	shou1	383
+考	kao3	384
+求	qiu2	385
+德	de2	386
+叫	jiao4	387
+近	jin4	388
+备	bei4	389
+研	yan2 yan4 xing2	390
+争	zheng1	391
+非	fei1 fei3	392
+具	ju4	393
+李	li3	394
+众	zhong4 yin2	395
+连	lian2	396
+调	diao4 tiao2	397
+感	gan3 han4	398
+转	zhuan3 zhuan4 zhuai3	399
+笑	xiao4	400
+革	ge2 ji2	401
+该	gai1	402
+持	chi2	403
+始	shi3	404
+英	ying1 yang1	405
+克	ke4	406
+士	shi4	407
+尔	er3	408
+让	rang4	409
+拉	la1 la2 la3 la4	410
+思	si1 sai1	411
+根	gen1	412
+格	ge2 luo4 he4 ge1	413
+造	zao4 cao4 cao1	414
+较	jiao4	415
+际	ji4	416
+亲	qin1 qing4	417
+单	dan1 chan2 shan4	418
+朝	chao2 zhao1 zhu1	419
+红	hong2 gong1	420
+型	xing2	421
+价	jia4 jie5 jie4	422
+校	xiao4 jiao4 jiao3 qiao1	423
+约	yue1 yao1	424
+器	qi4	425
+字	zi4	426
+段	duan4	427
+周	zhou1	428
+亚	ya4	429
+深	shen1	430
+候	hou4	431
+则	ze2	432
+功	gong1	433
+属	shu3 zhu3	434
+积	ji1 zhi3	435
+快	kuai4	436
+图	tu2	437
+火	huo3 huo1	438
+千	qian1	439
+准	zhun3	440
+究	jiu1 jiu4	441
+往	wang3 wang4	442
+极	ji2	443
+育	yu4 zhou4 yo1	444
+装	zhuang1	445
+许	xu3 hu3	446
+参	can1 cen1 shen1	447
+半	ban4 pan4	448
+令	ling4 ling2 ling3 lian2	449
+吃	chi1 qi1	450
+观	guan1 guan4	451
+鱼	yu2	452
+精	jing1 qing2 jing4	453
+办	ban4	454
+像	xiang4	455
+帝	di4	456
+八	ba1 ba2	457
+复	fu4	458
+影	ying3	459
+告	gao4 ju1 gu4	460
+远	yuan3	461
+群	qun2	462
+包	bao1 pao2 fu2	463
+整	zheng3	464
+构	gou4	465
+料	liao4 liao2	466
+随	sui2	467
+划	hua4 hua2 guo4 guo3	468
+算	suan4	469
+象	xiang4	470
+容	rong2 yong3	471
+示	shi4 qi2 zhi4 shi2	472
+投	tou2 dou4	473
+势	shi4	474
+热	re4	475
+值	zhi2	476
+夫	fu1 fu2	477
+网	wang3	478
+望	wang4	479
+源	yuan2	480
+息	xi1	481
+语	yu3 yu4	482
+股	gu3	483
+铁	tie3	484
+断	duan4	485
+派	pai4 mai4 bai4 pa1	486
+速	su4	487
+怎	zen3	488
+需	xu1 nuo4 ru2 ruan3	489
+片	pian4 pian1 pan4	490
+爱	ai4	491
+律	lv4	492
+纪	ji4 ji3	493
+支	zhi1 zhi4 qi2	494
+早	zao3	495
+况	kuang4	496
+病	bing4	497
+境	jing4	498
+证	zheng4	499
+编	bian1	500
+越	yue4 huo2	501
+局	ju2	502
+推	tui1	503
+满	man3	504
+且	qie3 ju1 cu2	505
+列	lie4 li4	506
+觉	jue2 jiao4	507
+服	fu2 fu4 bi4 bo2	508
+双	shuang1	509
+未	wei4	510
+居	ju1 ji1	511
+除	chu2 zhu4 shu1	512
+乐	le4 yue4	513
+企	qi3	514
+引	yin3	515
+标	biao1	516
+确	que4	517
+织	zhi1	518
+初	chu1	519
+青	qing1 jing1	520
+志	zhi4	521
+率	lv4 shuai4 lve4	522
+项	xiang4	523
+飞	fei1	524
+球	qiu2	525
+节	jie2 jie1	526
+察	cha2 cui4	527
+龙	long2	528
+响	xiang3	529
+药	yao4	530
+站	zhan4 zhan1	531
+施	shi1 yi4 shi3	532
+均	jun1 yun4	533
+消	xiao1	534
+客	ke4 qia4	535
+失	shi1 yi4	536
+轻	qing1	537
+存	cun2	538
+低	di1	539
+甚	shen4 shen2	540
+般	ban1 pan2 ban3 bo1	541
+击	ji1	542
+曾	ceng2 zeng1	543
+防	fang2	544
+请	qing3	545
+离	li2 chi1	546
+落	luo4 la4 lao4 luo1	547
+显	xian3	548
+罗	luo2 luo1	549
+营	ying2	550
+足	zu2 ju4	551
+素	su4	552
+视	shi4	553
+护	hu4	554
+副	fu4 pi4	555
+食	shi2 si4 yi4	556
+创	chuang4 chuang1	557
+余	yu2 tu2 xu2 yu4	558
+照	zhao4	559
+兴	xing1 xing4	560
+占	zhan4 zhan1 tie1	561
+巴	ba1	562
+虽	sui1	563
+洲	zhou1	564
+村	cun1	565
+费	fei4	566
+易	yi4	567
+试	shi4	568
+星	xing1	569
+木	mu4	570
+黑	hei1	571
+左	zuo3	572
+宝	bao3	573
+置	zhi4	574
+跟	gen1	575
+央	yang1 ying1	576
+识	shi2 shi4 zhi4	577
+维	wei2	578
+采	cai3 cai4	579
+六	liu4 lu4	580
+底	di3 de5	581
+宫	gong1	582
+房	fang2 pang2	583
+音	yin1	584
+环	huan2	585
+案	an4	586
+批	pi1 pi2	587
+切	qie4 qie1 qi4	588
+斗	dou4 dou3 zhu3	589
+富	fu4	590
+乡	xiang1	591
+另	ling4	592
+倒	dao4 dao3	593
+若	ruo4 re2 re4 re3	594
+按	an4	595
+查	cha2 zha1 chai2	596
+故	gu4	597
+突	tu1	598
+责	ze2	599
+严	yan2	600
+桥	qiao2	601
+模	mo2 mu2	602
+仅	jin3 fu4 nu2 jin4	603
+胜	sheng4 xing1 qing4 sheng1	604
+杀	sha1	605
+围	wei2	606
+席	xi2	607
+态	tai4	608
+破	po4	609
+承	cheng2 zheng3 zheng4	610
+招	zhao1 qiao2 shao2	611
+杨	yang2	612
+负	fu4	613
+层	ceng2	614
+须	xu1	615
+父	fu4 fu3	616
+供	gong1 gong4	617
+续	xu4	618
+状	zhuang4	619
+域	yu4	620
+似	shi4 si4	621
+依	yi1 yi3	622
+银	yin2	623
+范	fan4	624
+修	xiu1	625
+找	zhao3 hua2	626
+九	jiu3 jiu1	627
+致	zhi4 zhui4	628
+密	mi4	629
+终	zhong1	630
+血	xue4 xie3	631
+旅	lv3	632
+钱	qian2	633
+赛	sai4	634
+独	du2	635
+细	xi4	636
+效	xiao4	637
+玉	yu4	638
+冲	chong1 chong4	639
+获	huo4	640
+习	xi2	641
+医	yi1 yi4	642
+演	yan3 yan4	643
+毛	mao2 mao4	644
+尽	jin3 jin4	645
+脸	lian3	646
+弹	dan4 tan2	647
+楼	lou2	648
+艺	yi4	649
+航	hang2	650
+陆	lu4 liu4	651
+右	you4	652
+协	xie2	653
+七	qi1 qi2	654
+攻	gong1	655
+镇	zhen4	656
+检	jian3	657
+写	xie3 xie4	658
+苏	su1	659
+宗	zong1	660
+章	zhang1 zhang4	661
+注	zhu4 zhou4	662
+阿	a1 e1 e3 a3	663
+抗	kang4 gang1	664
+弟	di4 ti4 tui2	665
+坐	zuo4	666
+验	yan4	667
+封	feng1 bian3	668
+紧	jin3	669
+劳	lao2	670
+户	hu4	671
+优	you1 you2	672
+财	cai2	673
+养	yang3	674
+适	shi4 kuo4	675
+陈	chen2	676
+喜	xi3 xi1 chi4	677
+卫	wei4	678
+排	pai2 pai3 bai4	679
+射	she4 ye4 yi4	680
+哥	ge1	681
+油	you2 you4	682
+刻	ke4 kei1	683
+留	liu2 liu4 liu3	684
+急	ji2	685
+降	jiang4 xiang2 xiang4	686
+念	nian4	687
+云	yun2	688
+微	wei1	689
+伤	shang1	690
+例	li4 lie4	691
+景	jing3 ying3	692
+拿	na2	693
+绝	jue2	694
+阶	jie1	695
+座	zuo4	696
+刘	liu2	697
+刚	gang1	698
+害	hai4 he2	699
+印	yin4 yi4	700
+亿	yi4	701
+沙	sha1 sha4 suo1	702
+母	mu3 mu2 wu3 wu2	703
+酒	jiu3	704
+助	zhu4 chu2	705
+闻	wen2	706
+超	chao1 chao3 chao4 tiao4	707
+审	shen3	708
+待	dai4 dai1	709
+压	ya1 ya4	710
+升	sheng1	711
+送	song4	712
+监	jian1 jian4	713
+策	ce4	714
+略	lve4	715
+限	xian4 wen3	716
+竟	jing4	717
+香	xiang1	718
+配	pei4	719
+藏	cang2 zang4 zang1	720
+敌	di2 hua2	721
+呢	ne5 ni2 ni3 ni1	722
+差	cha4 cha1 chai1 ci1	723
+仍	reng2	724
+兰	lan2	725
+温	wen1 yun4	726
+园	yuan2 wan2	727
+树	shu4	728
+征	zheng1	729
+善	shan4	730
+波	bo1 bei1 bi4	731
+哪	na3 na5 ne2 nuo2	732
+词	ci2	733
+岛	dao3	734
+止	zhi3	735
+预	yu4	736
+怕	pa4 bo2	737
+继	ji4	738
+皮	pi2	739
+执	zhi2	740
+味	wei4 mei4	741
+份	fen4 bin1	742
+角	jiao3 jue2 lu4 gu3	743
+草	cao3 zao4	744
+男	nan2	745
+普	pu3	746
+答	da2 da1	747
+益	yi4	748
+谁	shui2 shei2	749
+船	chuan2	750
+惊	jing1 liang2	751
+核	he2 hu2 gai1 kai4	752
+街	jie1	753
+夏	xia4 jia3	754
+宣	xuan1	755
+掌	zhang3	756
+田	tian2	757
+久	jiu3	758
+著	zhu4 zhuo2 chu2 zhao1	759
+画	hua4	760
+辑	ji2	761
+奇	qi2 ji1 ai3 yi3	762
+尼	ni2 ni3	763
+剑	jian4	764
+吧	ba5 ba1 pa1	765
+谈	tan2	766
+背	bei4 bei1	767
+免	mian3 wen4 wan3	768
+孩	hai2	769
+礼	li3	770
+材	cai2	771
+愿	yuan4	772
+洋	yang2 xiang2 yang3	773
+春	chun1 chun3	774
+架	jia4	775
+筑	zhu4 zhu2	776
+括	kuo4 gua1	777
+晚	wan3	778
+乱	luan4	779
+乎	hu1	780
+讲	jiang3	781
+尚	shang4 chang2	782
+良	liang2 liang3	783
+友	you3	784
+临	lin2	785
+激	ji1 jiao4 jiao1	786
+刀	dao1 diao1	787
+夜	ye4	788
+室	shi4	789
+既	ji4 xi4	790
+敢	gan3	791
+邦	bang1	792
+挥	hui1	793
+昌	chang1 chang4	794
+板	ban3	795
+胡	hu2	796
+欧	ou1	797
+福	fu2 fu4	798
+港	gang3 hong4	799
+叶	ye4 xie2	800
+简	jian3	801
+苦	ku3 gu3 hu4	802
+担	dan1 dan4 dan3 jie1	803
+句	ju4 gou1 gou4 qu2	804
+岁	sui4	805
+荆	jing1	806
+贵	gui4	807
+娘	niang2	808
+守	shou3 shou4	809
+辖	xia2	810
+威	wei1	811
+宜	yi2	812
+衣	yi1 yi4	813
+帮	bang1	814
+块	kuai4 yue2	815
+堂	tang2	816
+额	e2	817
+错	cuo4	818
+剧	ju4	819
+充	chong1	820
+欢	huan1	821
+够	gou4	822
+孙	sun1	823
+班	ban1	824
+呼	hu1 xiao1 xu1 he4	825
+阵	zhen4	826
+销	xiao1	827
+坚	jian1	828
+练	lian4	829
+脚	jiao3 jue2	830
+退	tui4	831
+读	du2 dou4	832
+测	ce4	833
+吴	wu2 tun1	834
+希	xi1	835
+宁	ning2 ning4 zhu4	836
+换	huan4	837
+版	ban3	838
+异	yi4 yi2	839
+某	mou3 mei2	840
+顾	gu4	841
+曲	qu1 qu3	842
+楚	chu3	843
+典	dian3 tian3	844
+朱	zhu1 shu1	845
+毒	du2 dai4	846
+菜	cai4	847
+判	pan4	848
+救	jiu4 jiu1	849
+宋	song4	850
+茶	cha2	851
+洪	hong2	852
+含	han2 han4	853
+顺	shun4	854
+啊	a5 a1 a2 a3	855
+鲜	xian1 xian3	856
+败	bai4	857
+货	huo4	858
+矿	kuang4	859
+端	duan1	860
+兄	xiong1 kuang4	861
+归	gui1	862
+冷	leng3 ling2 ling3	863
+忙	mang2	864
+买	mai3	865
+险	xian3	866
+康	kang1 kang4	867
+评	ping2	868
+肉	rou4 ru4	869
+吗	ma5 ma2 ma3	870
+厂	chang3 han3 yan2 an1	871
+永	yong3	872
+哈	ha1 ha3 ha4 he1	873
+沉	chen2	874
+散	san4 san3 san1	875
+遗	yi2 wei4	876
+停	ting2	877
+笔	bi3	878
+假	jia3 jia4 jie5 xia4	879
+输	shu1	880
+牛	niu2	881
+洞	dong4 tong2	882
+松	song1	883
+渐	jian4 jian1	884
+顶	ding3	885
+训	xun4	886
+录	lu4	887
+否	fou3 pi3	888
+述	shu4	889
+毕	bi4	890
+督	du1	891
+控	kong4 kong1 qiang1	892
+丰	feng1	893
+献	xian4	894
+姑	gu1	895
+忽	hu1	896
+爷	ye2	897
+互	hu4	898
+亮	liang4 liang2	899
+纳	na4	900
+襄	xiang1	901
+登	deng1 de2	902
+咱	zan2 za2 za3 zan5	903
+钟	zhong1	904
+伯	bo2 bai3 mo4 ba4	905
+臣	chen2	906
+雄	xiong2	907
+季	ji4	908
+脑	nao3	909
+介	jie4 ge4	910
+鄂	e4	911
+召	zhao4 shao4	912
+饭	fan4	913
+暗	an4	914
+扩	kuo4	915
+祖	zu3 jie1	916
+齐	qi2 ji4	917
+短	duan3	918
+烈	lie4	919
+赶	gan3 qian2	920
+牌	pai2	921
+恩	en1	922
+诉	su4	923
+移	yi2 chi3 yi4	924
+诗	shi1	925
+础	chu3	926
+露	lu4 lou4	927
+届	jie4	928
+蒙	meng2 meng1 meng3	929
+静	jing4	930
+喝	he1 he4 ye4 kai4	931
+盘	pan2	932
+卖	mai4	933
+植	zhi2	934
+授	shou4	935
+伊	yi1	936
+湾	wan1	937
+博	bo2	938
+痛	tong4	939
+减	jian3	940
+穿	chuan1 chuan4 yuan1	941
+逐	zhu2 di2 zhou4 tun2	942
+秘	mi4 bi4 bie2	943
+庭	ting2	944
+陵	ling2	945
+固	gu4	946
+禁	jin4 jin1	947
+票	piao4 piao1	948
+灵	ling2	949
+杂	za2 duo3	950
+姓	xing4 sheng1	951
+泽	ze2	952
+吸	xi1	953
+侧	ce4 ze4 zhai1	954
+庆	qing4	955
+妈	ma1	956
+遇	yu4 yong2 ou3	957
+追	zhui1 dui1 tui1	958
+甲	jia3	959
+馆	guan3	960
+补	bu3	961
+唐	tang2	962
+炮	pao4 bao1 pao2	963
+沿	yan2 yan3 yan4	964
+殿	dian4	965
+刺	ci4 ci1 qi4	966
+怪	guai4	967
+彩	cai3	968
+俄	e2	969
+旧	jiu4	970
+警	jing3	971
+索	suo3	972
+岸	an4	973
+轮	lun2	974
+妇	fu4	975
+载	zai4 zai3	976
+靠	kao4	977
+附	fu4 bu4 fu1	978
+毫	hao2	979
+怀	huai2 fu4	980
+软	ruan3	981
+骨	gu3 gu1 gu2	982
+探	tan4 xian2	983
+雷	lei2 lei4	984
+旁	pang2 peng1 beng1 bang4	985
+罪	zui4	986
+枪	qiang1	987
+牙	ya2 ya4	988
+迎	ying2 ying4	989
+序	xu4	990
+慢	man4 man2	991
+盛	sheng4 cheng2	992
+雨	yu3 yu4	993
+墙	qiang2	994
+恶	e4 e3 wu4 wu1	995
+谷	gu3 lu4 yu4	996
+顿	dun4 du2	997
+危	wei1	998
+稳	wen3	999
+熟	shu2 shou2	1000
+概	gai4 gui4 jie2	1001
+酸	suan1	1002
+操	cao1	1003
+诸	zhu1	1004
+绿	lv4 lu4	1005
+佛	fu2 fo2 bo2 bi4	1006
+荣	rong2	1007
+针	zhen1	1008
+托	tuo1	1009
+宽	kuan1	1010
+折	zhe2 she2 zhe1 ti2	1011
+野	ye3 shu4	1012
+付	fu4	1013
+午	wu3	1014
+肯	ken3	1015
+库	ku4	1016
+厚	hou4	1017
+缺	que1 kui3	1018
+罢	ba4 ba5	1019
+耳	er3 reng2	1020
+屋	wu1	1021
+嘴	zui3	1022
+末	mo4 me5	1023
+谢	xie4	1024
+巨	ju4 qu2	1025
+培	pei2 pou3 pi1	1026
+页	ye4	1027
+瓦	wa3 wa4	1028
+款	kuan3 xin1	1029
+犯	fan4	1030
+困	kun4	1031
+店	dian4	1032
+智	zhi4 zhi1	1033
+拥	yong1	1034
+雪	xue3	1035
+翻	fan1	1036
+圣	sheng4 ku1	1037
+戏	xi4 hu1	1038
+旗	qi2	1039
+吉	ji2	1040
+婚	hun1	1041
+奖	jiang3	1042
+岩	yan2	1043
+疑	yi2 ning2	1044
+币	bi4 yin4	1045
+圆	yuan2	1046
+歌	ge1	1047
+廷	ting2	1048
+健	jian4	1049
+卡	ka3 qia3	1050
+烧	shao1	1051
+析	xi1 si1	1052
+讨	tao3	1053
+跑	pao3 pao2 bo2	1054
+烟	yan1 yin1	1055
+误	wu4	1056
+仙	xian1 xian3	1057
+疗	liao2	1058
+舞	wu3	1059
+亡	wang2 wu2	1060
+闭	bi4	1061
+汽	qi4 gai4 yi3	1062
+伸	shen1	1063
+脱	tuo1 tui4	1064
+秋	qiu1	1065
+姐	jie3 ju4 xu4 zu1	1066
+繁	fan2 po2 pan2	1067
+侵	qin1 qin3	1068
+川	chuan1	1069
+莫	mo4 mu4	1070
+麻	ma2 ma1	1071
+秀	xiu4	1072
+借	jie4	1073
+寻	xun2 xin2	1074
+私	si1	1075
+岗	gang3 gang1	1076
+卷	juan3 juan4 quan2 quan1	1077
+跳	tiao4 diao4 tao2	1078
+丽	li4 li2	1079
+横	heng2 heng4 guang1 guang4	1080
+驻	zhu4	1081
+套	tao4 tao3	1082
+兼	jian1	1083
+您	nin2	1084
+君	jun1	1085
+丁	ding1 zheng1	1086
+束	shu4	1087
+纸	zhi3	1088
+夺	duo2	1089
+袁	yuan2	1090
+灯	deng1 ding1	1091
+坏	huai4 pi1 pei2	1092
+坦	tan3	1093
+丝	si1	1094
+径	jing4	1095
+购	gou4	1096
+阴	yin1	1097
+床	chuang2	1098
+瞧	qiao2	1099
+择	ze2 zhai2	1100
+墓	mu4	1101
+宪	xian4 xiong4	1102
+峰	feng1	1103
+遍	bian4	1104
+鲁	lu3	1105
+庙	miao4	1106
+掉	diao4 nuo2	1107
+丹	dan1	1108
+桃	tao2 tiao1 zhao4	1109
+御	yu4 ya4	1110
+舰	jian4	1111
+避	bi4	1112
+售	shou4 shu2	1113
+怒	nu4	1114
+课	ke4	1115
+播	bo1 bo3	1116
+拔	ba2 bo1 bie2 fa2	1117
+奥	ao4 yu4 you1	1118
+延	yan2	1119
+虚	xu1	1120
+隐	yin3	1121
+粮	liang2	1122
+络	luo4 lao4	1123
+遭	zao1	1124
+摇	yao2	1125
+潜	qian2	1126
+庄	zhuang1 peng2	1127
+混	hun4 gun3 hun2 kun1	1128
+厅	ting1	1129
+婆	po2	1130
+奴	nu2	1131
+鼓	gu3	1132
+赵	zhao4	1133
+访	fang3	1134
+睡	shui4	1135
+震	zhen4 shen1	1136
+予	yu3 yu2 zhu4	1137
+童	tong2 zhong1	1138
+徐	xu2	1139
+韦	wei2	1140
+殖	zhi2 shi5 shi4	1141
+抓	zhua1	1142
+拜	bai4 bai2	1143
+吨	dun1 tun2 tun3	1144
+扬	yang2	1145
+址	zhi3	1146
+洛	luo4	1147
+休	xiu1 xu4	1148
+纵	zong4	1149
+逃	tao2	1150
+染	ran3	1151
+纷	fen1	1152
+贸	mao4	1153
+透	tou4 shu1	1154
+汇	hui4	1155
+灭	mie4	1156
+蛋	dan4	1157
+森	sen1	1158
+仪	yi2	1159
+塔	ta3 da1 da5	1160
+距	ju4	1161
+狐	hu2	1162
+融	rong2	1163
+郡	jun4	1164
+缓	huan3	1165
+聚	ju4	1166
+盖	gai4 ge3	1167
+拍	pai1 bo2	1168
+迹	ji4 ji1	1169
+忠	zhong1	1170
+释	shi4	1171
+润	run4	1172
+粉	fen3	1173
+涓	juan1 yuan4 xuan4	1174
+孔	kong3	1175
+岭	ling3 ling2	1176
+搜	sou1 xiao1 sou4 shao3	1177
+紫	zi3	1178
+虑	lv4 bi4	1179
+促	cu4 chuo4	1180
+抵	di3 zhi3 qi2	1181
+钢	gang1 gang4	1182
+塞	sai1 sai4 se4	1183
+寺	si4 shi4	1184
+津	jin1	1185
+液	ye4 shi4	1186
+码	ma3	1187
+虎	hu3 hu4	1188
+坛	tan2	1189
+珍	zhen1	1190
+硬	ying4 geng3	1191
+梁	liang2	1192
+奔	ben1 ben4 fen4	1193
+累	lei4 lei2 lei3 lv4	1194
+役	yi4	1195
+偏	pian1	1196
+迫	po4 pai3	1197
+锛	ben1	1198
+凡	fan2	1199
+损	sun3	1200
+壁	bi4	1201
+哭	ku1	1202
+替	ti4	1203
+税	shui4 tuo1 tui4 tuan4	1204
+综	zong1 zeng4	1205
+伦	lun2	1206
+冰	bing1 ning2	1207
+盟	meng2 meng4 ming2	1208
+挂	gua4	1209
+韩	han2	1210
+竞	jing4	1211
+乌	wu1 wu4	1212
+尤	you2	1213
+弱	ruo4	1214
+铺	pu4 pu1	1215
+妹	mei4	1216
+秦	qin2	1217
+尊	zun1	1218
+竹	zhu2	1219
+珠	zhu1	1220
+迅	xun4	1221
+脉	mai4 mo4	1222
+泥	ni2 ni4 ni3 nie4	1223
+鬼	gui3	1224
+纯	chun2	1225
+睛	jing1 jing3	1226
+刑	xing2	1227
+途	tu2	1228
+隆	long2 long1	1229
+潮	chao2	1230
+幅	fu2 bi1	1231
+杯	bei1	1232
+握	wo4 ou4	1233
+谋	mou2	1234
+剂	ji4	1235
+幸	xing4 nie4	1236
+奉	feng4	1237
+乘	cheng2 sheng4	1238
+抱	bao4 pao1 pou3	1239
+朋	peng2	1240
+谓	wei4	1241
+频	pin2	1242
+崇	chong2	1243
+壮	zhuang4	1244
+骑	qi2	1245
+紝	ren4	1246
+恐	kong3	1247
+享	xiang3	1248
+鸡	ji1	1249
+虫	chong2 hui3	1250
+绍	shao4	1251
+铜	tong2	1252
+呈	cheng2 kuang2 cheng3	1253
+泛	fan4 feng3 fa2	1254
+械	xie4	1255
+摆	bai3	1256
+欲	yu4	1257
+奶	nai3	1258
+敬	jing4	1259
+措	cuo4 ze2 ci4	1260
+爆	bao4 bo2	1261
+暴	bao4 pu4 bo2	1262
+签	qian1	1263
+猛	meng3	1264
+郭	guo1 guo2	1265
+嘉	jia1	1266
+障	zhang4 zhang1	1267
+缩	suo1 su4	1268
+亦	yi4	1269
+废	fei4	1270
+搞	gao3 qiao1 kao4	1271
+胞	bao1 pao2 pao4	1272
+埃	ai1 zhi4	1273
+曰	yue1	1274
+撤	che4	1275
+暖	nuan3 xuan1	1276
+寒	han2	1277
+订	ding4	1278
+俗	su2	1279
+绩	ji4 ji1	1280
+阻	zu3 zhu4	1281
+盐	yan2	1282
+萨	sa4	1283
+勒	lei1 le4 lei5	1284
+忘	wang4 wang2	1285
+奏	zou4 cou4	1286
+孝	xiao4	1287
+贴	tie1	1288
+灰	hui1	1289
+梅	mei2	1290
+触	chu4	1291
+玩	wan2	1292
+默	mo4	1293
+醒	xing3 cheng2 jing1	1294
+胸	xiong1	1295
+莲	lian2	1296
+篇	pian1	1297
+柱	zhu4 zhu3	1298
+裁	cai2	1299
+啦	la5 la1	1300
+淡	dan4 yan4 tan2	1301
+抢	qiang3 qiang1	1302
+捕	bu3	1303
+闹	nao4	1304
+纺	fang3	1305
+截	jie2	1306
+讯	xun4	1307
+朗	lang3	1308
+誉	yu4	1309
+雅	ya3 ya1 ya2	1310
+忍	ren3 ren4	1311
+梦	meng4	1312
+伙	huo3 huo5	1313
+勇	yong3	1314
+峡	xia2	1315
+徒	tu2	1316
+丈	zhang4	1317
+尾	wei3 yi3	1318
+迷	mi2 mi4	1319
+唱	chang4	1320
+泉	quan2	1321
+泰	tai4	1322
+佳	jia1	1323
+残	can2	1324
+闪	shan3	1325
+伍	wu3	1326
+呀	ya5 ya1 xia1	1327
+疾	ji2	1328
+署	shu3	1329
+剩	sheng4	1330
+贼	zei2	1331
+冠	guan1 guan4	1332
+倾	qing1	1333
+豆	dou4	1334
+申	shen1	1335
+贫	pin2	1336
+诺	nuo4	1337
+麦	mai4	1338
+泪	lei4	1339
+羊	yang2	1340
+尖	jian1	1341
+辈	bei4	1342
+镜	jing4	1343
+涉	she4 die2	1344
+贡	gong4	1345
+爹	die1	1346
+缘	yuan2	1347
+摩	mo2 ma1 mi2	1348
+妻	qi1 qi4	1349
+殊	shu1	1350
+贝	bei4	1351
+零	ling2 lian2	1352
+映	ying4 yang3	1353
+甘	gan1 han1	1354
+骂	ma4	1355
+糖	tang2	1356
+岳	yue4	1357
+饮	yin3 yin4	1358
+奋	fen4 kang3	1359
+棉	mian2	1360
+雕	diao1	1361
+跃	yue4	1362
+汗	han4 han2 gan1	1363
+冒	mao4 mo4	1364
+渡	du4	1365
+努	nu3	1366
+赞	zan4	1367
+启	qi3	1368
+阁	ge2	1369
+斤	jin1	1370
+裂	lie4 lie3	1371
+患	huan4	1372
+伏	fu2 fu4	1373
+池	chi2 tuo2 che4	1374
+鹿	lu4 lv2	1375
+洗	xi3 xian3	1376
+劲	jin4 jing4	1377
+晋	jin4	1378
+倍	bei4 pei2	1379
+圈	quan1 juan1 juan4 quan2	1380
+媒	mei2 mei4	1381
+箭	jian4	1382
+沟	gou1	1383
+锋	feng1	1384
+胆	dan3 tan2 tan3 da2	1385
+凭	ping2	1386
+挑	tiao1 tiao3 tao2 diao4	1387
+抬	tai2 chi1	1388
+闯	chuang3	1389
+隔	ge2 rong3 ji1	1390
+弄	nong4 long4	1391
+曹	cao2	1392
+汤	tang1 shang1	1393
+苗	miao2	1394
+迁	qian1	1395
+叹	tan4 yi3 you4	1396
+唯	wei2 wei3	1397
+振	zhen4 zhen1 zhen3	1398
+储	chu3	1399
+贯	guan4	1400
+彻	che4	1401
+桌	zhuo1	1402
+祭	ji4 zhai4	1403
+符	fu2	1404
+僧	seng1 ceng2	1405
+衡	heng2	1406
+炸	zha4 zha2	1407
+旋	xuan2 xuan4	1408
+喊	han3 kan4 jian1	1409
+凤	feng4	1410
+黎	li2	1411
+郎	lang2 lang4	1412
+援	yuan2 huan4	1413
+肥	fei2 bi3	1414
+磁	ci2	1415
+忌	ji4	1416
+赏	shang3	1417
+辽	liao2	1418
+祥	xiang2	1419
+董	dong3 zhong3	1420
+仁	ren2	1421
+辛	xin1	1422
+瑞	rui4	1423
+询	xun2	1424
+敏	min3	1425
+浪	lang4 lang2	1426
+貌	mao4 mo4	1427
+毁	hui3 hui4	1428
+昨	zuo2	1429
+巧	qiao3	1430
+腿	tui3	1431
+抽	chou1	1432
+荷	he2 he4 he1	1433
+陷	xian4	1434
+焦	jiao1 qiao2	1435
+净	jing4 cheng1	1436
+腹	fu4	1437
+弃	qi4	1438
+乃	nai3 ai3	1439
+湘	xiang1	1440
+亩	mu3	1441
+滑	hua2 gu3	1442
+狗	gou3	1443
+冬	dong1	1444
+宏	hong2	1445
+皆	jie1	1446
+番	fan1 pan1 fan2 bo1	1447
+尸	shi1	1448
+伟	wei3	1449
+桂	gui4	1450
+览	lan3	1451
+恢	hui1	1452
+龄	ling2	1453
+绕	rao4 rao3	1454
+趣	qu4 cu4 qu1 cou3	1455
+晶	jing1	1456
+坡	po1	1457
+魏	wei4 wei2 wei1	1458
+摸	mo1 mo2	1459
+伴	ban4 pan4	1460
+墨	mo4 mei4	1461
+浓	nong2	1462
+绪	xu4	1463
+舍	she3 she4 shi4	1464
+蓝	lan2 la5	1465
+荡	dang4	1466
+阅	yue4	1467
+井	jing3 jing4	1468
+鸿	hong2	1469
+旦	dan4	1470
+惯	guan4	1471
+症	zheng4 zheng1	1472
+鸟	niao3 diao3	1473
+窗	chuang1 cong1	1474
+扎	zha1 za1 zha2 zha3	1475
+辞	ci2	1476
+聘	pin4 ping4	1477
+穷	qiong2	1478
+堰	yan4	1479
+宇	yu3	1480
+键	jian4	1481
+荒	huang1 huang3 kang1 huang2	1482
+递	di4	1483
+恨	hen4	1484
+隶	li4 dai4 yi4 di4	1485
+厉	li4	1486
+杜	du4 du3 tu2	1487
+闲	xian2	1488
+腰	yao1	1489
+袭	xi2	1490
+侍	shi4	1491
+灾	zai1	1492
+涨	zhang3 zhang4	1493
+叔	shu1	1494
+湿	shi1	1495
+寨	zhai4 se4 qian1	1496
+幕	mu4 man4	1497
+豪	hao2	1498
+郑	zheng4	1499
+磨	mo2 mo4	1500
+浮	fu2	1501
+薄	bao2 bo2 bo4 bu4	1502
+券	quan4 xuan4	1503
+赤	chi4	1504
+腐	fu3	1505
+译	yi4	1506
+租	zu1 ju1	1507
+氧	yang3	1508
+戴	dai4	1509
+邓	deng4 shan1	1510
+煤	mei2	1511
+肠	chang2	1512
+牧	mu4	1513
+孤	gu1	1514
+诏	zhao4	1515
+妙	miao4 miao3	1516
+旨	zhi3	1517
+堡	bao3 bu3 pu4	1518
+册	ce4 zha4	1519
+锅	guo1	1520
+胖	pang4 pan2 pan4	1521
+柳	liu3	1522
+阔	kuo4	1523
+吹	chui1 chui4	1524
+丘	qiu1	1525
+趋	qu1	1526
+锦	jin3	1527
+颜	yan2	1528
+悬	xuan2	1529
+陶	tao2 yao2 dao4	1530
+拳	quan2	1531
+诚	cheng2	1532
+尺	chi3 che3	1533
+晓	xiao3	1534
+插	cha1 zha3	1535
+蒋	jiang3	1536
+艇	ting3	1537
+勤	qin2 qi2	1538
+穴	xue2 jue2	1539
+摄	she4	1540
+燕	yan4 yan1	1541
+垂	chui2 zhui4	1542
+罚	fa2	1543
+辆	liang4	1544
+戒	jie4	1545
+稀	xi1	1546
+腾	teng2	1547
+粗	cu1	1548
+袋	dai4	1549
+绘	hui4	1550
+炎	yan2 yan4 tan2	1551
+氏	shi4 zhi1 jing1	1552
+肩	jian1 xian2	1553
+枝	zhi1 qi2	1554
+狂	kuang2 jue2	1555
+泊	po1 bo2 po4	1556
+估	gu1 gu4	1557
+杭	hang2 kang4 kang1	1558
+扑	pu1 pi4	1559
+臂	bi4 bei5	1560
+哲	zhe2	1561
+寡	gua3	1562
+偷	tou1	1563
+懂	dong3	1564
+琴	qin2	1565
+悲	bei1	1566
+盾	dun4 shun3 yun3	1567
+炒	chao3	1568
+稍	shao1 shao4	1569
+矛	mao2	1570
+愈	yu4	1571
+籍	ji2 jie4	1572
+颁	ban1	1573
+吐	tu3 tu4	1574
+呆	dai1 bao3 ai2	1575
+违	wei2	1576
+亭	ting2	1577
+眉	mei2	1578
+撞	zhuang4	1579
+贷	dai4	1580
+刊	kan1	1581
+巡	xun2 yan2 shun4	1582
+屈	qu1 jue2 que4 ju2	1583
+堆	dui1 zui1	1584
+曼	man4	1585
+饰	shi4	1586
+碎	sui4	1587
+滚	gun3	1588
+悉	xi1	1589
+寄	ji4	1590
+浜	bang1 bin1	1591
+迟	chi2	1592
+描	miao2 mao4	1593
+污	wu1	1594
+辅	fu3	1595
+魔	mo2	1596
+烦	fan2	1597
+鼻	bi2	1598
+盗	dao4	1599
+餐	can1 sun1	1600
+幼	you4 yao4	1601
+凉	liang2 liang4	1602
+仗	zhang4	1603
+冈	gang1	1604
+澳	ao4 yu4	1605
+驾	jia4	1606
+銆	mo4	1607
+菌	jun1 jun4	1608
+肚	du4 du3	1609
+肃	su4	1610
+爸	ba4	1611
+仰	yang3 ang2	1612
+抚	fu3	1613
+慈	ci2	1614
+扶	fu2 pu2	1615
+盆	pen2	1616
+仿	fang3 pang2	1617
+炼	lian4	1618
+纲	gang1	1619
+倘	tang3 chang2	1620
+碗	wan3	1621
+杰	jie2	1622
+忧	you1 you4	1623
+惜	xi1	1624
+扫	sao3 sao4	1625
+暂	zan4	1626
+祝	zhu4 zhou4 chu4	1627
+跨	kua4 ku4 kua1 kua3	1628
+渔	yu2	1629
+宾	bin1	1630
+漫	man4	1631
+寿	shou4	1632
+猪	zhu1	1633
+涌	yong3 chong1	1634
+凝	ning2	1635
+邻	lin2	1636
+赴	fu4	1637
+恰	qia4	1638
+劝	quan4	1639
+仇	chou2 qiu2 ju1	1640
+践	jian4	1641
+顷	qing3	1642
+赋	fu4	1643
+悄	qiao1 qiao3 qiao4	1644
+莱	lai2	1645
+拟	ni3	1646
+贤	xian2	1647
+愤	fen4	1648
+姆	mu3	1649
+乏	fa2	1650
+轰	hong1	1651
+粒	li4	1652
+逼	bi1	1653
+傅	fu4 fu1	1654
+陕	shan3	1655
+昆	kun1 hun2 kun4	1656
+溶	rong2	1657
+葬	zang4	1658
+燃	ran2	1659
+魂	hun2	1660
+挺	ting3 ting2	1661
+腊	la4 xi1	1662
+耐	nai4 neng2	1663
+犹	you2 you4	1664
+辉	hui1	1665
+乳	ru3	1666
+陪	pei2	1667
+颇	po3 po1	1668
+斜	xie2 xia2 cha2 ye2	1669
+棋	qi2 ji1	1670
+殑	qing2 jing1 jing4	1671
+熊	xiong2	1672
+浅	qian3 jian1	1673
+沈	shen3 chen2 tan2	1674
+姊	zi3	1675
+返	fan3	1676
+翼	yi4	1677
+丧	sang4 sang1	1678
+拖	tuo1 chi3	1679
+惨	can3	1680
+俊	jun4 shun4 dun1	1681
+驱	qu1	1682
+袖	xiu4	1683
+惠	hui4	1684
+涂	tu2 chu2 ye2	1685
+添	tian1 tian4	1686
+牵	qian1	1687
+咸	xian2 jian3 jian1	1688
+详	xiang2	1689
+碰	peng4	1690
+割	ge1	1691
+侯	hou2 hou4	1692
+纤	xian1 qian4	1693
+柔	rou2	1694
+档	dang4	1695
+糊	hu2 hu1 hu4	1696
+岂	qi3 kai3	1697
+跪	gui4	1698
+拒	ju4 ju3	1699
+覆	fu4	1700
+绣	xiu4	1701
+吓	xia4 he4 ha4	1702
+宿	su4 xiu3 xiu4 qi1	1703
+偶	ou3	1704
+揭	jie1 qi4 he2	1705
+赖	lai4	1706
+烤	kao3	1707
+卢	lu2	1708
+娃	wa2 wa1 gui4	1709
+颗	ke1	1710
+邮	you2	1711
+扇	shan4 shan1	1712
+伐	fa2	1713
+循	xun2	1714
+衰	shuai1 suo1 cui1	1715
+弦	xian2	1716
+凯	kai3	1717
+羽	yu3 hu4	1718
+枚	mei2	1719
+帅	shuai4	1720
+锁	suo3	1721
+疏	shu1	1722
+搭	da1 ta4	1723
+俱	ju4 ju1	1724
+帐	zhang4	1725
+胶	jiao1 xiao2	1726
+赫	he4 shi4	1727
+鐨	fei4	1728
+埋	mai2 man2	1729
+蒸	zheng1	1730
+壳	ke2 qiao4	1731
+剉	cuo4	1732
+彼	bi3	1733
+脏	zang4 zang1	1734
+箱	xiang1	1735
+浙	zhe4	1736
+弯	wan1	1737
+瓜	gua1	1738
+挡	dang3 dang4	1739
+拱	gong3 ju2	1740
+筹	chou2	1741
+疆	jiang1 jiang4	1742
+肿	zhong3	1743
+膜	mo2	1744
+刷	shua1 shua4	1745
+杆	gan1 gan3 gan4	1746
+凶	xiong1	1747
+债	zhai4	1748
+甜	tian2	1749
+泡	pao4 pao1 pao2	1750
+玄	xuan2 xuan4	1751
+贾	jia3 gu3	1752
+谱	pu3	1753
+夹	jia1 ga1 jia2	1754
+乾	qian2 gan1	1755
+遣	qian3 qian4	1756
+薪	xin1	1757
+灌	guan4 huan4	1758
+咬	yao3 jiao1 yao1 jiao3	1759
+尘	chen2	1760
+填	tian2 tian3 chen2 zhen4	1761
+廊	lang2	1762
+钻	zuan1 zuan4	1763
+丛	cong2	1764
+狼	lang2 lang3 lang4 hang3	1765
+牢	lao2 lao4 lou2	1766
+脊	ji2 ji3	1767
+熙	xi1 yi2	1768
+卒	zu2 cu4 cui4	1769
+碑	bei1	1770
+漠	mo4	1771
+躲	duo3	1772
+削	xue1 xiao1 qiao4 shao4	1773
+徽	hui1	1774
+踏	ta4 ta1	1775
+贺	he4	1776
+朵	duo3	1777
+遵	zun1	1778
+狠	hen3 yan2 ken3 hang3	1779
+菲	fei1 fei3 fei4	1780
+撒	sa1 sa3	1781
+扰	rao3 you4	1782
+蛇	she2 yi2 tuo2 chi2	1783
+锡	xi1	1784
+炉	lu2	1785
+纹	wen2 wen4	1786
+匹	pi3	1787
+亏	kui1 yu2	1788
+鉴	jian4	1789
+慕	mu4	1790
+跌	die1 die2 tu2	1791
+慌	huang1 huang3 huang5	1792
+穆	mu4	1793
+邀	yao1	1794
+芳	fang1	1795
+爬	pa2	1796
+豫	yu4 xie4 shu1	1797
+吾	wu2 yu2 ya2	1798
+奸	jian1 gan1	1799
+棒	bang4	1800
+淮	huai2	1801
+捷	jie2 qie4 cha1	1802
+耕	geng1	1803
+艘	sou1	1804
+齿	chi3	1805
+醉	zui4	1806
+脂	zhi1 zhi3	1807
+兽	shou4	1808
+滴	di1	1809
+盈	ying2	1810
+卵	luan3 kun1	1811
+滋	zi1 ci2 xuan2	1812
+柴	chai2 ci1 zhai4 zi4	1813
+溪	xi1 qi1	1814
+妃	fei1 pei4	1815
+浠	xi1	1816
+碍	ai4	1817
+瓶	ping2	1818
+辩	bian4	1819
+遂	sui4 sui2	1820
+怨	yuan4 yun4	1821
+拨	bo1	1822
+肌	ji1 ji4	1823
+俘	fu2	1824
+挖	wa1	1825
+恒	heng2	1826
+励	li4	1827
+鸣	ming2	1828
+肝	gan1	1829
+腔	qiang1 kong4	1830
+偿	chang2	1831
+秒	miao3	1832
+拦	lan2	1833
+允	yun3 yuan2	1834
+塑	su4	1835
+拆	chai1 che4 chi4 ca1	1836
+靖	jing4	1837
+耗	hao4 mao2 mao4	1838
+凌	ling2 ling4	1839
+披	pi1	1840
+胁	xie2	1841
+吏	li4	1842
+纽	niu3	1843
+烂	lan4	1844
+尝	chang2	1845
+垸	yuan4 huan2	1846
+辟	pi4 bi4 mi3 pi1	1847
+耶	ye2 ye1 xie2	1848
+艰	jian1	1849
+佩	pei4	1850
+敦	dun1 dui1 tuan2 diao1	1851
+疼	teng2	1852
+荐	jian4	1853
+厘	li2 chan2	1854
+匠	jiang4	1855
+柏	bai3 bo2 bo4	1856
+悠	you1	1857
+壤	rang3	1858
+拾	shi2 she4 jie4	1859
+乔	qiao2	1860
+轴	zhou2 zhou4	1861
+妖	yao1 jiao3	1862
+喷	pen1 pen4	1863
+掩	yan3 yan4	1864
+璃	li2	1865
+孟	meng4	1866
+轨	gui3	1867
+歇	xie1 ya4	1868
+猜	cai1	1869
+晨	chen2	1870
+坊	fang1 fang2	1871
+桑	sang1	1872
+堤	di1 ti2 di3 shi2	1873
+畅	chang4	1874
+瞎	xia1	1875
+氨	an1	1876
+辨	bian4 bian3 ban4 pian4	1877
+鞋	xie2 wa1	1878
+昏	hun1 hun4	1879
+恭	gong1	1880
+畜	chu4 xu4	1881
+浩	hao4 gao3 ge2	1882
+迪	di2	1883
+雾	wu4	1884
+丢	diu1	1885
+咨	zi1	1886
+擦	ca1	1887
+窝	wo1	1888
+洁	jie2 ji2	1889
+飘	piao1	1890
+捉	zhuo1	1891
+搬	ban1 su4	1892
+奈	nai4	1893
+肤	fu1	1894
+愁	chou2 qiao3 jiu1	1895
+砖	zhuan1	1896
+辣	la4	1897
+幽	you1	1898
+嘛	ma5 ma2	1899
+赢	ying2	1900
+藕	ou3	1901
+挤	ji3	1902
+舒	shu1 yu4	1903
+狮	shi1	1904
+耀	yao4	1905
+诊	zhen3	1906
+扣	kou4	1907
+篮	lan2	1908
+尿	niao4 sui1	1909
+唤	huan4	1910
+梯	ti1 ti2	1911
+勾	gou1 gou4	1912
+霍	huo4 he4 suo3	1913
+舌	she2 gua1	1914
+侠	xia2	1915
+筋	jin1 qian2	1916
+枢	shu1	1917
+屏	ping2 bing3 bing4 bing1	1918
+衙	ya2 yu2 yu4	1919
+殷	yin1 yan1 yin3	1920
+栏	lan2	1921
+纠	jiu1	1922
+链	lian4	1923
+恋	lian4	1924
+惧	ju4	1925
+笼	long2 long3	1926
+寸	cun4 cun3	1927
+冶	ye3	1928
+弥	mi2	1929
+晃	huang3 huang4	1930
+叙	xu4	1931
+吊	diao4	1932
+哩	li1 li5 li4 li3	1933
+稿	gao3	1934
+娜	na4 nuo2	1935
+剥	bo1 bao1 pu1	1936
+拼	pin1 bing4	1937
+欺	qi1	1938
+榜	bang3 beng1 bang4 pang2	1939
+囊	nang2 nang1	1940
+汪	wang1 wang3 hong2	1941
+逆	ni4	1942
+骗	pian4	1943
+堪	kan1 chen3	1944
+猎	lie4 xi1 que4	1945
+棺	guan1 guan4	1946
+胎	tai1	1947
+俩	lia3 liang3	1948
+郊	jiao1	1949
+掘	jue2 ku1	1950
+匆	cong1	1951
+缝	feng4 feng2	1952
+乙	yi3 yi4 jue2	1953
+藻	zao3	1954
+携	xie2	1955
+慧	hui4	1956
+函	han2	1957
+辱	ru3	1958
+扯	che3	1959
+嫩	nen4	1960
+癌	ai2 yan2	1961
+悟	wu4	1962
+滩	tan1	1963
+祸	huo4	1964
+秉	bing3	1965
+慰	wei4	1966
+驰	chi2	1967
+狱	yu4	1968
+砍	kan3	1969
+糕	gao1	1970
+漏	lou4 lou2	1971
+吞	tun1 tian1	1972
+纬	wei3	1973
+茅	mao2	1974
+渠	qu2 ju4	1975
+催	cui1	1976
+踪	zong1	1977
+叛	pan4	1978
+浑	hun2	1979
+牲	sheng1	1980
+杖	zhang4	1981
+鞭	bian1	1982
+腺	xian4	1983
+邪	xie2 ya2 ye2 xu2	1984
+欣	xin1	1985
+汝	ru3	1986
+碳	tan4	1987
+彭	peng2 pang2 bang1 peng1	1988
+咐	fu4 fu2	1989
+椒	jiao1	1990
+绳	sheng2	1991
+颈	jing3 geng3	1992
+漆	qi1 qie4	1993
+遥	yao2	1994
+夷	yi2	1995
+郁	yu4	1996
+斑	ban1	1997
+忆	yi4	1998
+阀	fa2	1999
+卑	bei1 bi3 bi4 pi2	2000
+宴	yan4	2001
+抑	yi4	2002
+逻	luo2	2003
+嫁	jia4	2004
+扭	niu3 chou3 zhou3 zhou4	2005
+胃	wei4	2006
+仔	zai3 zi3 zi1	2007
+恼	nao3	2008
+贪	tan1	2009
+兆	zhao4	2010
+庸	yong1 yong2	2011
+屽	han4 an4	2012
+僭	jian4 zen4	2013
+疯	feng1	2014
+侦	zhen1	2015
+鹰	ying1	2016
+驶	shi3	2017
+斩	zhan3	2018
+鹤	he4	2019
+猴	hou2	2020
+蜂	feng1	2021
+瘦	shou4	2022
+赐	ci4	2023
+闷	men4 men1	2024
+柄	bing3	2025
+椅	yi3 yi1	2026
+轿	jiao4	2027
+拓	tuo4 ta4 zhi2	2028
+扮	ban4 fen3 fen1 huo3	2029
+砂	sha1	2030
+傻	sha3	2031
+粘	zhan1 nian2	2032
+辐	fu2	2033
+啥	sha2 sha4	2034
+鏄	tuan2	2035
+伪	wei3	2036
+抛	pao1	2037
+玻	bo1	2038
+昂	ang2 yang4	2039
+圳	zhen4 quan3 chou2 huai2	2040
+侨	qiao2	2041
+吟	yin2 yin3 jin4	2042
+刃	ren4	2043
+饱	bao3	2044
+吕	lv3	2045
+玛	ma3	2046
+碱	jian3 xian2	2047
+冯	feng2 ping2	2048
+仓	cang1	2049
+钦	qin1	2050
+哼	heng1 hng5	2051
+庞	pang2	2052
+儒	ru2	2053
+叉	cha1 cha2 cha3 cha4	2054
+泄	xie4 yi4	2055
+臭	chou4 xiu4	2056
+艾	ai4 yi4	2057
+蓉	rong2	2058
+鼠	shu3	2059
+祯	zhen1	2060
+捧	peng3 feng4	2061
+舱	cang1	2062
+坝	ba4	2063
+芙	fu2	2064
+瘤	liu2	2065
+勃	bo2	2066
+敲	qiao1	2067
+帽	mao4	2068
+吻	wen3	2069
+契	qi4 xie4 qie4 jie2	2070
+舟	zhou1	2071
+夸	kua1 kua4 kua3	2072
+葡	pu2 bei4	2073
+剪	jian3	2074
+抖	dou3	2075
+霸	ba4 po4	2076
+艳	yan4	2077
+宸	chen2	2078
+聪	cong1	2079
+仆	pu1 pu2	2080
+躺	tang3 tang4	2081
+瑶	yao2	2082
+谦	qian1	2083
+炭	tan4	2084
+卧	wo4	2085
+袍	pao2 bao4	2086
+猫	mao1 miao2 mao2	2087
+珊	shan1	2088
+溜	liu1 liu4 liu2	2089
+漂	piao1 piao4 piao3 biao1	2090
+衔	xian2	2091
+苍	cang1	2092
+坑	keng1 kang4	2093
+串	chuan4 guan4 quan4	2094
+浆	jiang1 jiang4	2095
+碧	bi4	2096
+巷	xiang4 hang4	2097
+咽	yan4 yan1 ye4 yuan1	2098
+铸	zhu4	2099
+押	ya1 xia2 jia3	2100
+惩	cheng2	2101
+迈	mai4	2102
+锐	rui4	2103
+颤	chan4 zhan4	2104
+疲	pi2	2105
+滨	bin1	2106
+履	lv3	2107
+盒	he2 an1	2108
+宅	zhai2 che4 du4	2109
+喀	ka1 ke4 ke5	2110
+饿	e4	2111
+缠	chan2	2112
+翁	weng1 weng3	2113
+幻	huan4	2114
+逢	feng2 peng2 pang2	2115
+扁	bian3 pian1 bian1 pian2	2116
+旱	han4	2117
+罕	han3 han4	2118
+怜	lian2 ling2 ling3	2119
+姻	yin1	2120
+蓄	xu4	2121
+磷	lin2 lin4 lin3 ling2	2122
+惟	wei2 wei3	2123
+槸	yi4	2124
+帕	pa4 mo4	2125
+掠	lve4 lve3	2126
+稻	dao4	2127
+劫	jie2	2128
+撑	cheng1	2129
+姿	zi1 zi4	2130
+肾	shen4	2131
+胀	zhang4	2132
+慎	shen4 zhen4	2133
+哨	shao4 sao1 xiao1 xiao4	2134
+摔	shuai1	2135
+谨	jin3	2136
+鹅	e2	2137
+丑	chou3	2138
+塘	tang2	2139
+肺	fei4 pei4	2140
+镑	bang4	2141
+趁	chen4 zhen1 chen2 nian3	2142
+蜀	shu3	2143
+兑	dui4 rui4 duo2	2144
+哦	o2 e2 o4	2145
+贞	zhen1	2146
+禧	xi3 xi1	2147
+葛	ge2 ge3	2148
+仲	zhong4	2149
+惑	huo4	2150
+蔡	cai4 sa4 ca1	2151
+踢	ti1 die2	2152
+妥	tuo3	2153
+筒	tong3 dong4 tong2	2154
+诞	dan4	2155
+禀	bing3	2156
+朴	pu3 piao2 po4 pu1	2157
+祀	si4	2158
+饼	bing3	2159
+萄	tao2	2160
+狭	xia2	2161
+澶	chan2 dan4 zhan1	2162
+杩	ma4	2163
+赔	pei2	2164
+绵	mian2	2165
+诱	you4	2166
+卜	bo5 bu3 pu1	2167
+陀	tuo2 duo4	2168
+呵	he1 ha1 a1 a5	2169
+抹	mo3 ma1 mo4	2170
+疫	yi4	2171
+辰	chen2	2172
+顽	wan2	2173
+蓬	peng2 peng4	2174
+摊	tan1	2175
+倡	chang4 chang1	2176
+浦	pu3	2177
+账	zhang4	2178
+矩	ju3	2179
+翠	cui4	2180
+煌	huang2	2181
+茂	mao4	2182
+畏	wei4 wei1 wei3	2183
+劣	lie4	2184
+氛	fen1	2185
+廉	lian2	2186
+鸭	ya1	2187
+瓷	ci2	2188
+戈	ge1	2189
+秩	zhi4	2190
+弗	fu2	2191
+悔	hui3	2192
+尉	wei4 yu4 yun4	2193
+挣	zheng1 zheng4	2194
+拐	guai3	2195
+鼎	ding3 zhen1	2196
+芦	lu2 lu3 hu4	2197
+睁	zheng1	2198
+脾	pi2 pai2 bi4 pi4	2199
+聊	liao2 liu2	2200
+株	zhu1	2201
+枯	ku1 gu1	2202
+纱	sha1	2203
+幺	yao1 mi4	2204
+冻	dong4	2205
+唇	chun2 zhen1 zhen4	2206
+茫	mang2 huang3	2207
+哀	ai1	2208
+芬	fen1	2209
+轩	xuan1	2210
+蛮	man2	2211
+醇	chun2	2212
+棍	gun4 hun4 ao1 gun3	2213
+晕	yun1 yun4	2214
+嫂	sao3	2215
+宙	zhou4	2216
+酷	ku4	2217
+郧	yun2	2218
+欠	qian4	2219
+稷	ji4 ze4	2220
+鹏	peng2	2221
+孕	yun4	2222
+槽	cao2 zao1	2223
+栖	qi1 xi1	2224
+吩	fen1 pen4	2225
+姚	yao2 tiao4 tao2 yao4	2226
+昭	zhao1 zhao4	2227
+罐	guan4	2228
+叠	die2	2229
+墩	dun1	2230
+盼	pan4 fen2	2231
+舆	yu2	2232
+芒	mang2 huang1 huang3 wang2	2233
+酬	chou2	2234
+斥	chi4 che4 zhe4	2235
+捐	juan1 yuan2	2236
+斋	zhai1	2237
+簡	jian3	2238
+眠	mian2 mian3 min3	2239
+脆	cui4	2240
+萧	xiao1	2241
+璋	zhang1	2242
+皱	zhou4	2243
+卿	qing1	2244
+蚀	shi2	2245
+淋	lin2 lin4	2246
+卓	zhuo2 zhuo1	2247
+翰	han4	2248
+钉	ding1 ding4	2249
+棣	di4 ti4 dai4	2250
+丫	ya1	2251
+宰	zai3	2252
+阐	chan3	2253
+翅	chi4	2254
+沃	wo4	2255
+挨	ai1 ai2	2256
+霖	lin2	2257
+哄	hong3 hong1 hong4	2258
+爵	jue2	2259
+涔	cen2 qian2 zan4	2260
+衫	shan1	2261
+逊	xun4	2262
+铭	ming2	2263
+戚	qi1 cu4	2264
+旺	wang4	2265
+硕	shuo4	2266
+擅	shan4	2267
+嫌	xian2	2268
+赌	du3	2269
+隋	sui2 duo4 tuo3 tuo1	2270
+肖	xiao4 xiao1	2271
+饶	rao2	2272
+沪	hu4	2273
+雇	gu4 hu4	2274
+罩	zhao4	2275
+煎	jian1 jian4 jian3	2276
+丐	gai4	2277
+掷	zhi4 zhi1	2278
+誓	shi4	2279
+摘	zhai1	2280
+竴	cun1	2281
+冤	yuan1	2282
+坤	kun1	2283
+屁	pi4	2284
+竭	jie2	2285
+屾	shen1	2286
+宛	wan3 yuan1 yun3 yu4	2287
+菱	ling2	2288
+厌	yan4	2289
+矮	ai3	2290
+潭	tan2 xun2 yin3 dan4	2291
+渊	yuan1	2292
+俺	an3 yan4	2293
+崖	ya2	2294
+氢	qing1	2295
+棚	peng2	2296
+喇	la3 la2 la1 la5	2297
+涵	han2 han4	2298
+裕	yu4	2299
+溃	kui4 hui4	2300
+堵	du3 zhe3 du1	2301
+媳	xi2	2302
+抄	chao1 suo1 chao4 chao3	2303
+鍙	hu4	2304
+怔	zheng1 zheng4	2305
+蒂	di4	2306
+肢	zhi1 shi4	2307
+瑜	yu2	2308
+泌	mi4 bi4	2309
+甫	fu3 fu1 pu3	2310
+檐	yan2 dan1	2311
+鏈	lian4 lian2	2312
+寂	ji4	2313
+颠	dian1	2314
+撰	zhuan4 xuan3 suan4	2315
+逝	shi4	2316
+霜	shuang1	2317
+羞	xiu1	2318
+铅	qian1 yan2	2319
+佐	zuo3	2320
+帖	tie1 tie3 tie4	2321
+硫	liu2 chu4	2322
+蹈	dao3	2323
+鍦	shi1 she2	2324
+瞬	shun4	2325
+痕	hen2 gen4	2326
+爽	shuang3 shuang1	2327
+挽	wan3	2328
+禅	chan2 shan4	2329
+娶	qu3 ju1 shu1	2330
+柯	ke1	2331
+屯	tun2 zhun1	2332
+韵	yun4	2333
+婴	ying1	2334
+悦	yue4	2335
+肴	yao2	2336
+螺	luo2	2337
+凑	cou4	2338
+兹	zi1 ci2	2339
+烛	zhu2 chong2	2340
+歼	jian1	2341
+毅	yi4	2342
+杉	shan1 sha1	2343
+慨	kai3	2344
+钧	jun1	2345
+渗	shen4	2346
+蜜	mi4	2347
+遮	zhe1	2348
+窑	yao2	2349
+谐	xie2	2350
+厦	sha4 xia4	2351
+柜	gui4 ju3	2352
+匈	xiong1	2353
+喉	hou2	2354
+愧	kui4	2355
+栽	zai1 zai4	2356
+扔	reng1 reng4	2357
+苯	ben3	2358
+谊	yi4	2359
+肆	si4 ti4	2360
+霞	xia2	2361
+吵	chao3 chao1 miao3 chao4	2362
+屼	wu4	2363
+笉	qin3	2364
+夕	xi1 yi4	2365
+壶	hu2	2366
+赚	zhuan4 zuan4	2367
+尹	yin3 yun2	2368
+窄	zhai3	2369
+弓	gong1	2370
+谭	tan2	2371
+盲	mang2	2372
+勋	xun1	2373
+饲	si4	2374
+窟	ku1	2375
+俞	yu2 shu4	2376
+嗣	si4	2377
+煮	zhu3	2378
+巾	jin1	2379
+裤	ku4	2380
+膨	peng2 peng4	2381
+奠	dian4 ting2 ding4 zheng4	2382
+瞪	deng4	2383
+珞	luo4 li4	2384
+愚	yu2	2385
+膏	gao1 gao4	2386
+喘	chuan3	2387
+姜	jiang1	2388
+膀	bang3 pang1 pang2 bang4	2389
+蔬	shu1 shu3	2390
+糟	zao1	2391
+僚	liao2 liao3 lao3	2392
+匾	bian3	2393
+妄	wang4 wang2	2394
+畴	chou2	2395
+喂	wei4	2396
+沔	mian3	2397
+耻	chi3	2398
+牺	xi1	2399
+旭	xu4	2400
+妨	fang2 fang1	2401
+硅	gui1 he4	2402
+崩	beng1	2403
+雌	ci2	2404
+陛	bi4	2405
+卸	xie4	2406
+砸	za2	2407
+贩	fan4	2408
+竖	shu4	2409
+佸	huo2	2410
+攀	pan1	2411
+晒	shai4	2412
+伞	san3	2413
+惹	re3 ruo4	2414
+裹	guo3	2415
+屠	tu2	2416
+汁	zhi1 xie2 shi2	2417
+擒	qin2	2418
+鳞	lin2	2419
+佣	yong1 yong4	2420
+渴	ke3 jie2 kai4 he2	2421
+浣	huan4	2422
+叩	kou4	2423
+龟	gui1 jun1 qiu1	2424
+雀	que4 qiao1 qiao3	2425
+掀	xian1 hen2	2426
+唉	ai1 ai4 ai3	2427
+泼	po1	2428
+亥	hai4 jie1	2429
+僵	jiang1	2430
+屡	lv3	2431
+瞒	man2	2432
+哊	you4	2433
+璇	xuan2	2434
+厮	si1	2435
+刮	gua1	2436
+钩	gou1	2437
+桐	tong2 tong1 dong4	2438
+谅	liang4	2439
+隙	xi4	2440
+丞	cheng2 sheng4 zheng1 zheng3	2441
+盯	ding1 cheng2	2442
+霉	mei2	2443
+侄	zhi2	2444
+逸	yi4	2445
+浸	jin4 qin1	2446
+爪	zhao3 zhua3	2447
+阙	que1 que4	2448
+坟	fen2	2449
+咳	ke2 hai1 hai2 gai1	2450
+宠	chong3	2451
+脖	bo2 bo1	2452
+彪	biao1	2453
+朕	zhen4	2454
+虹	hong2 jiang4 hong4 gong4	2455
+衍	yan3 yan2	2456
+甸	dian1 dian4 tian2 sheng4	2457
+鳍	qi2	2458
+讼	song4	2459
+虾	xia1 ha2	2460
+芝	zhi1	2461
+涛	tao1	2462
+巩	gong3	2463
+熔	rong2	2464
+峻	jun4	2465
+怖	bu4	2466
+嘿	hei1 mo4 mu4	2467
+磕	ke1 ke3	2468
+洒	sa3 xi3 xian3 sen3	2469
+掏	tao1 tao2	2470
+枣	zao3	2471
+滞	zhi4	2472
+鈥	huo3	2473
+舅	jiu4	2474
+昔	xi1 cuo4	2475
+哑	ya3 ya1	2476
+焕	huan4	2477
+娱	yu2	2478
+芯	xin1 xin4	2479
+衷	zhong1 zhong4	2480
+捞	lao1	2481
+卦	gua4	2482
+旬	xun2 jun1	2483
+矣	yi3 xian2	2484
+茨	ci2	2485
+蜡	la4 qu4 zha4 ji2	2486
+喻	yu4 yu2	2487
+挪	nuo2	2488
+婶	shen3	2489
+琉	liu2	2490
+枕	zhen3 chen2	2491
+娇	jiao1	2492
+豹	bao4	2493
+厨	chu2	2494
+傲	ao4 ao2	2495
+腕	wan4	2496
+巢	chao2 chao4	2497
+氯	lv4	2498
+燥	zao4 sao4	2499
+焚	fen2 fen4	2500
+乖	guai1	2501
+嘱	zhu3	2502
+禄	lu4	2503
+赠	zeng4	2504
+晌	shang3	2505
+鍚	yang2	2506
+琦	qi2	2507
+铃	ling2	2508
+雁	yan4	2509
+姨	yi2	2510
+蹄	ti2 di4	2511
+焰	yan4	2512
+虏	lu3	2513
+鍒	rou2	2514
+粑	ba1	2515
+饥	ji1	2516
+潘	pan1 pan4 bo1 pan2	2517
+兀	wu4 wu1	2518
+捏	nie1	2519
+缔	di4	2520
+歪	wai1 wai3	2521
+蕴	yun4	2522
+鸦	ya1	2523
+嘻	xi1	2524
+俯	fu3	2525
+锻	duan4	2526
+骤	zhou4	2527
+庵	an1 yan3 e4	2528
+吁	xu1 yu1 yu4	2529
+剿	jiao3 chao1	2530
+禽	qin2	2531
+勉	mian3	2532
+膝	xi1	2533
+捣	dao3	2534
+茎	jing1	2535
+晴	qing2	2536
+厢	xiang1	2537
+匀	yun2 jun1 yun4	2538
+灏	hao4	2539
+涯	ya2	2540
+梨	li2	2541
+蒲	pu2 bo2	2542
+驼	tuo2	2543
+匪	fei3 fei1 fen1	2544
+撕	si1 xi1	2545
+嗯	n2 ng2 ng3 ng4	2546
+樊	fan2 fan4	2547
+搏	bo2	2548
+缚	fu4	2549
+垄	long3	2550
+寓	yu4	2551
+愣	leng4	2552
+斌	bin1	2553
+麋	mi2	2554
+劈	pi1 pi3	2555
+旷	kuang4	2556
+舵	duo4	2557
+薛	xue1	2558
+沸	fei4 fu2	2559
+丸	wan2	2560
+泳	yong3	2561
+绸	chou2	2562
+炬	ju4	2563
+缴	jiao3 zhuo2	2564
+寰	huan2 xian4	2565
+贱	jian4	2566
+躯	qu1	2567
+褐	he4	2568
+酶	mei2	2569
+嚷	rang3 rang1	2570
+拌	ban4 pan1	2571
+颂	song4	2572
+帜	zhi4	2573
+陡	dou3	2574
+鍏	wei2	2575
+募	mu4 bo2	2576
+佑	you4	2577
+皖	wan3 huan4	2578
+鎴	xi2	2579
+绑	bang3	2580
+啡	fei1 pei4 pai2 pei1	2581
+仑	lun2	2582
+麓	lu4	2583
+鏉	shou4 sou1	2584
+帘	lian2 chen2	2585
+镖	biao1	2586
+钠	na4	2587
+刹	sha1 cha4	2588
+妆	zhuang1	2589
+禾	he2	2590
+藤	teng2	2591
+弊	bi4	2592
+痴	chi1	2593
+哇	wa5 wa1 gui1 hua2	2594
+凰	huang2	2595
+歧	qi2	2596
+驴	lv2	2597
+铝	lv3	2598
+闸	zha2	2599
+喃	nan2 nan3	2600
+滥	lan4	2601
+耍	shua3	2602
+桶	tong3	2603
+酱	jiang4	2604
+惶	huang2	2605
+躬	gong1	2606
+熬	ao2 ao1	2607
+娥	e2	2608
+剅	lou2 dou1	2609
+啸	xiao4	2610
+淘	tao2	2611
+裙	qun2	2612
+骚	sao1	2613
+亨	heng1 xiang3 peng1	2614
+勘	kan1	2615
+窃	qie4	2616
+挫	cuo4 zuo4	2617
+凿	zao2 zuo4	2618
+塌	ta1 da1	2619
+咖	ka1 ga1 jia1	2620
+垫	dian4	2621
+芽	ya2	2622
+凸	tu1	2623
+钙	gai4	2624
+框	kuang1 kuang4 kuang2	2625
+哟	yo1 yo5	2626
+翔	xiang2	2627
+逮	dai3 dai4 di4	2628
+舶	bo2	2629
+锥	zhui1	2630
+怡	yi2	2631
+魄	po4 bo2 tuo4	2632
+灶	zao4	2633
+浴	yu4	2634
+蔽	bi4 bie1 pie1	2635
+橡	xiang4	2636
+懒	lan3	2637
+硝	xiao1 qiao4	2638
+晰	xi1	2639
+盏	zhan3	2640
+赦	she4 ce4	2641
+庐	lu2	2642
+谕	yu4	2643
+鄙	bi3	2644
+拂	fu2 bi4 pi4 fei4	2645
+菩	pu2 bei4 bo2	2646
+栗	li4 lie4	2647
+琳	lin2	2648
+沼	zhao3	2649
+圭	gui1	2650
+屿	yu3	2651
+砌	qi4 qie4	2652
+倚	yi3 ji1 yi1	2653
+棵	ke1 kuan3 ke3	2654
+瑰	gui1	2655
+羲	xi1	2656
+酿	niang4 niang2	2657
+诈	zha4	2658
+锌	xin1	2659
+杏	xing4	2660
+婉	wan3	2661
+沦	lun2	2662
+卤	lu3 xi1	2663
+躁	zao4	2664
+斧	fu3	2665
+淳	chun2 zhun1 zhun3	2666
+兔	tu4 tu2 chan1	2667
+凛	lin3	2668
+哎	ai1	2669
+阮	ruan3 yuan2	2670
+淫	yin2 yan4 yao2	2671
+剖	pou1 po3	2672
+蕲	qi2	2673
+烹	peng1	2674
+姥	lao3 mu3	2675
+咕	gu1 gu5	2676
+蚕	can2 tian3	2677
+兜	dou1	2678
+璧	bi4	2679
+搅	jiao3	2680
+帆	fan1 fan2 fan4	2681
+暇	xia2 xia4 jia3	2682
+趟	tang4 zheng1 zheng4 cheng2	2683
+裸	luo3	2684
+購	gou4	2685
+粹	cui4 sui4	2686
+吼	hou3	2687
+哗	hua1 hua2	2688
+冀	ji4	2689
+呜	wu1	2690
+瞻	zhan1	2691
+搁	ge1 ge2	2692
+乞	qi3 qi4	2693
+骇	hai4	2694
+炕	kang4 hang1	2695
+垮	kua3	2696
+拘	ju1 gou1 ju3 ju2	2697
+岃	ren4	2698
+嵌	qian4 han3 kan4	2699
+笛	di2	2700
+鹃	juan1	2701
+菊	ju2	2702
+淀	dian4	2703
+肪	fang2	2704
+鞍	an1	2705
+愉	yu2 tou1 yu3	2706
+犬	quan3	2707
+弧	hu2	2708
+蹲	dun1 zun2 cun2 zun1	2709
+椎	chui2 zhui1	2710
+阎	yan2	2711
+浏	liu2	2712
+诵	song4	2713
+烘	hong1	2714
+榴	liu2	2715
+腥	xing1	2716
+裘	qiu2	2717
+萝	luo2	2718
+颊	jia2	2719
+蟹	xie4	2720
+灿	can4	2721
+摧	cui1 zui4 cuo4	2722
+棱	leng2 leng1 ling2 leng4	2723
+琼	qiong2	2724
+骄	jiao1	2725
+凄	qi1	2726
+怯	qie4	2727
+淑	shu1 chu4	2728
+梢	shao1 shao4 xiao1 sao4	2729
+丙	bing3 bing4	2730
+暮	mu4	2731
+媚	mei4	2732
+钊	zhao1	2733
+沫	mo4	2734
+糯	nuo4	2735
+驳	bo2	2736
+崔	cui1	2737
+谏	jian4	2738
+炳	bing3	2739
+畔	pan4	2740
+缅	mian3	2741
+襟	jin1	2742
+锤	chui2	2743
+觅	mi4	2744
+鍑	fu4	2745
+拢	long3	2746
+胪	lu2	2747
+诀	jue2	2748
+奢	she1	2749
+苹	ping2 peng1	2750
+叮	ding1	2751
+榨	zha4	2752
+瀹	yue4 yao4	2753
+沾	zhan1 tian1 dian4 chan1	2754
+傚	xiao4	2755
+渝	yu2 yu1	2756
+枉	wang3 kuang2	2757
+辜	gu1	2758
+髓	sui3	2759
+坠	zhui4	2760
+瑟	se4	2761
+棕	zong1	2762
+萍	ping2	2763
+贿	hui4	2764
+泣	qi4 li4 se4	2765
+嫣	yan1	2766
+峨	e2	2767
+憾	han4 dan4	2768
+胺	an4 e4	2769
+甩	shuai3	2770
+陂	bei1 pi2 bi4 po1	2771
+寇	kou4	2772
+烯	xi1	2773
+钓	diao4	2774
+瞅	chou3	2775
+沧	cang1	2776
+坪	ping2	2777
+暑	shu3	2778
+耸	song3	2779
+垒	lei3	2780
+傍	bang4 pang2 beng1 peng2	2781
+睹	du3	2782
+垜	duo3 duo4	2783
+薯	shu3	2784
+溢	yi4	2785
+鏃	zu2 chuo4	2786
+谜	mi2 mei4	2787
+咋	za3 ze2 zha1 zha4	2788
+缁	zi1	2789
+嗓	sang3	2790
+贬	bian3	2791
+窜	cuan4	2792
+戟	ji3	2793
+葱	cong1 chuang1	2794
+屑	xie4	2795
+湁	chi4	2796
+胚	pei1	2797
+犁	li2	2798
+莎	sha1 suo1 sui1	2799
+囚	qiu2	2800
+颖	ying3	2801
+诡	gui3	2802
+腻	ni4	2803
+藩	fan1 fan2	2804
+彦	yan4 pan2	2805
+勫	fan1	2806
+巍	wei1	2807
+痒	yang3 yang2	2808
+蹇	jian3	2809
+芷	zhi3	2810
+赣	gan4	2811
+湪	tuan4 nuan3	2812
+沐	mu4	2813
+膊	bo2 po4 lie4	2814
+婢	bi4	2815
+粤	yue4	2816
+喧	xuan1 xuan3	2817
+逛	guang4 kuang2	2818
+贮	zhu4	2819
+恍	huang3 guang1	2820
+菇	gu1	2821
+諲	yin1	2822
+邢	xing2 geng3	2823
+绮	qi3	2824
+厥	jue2	2825
+澄	cheng2 deng4	2826
+邵	shao4	2827
+耽	dan1	2828
+讽	feng3 feng4	2829
+衬	chen4	2830
+恕	shu4	2831
+烫	tang4	2832
+毯	tan3	2833
+仕	shi4	2834
+昼	zhou4	2835
+闽	min3	2836
+拚	pan4 bian4 fen4 fan1	2837
+勿	wu4 mo4	2838
+繖	san3	2839
+桓	huan2	2840
+钾	jia3	2841
+膛	tang2 tang1	2842
+歉	qian4	2843
+膳	shan4	2844
+詹	zhan1 dan4	2845
+坎	kan3 kan4	2846
+敛	lian3	2847
+碌	lu4 liu4 luo4	2848
+狄	di2 ti4	2849
+沽	gu1 gu3	2850
+侮	wu3	2851
+垱	dang4	2852
+寝	qin3	2853
+妾	qie4	2854
+嗽	sou4 shuo4 shu4	2855
+埔	pu3 bu4	2856
+眷	juan4	2857
+揪	jiu1	2858
+牡	mu3	2859
+毙	bi4	2860
+荫	yin1 yin4	2861
+涡	wo1 guo1	2862
+鍐	zong1	2863
+桩	zhuang1	2864
+锣	luo2	2865
+釜	fu3	2866
+瀛	ying2	2867
+缮	shan4	2868
+梳	shu1	2869
+揽	lan3	2870
+咀	ju3 zui3	2871
+雍	yong1	2872
+铲	chan3	2873
+倦	juan4	2874
+岱	dai4	2875
+厄	e4 e3	2876
+弘	hong2	2877
+淤	yu1	2878
+尴	gan1	2879
+玲	ling2	2880
+鎵	jia1	2881
+祠	ci2 si4	2882
+恳	ken3	2883
+粥	zhou1 yu4	2884
+衢	qu2	2885
+戳	chuo1	2886
+秃	tu1	2887
+瀑	pu4 bao4 bo2	2888
+搂	lou3 lou1	2889
+迭	die2 yi4 da2	2890
+垃	la1 la5	2891
+缸	gang1	2892
+郝	hao3 shi4	2893
+挠	nao2	2894
+莽	mang3 mang2	2895
+瑙	nao3	2896
+瞄	miao2	2897
+粟	su4	2898
+跋	ba2 bei4	2899
+呐	na4 ne4 na5 nuo4	2900
+歹	dai3 e4 dai1	2901
+豚	tun2 dun1 dun4	2902
+驿	yi4	2903
+圾	ji1 ji2 jie2	2904
+胳	ge1 ge2 ga1	2905
+魁	kui2 kui3 kuai4	2906
+诧	cha4	2907
+绒	rong2	2908
+鞑	da2	2909
+谎	huang3	2910
+尬	ga4	2911
+陌	mo4	2912
+粬	qu1	2913
+讳	hui4	2914
+蝶	die2 tie1	2915
+咒	zhou4	2916
+裔	yi4	2917
+凳	deng4	2918
+梭	suo1 xun4	2919
+涅	nie4	2920
+杈	cha1 cha4	2921
+泻	xie4	2922
+苇	wei3	2923
+焉	yan1 yi2	2924
+娟	juan1	2925
+迦	jia1 xie4	2926
+巫	wu1	2927
+扒	ba1 pa2 bai4 bie2	2928
+翊	yi4	2929
+敷	fu1	2930
+谣	yao2	2931
+隅	yu2	2932
+撇	pie1 pie3 bie1	2933
+凹	ao1 wa1	2934
+蚁	yi3	2935
+氮	dan4	2936
+苑	yuan4 yuan1 yu4 yun4	2937
+妓	ji4 ji1	2938
+綘	feng2	2939
+潇	xiao1	2940
+禹	yu3	2941
+朽	xiu3	2942
+寮	liao2	2943
+郢	ying3 cheng2	2944
+伽	ga1 jia1 qie2	2945
+粪	fen4	2946
+诛	zhu1	2947
+醋	cu4 zuo4	2948
+栋	dong4	2949
+谴	qian3	2950
+隧	sui4 zhui4	2951
+簇	cu4 chuo4 cou4	2952
+踩	cai3 kui2	2953
+礁	jiao1	2954
+庶	shu4 zhu4 zhe1	2955
+衮	gun3	2956
+笅	jiao3	2957
+堕	duo4 hui1	2958
+噪	zao4	2959
+嘲	chao2 zhao1	2960
+濂	lian2 xian3	2961
+鲟	xun2	2962
+彝	yi2	2963
+柬	jian3	2964
+斐	fei3	2965
+沛	pei4	2966
+卞	bian4 pan2	2967
+篷	peng2	2968
+祁	qi2 zhi3	2969
+耿	geng3	2970
+嚼	jue2 jiao2 jiao4	2971
+宦	huan4	2972
+溯	su4 shuo4	2973
+黔	qian2	2974
+浇	jiao1	2975
+敞	chang3 cheng4 zheng4	2976
+绞	jiao3	2977
+瓣	ban4	2978
+傛	yong3 rong2	2979
+窦	dou4	2980
+蕃	fan1 bo1 fan2 pi2	2981
+嶅	ao2 ao4	2982
+汰	tai4	2983
+鲍	bao4	2984
+遏	e4	2985
+魅	mei4	2986
+槐	huai2	2987
+鞘	qiao4 shao1	2988
+钞	chao1	2989
+徙	xi3 si1	2990
+讶	ya4	2991
+碟	die2 she2	2992
+琐	suo3	2993
+琢	zuo2 zhuo2	2994
+滤	lv4	2995
+嗤	chi1	2996
+鐪	lu3	2997
+蠢	chun3	2998
+锰	meng3	2999
+嵋	mei2	3000
+篘	chou1	3001
+逾	yu2 dou4	3002
+弼	bi4	3003
+绅	shen1	3004
+腑	fu3	3005
+瑚	hu2	3006
+稽	ji1 qi3	3007
+溉	gai4 xie4	3008
+宵	xiao1	3009
+祈	qi2 gui3	3010
+庇	bi4 pi2 pi3	3011
+備	bei4	3012
+蒿	hao1 gao3	3013
+蛛	zhu1	3014
+窍	qiao4	3015
+勬	juan1	3016
+玫	mei2	3017
+煞	sha1 sha4	3018
+笨	ben4	3019
+鸽	ge1	3020
+泵	beng4 pin4 liu2	3021
+袱	fu2	3022
+薇	wei1	3023
+捡	jian3	3024
+堝	guo1 wo1	3025
+拈	nian1 nian3 dian1	3026
+驯	xun4 xun2	3027
+骡	luo2	3028
+肇	zhao4	3029
+砰	peng1 ping1 peng4	3030
+垣	yuan2	3031
+迄	qi4	3032
+斟	zhen1	3033
+灼	zhuo2	3034
+澜	lan2	3035
+漕	cao2 cao4	3036
+萼	e4	3037
+葫	hu2	3038
+鏂	ou1 kou1	3039
+梗	geng3	3040
+洼	wa1 gui1	3041
+筷	kuai4	3042
+僻	pi4	3043
+鳌	ao2	3044
+镶	xiang1	3045
+捆	kun3 hun2	3046
+昧	mei4 wen3 mo4	3047
+跺	duo4	3048
+棘	ji2	3049
+曙	shu3	3050
+滄	cang1	3051
+阜	fu4	3052
+豁	huo1 huo4 hua2	3053
+挟	xie2 jia1	3054
+睿	rui4	3055
+矢	shi3	3056
+湛	zhan4 chen2 dan1 tan2	3057
+酥	su1	3058
+眨	zha3	3059
+惕	ti4	3060
+淹	yan1 yan3	3061
+岔	cha4	3062
+稼	jia4	3063
+邹	zou1	3064
+逵	kui2 kui3	3065
+灞	ba4	3066
+揉	rou2	3067
+俭	jian3	3068
+蛙	wa1 jue2	3069
+匣	xia2	3070
+陋	lou4	3071
+盔	kui1	3072
+羌	qiang1	3073
+缆	lan3	3074
+聂	nie4	3075
+莉	li4 li2 chi2	3076
+抒	shu1	3077
+痰	tan2	3078
+湴	ban4 pan2	3079
+慷	kang1	3080
+後	hou4	3081
+懈	xie4	3082
+芜	wu2	3083
+琛	chen1	3084
+骆	luo4	3085
+扳	ban1 pan1	3086
+汛	xun4	3087
+悍	han4	3088
+呕	ou3 ou1 ou4	3089
+岀	chu1	3090
+虞	yu2	3091
+瑕	xia2	3092
+酚	fen1	3093
+伺	ci4 si4	3094
+細	xi4	3095
+拽	zhuai1 zhuai4 ye4	3096
+羡	xian4 yan2 yi2	3097
+鐗	jian3	3098
+鍔	e4	3099
+蔗	zhe4	3100
+滇	dian1 tian2 zhen1	3101
+苔	tai2 tai1	3102
+彬	bin1 ban1	3103
+拇	mu3	3104
+冥	ming2 mian2 mian4	3105
+鍗	ti2	3106
+厕	ce4 si5	3107
+絮	xu4 chu4 nv4 na4	3108
+藉	ji2 jie4	3109
+窥	kui1	3110
+羹	geng1 lang2	3111
+奕	yi4	3112
+閲	yue4	3113
+铮	zheng1 zheng4	3114
+矶	ji1	3115
+夊	sui1	3116
+晖	hui1	3117
+匕	bi3 pin4	3118
+逗	dou4 zhu4 tou2 qi2	3119
+傗	chu4	3120
+哺	bu3 bu1 fu3	3121
+倪	ni2 ni4 nie4	3122
+怠	dai4 yi2	3123
+瞩	zhu3	3124
+窖	jiao4 zao4	3125
+檀	tan2 shan4	3126
+蕉	jiao1 qiao2 qiao1	3127
+缀	zhui4	3128
+苕	shao2 tiao2	3129
+猿	yuan2	3130
+浊	zhuo2	3131
+瞥	pie1 bi4	3132
+簿	bu4 bo2	3133
+璁	cong1	3134
+缉	ji1 qi1	3135
+皋	gao1 hao2 gu1	3136
+魦	sha1 suo1	3137
+楠	nan2	3138
+萌	meng2 ming2	3139
+斡	wo4 guan3	3140
+焖	men4	3141
+揖	yi1 ji2	3142
+祺	qi2	3143
+鍥	qie4	3144
+烷	wan2	3145
+芋	yu4 yu2 xu1 yu3	3146
+绽	zhan4	3147
+侗	dong4 tong1 tong2 tong3	3148
+匙	shi5 chi2	3149
+谬	miu4	3150
+睦	mu4	3151
+橙	cheng2 deng4 chen2	3152
+剌	la2 la4	3153
+撼	han4	3154
+撮	cuo1 zuo3 zui4 zuan1	3155
+熏	xun1 xun4	3156
+碾	nian3	3157
+亢	kang4 gang1 geng1	3158
+垦	ken3 yin2	3159
+逍	xiao1	3160
+彰	zhang1	3161
+佃	dian4 tian2	3162
+邑	yi4 e4	3163
+梓	zi3	3164
+啪	pa1	3165
+诰	gao4	3166
+嗗	wa1 gu1	3167
+驹	ju1	3168
+嗡	weng1 weng3	3169
+羁	ji1	3170
+敝	bi4	3171
+汞	gong3	3172
+嚣	xiao1 ao2	3173
+辫	bian4	3174
+蝇	ying2	3175
+汹	xiong1	3176
+沅	yuan2	3177
+惭	can2	3178
+蠡	li2 li3 luo3 luo2	3179
+墟	xu1	3180
+娴	xian2	3181
+咧	lie3 lie1 lie4 lie2	3182
+漳	zhang1	3183
+滔	tao1	3184
+韧	ren4	3185
+孢	bao1	3186
+缕	lv3	3187
+炯	jiong3	3188
+涩	se4	3189
+嵩	song1	3190
+缎	duan4	3191
+饷	xiang3	3192
+唬	hu3 xiao1 guo2 xia4	3193
+哉	zai1	3194
+褰	qian1	3195
+鎶	ge1	3196
+濒	bin1	3197
+峭	qiao4	3198
+鳙	yong1	3199
+筛	shai1	3200
+殉	xun4	3201
+嶆	cao2	3202
+霎	sha4	3203
+椭	tuo3	3204
+啤	pi2	3205
+咯	ge1 ka3 lo5 luo4	3206
+兘	shi3	3207
+婿	xu4	3208
+眯	mi1 mi2 mi3 mi4	3209
+眶	kuang4	3210
+鸪	gu1	3211
+珂	ke1	3212
+靡	mi2 mi3 ma2	3213
+矫	jiao3 jiao2	3214
+鍛	duan4	3215
+诲	hui4	3216
+渤	bo2	3217
+闃	qu4	3218
+钥	yao4 yue4	3219
+肘	zhou3	3220
+嘶	si1	3221
+孽	nie4	3222
+杞	qi3	3223
+饵	er3	3224
+咚	dong1	3225
+敕	chi4 sou1	3226
+熷	zeng1	3227
+潵	sa3 san4	3228
+桨	jiang3	3229
+樱	ying1	3230
+戎	rong2 reng1	3231
+榻	ta4	3232
+愕	e4	3233
+鮠	wei2	3234
+晤	wu4	3235
+蔓	man4 man2 wan4	3236
+啼	ti2	3237
+憋	bie1	3238
+鹧	zhe4	3239
+笃	du3	3240
+侣	lv3	3241
+瓙	dao4	3242
+懿	yi4 yi1	3243
+骸	hai2 gai1	3244
+摹	mo2 mo1	3245
+磋	cuo1	3246
+皂	zao4	3247
+嬪	pin2	3248
+欎	yu4	3249
+咏	yong3	3250
+趾	zhi3	3251
+吭	keng1 hang2 hang4	3252
+翘	qiao4 qiao2	3253
+鲤	li3	3254
+鎯	lang2 luo3	3255
+拣	jian3	3256
+骞	qian1	3257
+乍	zha4 zuo4	3258
+鳄	e4	3259
+酯	zhi3	3260
+栅	zha4 shan1 ce4	3261
+绰	chuo4 chao1	3262
+氟	fu2	3263
+渣	zha1	3264
+鸠	jiu1	3265
+娌	li3	3266
+锯	ju4 ju1	3267
+邱	qiu1	3268
+莹	ying2	3269
+脓	nong2	3270
+闺	gui1	3271
+颐	yi2	3272
+譬	pi4	3273
+钛	tai4	3274
+奎	kui2 kui3	3275
+揣	chuai1 chuai3 chuai4 duo3	3276
+溅	jian4 jian1	3277
+绢	juan4	3278
+茸	rong1 rong2 rong3	3279
+蜒	yan2 yan4 dan4	3280
+笂	wan2	3281
+烁	shuo4	3282
+畸	ji1 qi2	3283
+姝	shu1	3284
+棠	tang2	3285
+怦	peng1	3286
+晦	hui4	3287
+瘫	tan1	3288
+朔	shuo4	3289
+疮	chuang1	3290
+蓦	mo4	3291
+靶	ba3 ba4	3292
+攒	zan3 cuan2	3293
+渭	wei4	3294
+铀	you2	3295
+磅	bang4 pang2 pang1	3296
+唾	tuo4	3297
+茄	jia1 qie2	3298
+蕾	lei3	3299
+馨	xin1	3300
+廖	liao4 liao2	3301
+荤	hun1 xun1	3302
+傣	dai3	3303
+胥	xu1 xu3	3304
+兢	jing1	3305
+扛	kang2 gang1	3306
+葵	kui2	3307
+丕	pi1	3308
+舜	shun4	3309
+鲨	sha1	3310
+闂	hong4 xiang4 juan3	3311
+乒	ping1	3312
+闄	yao3	3313
+逞	cheng3 ying2	3314
+诬	wu1	3315
+苟	gou3 gou1	3316
+廓	kuo4	3317
+镍	nie4	3318
+槛	kan3 jian4	3319
+狡	jiao3 xiao4	3320
+牟	mou2 mu4 mao4	3321
+鸳	yuan1	3322
+俏	qiao4 xiao4 xiao1	3323
+芥	jie4 gai4	3324
+浼	mei3	3325
+裴	pei2 fei2	3326
+鐢	fan2	3327
+麟	lin2	3328
+稚	zhi4	3329
+叭	ba1 pa1 ba5	3330
+氣	qi4 xi4	3331
+鑰	yao4 yue4	3332
+悼	dao4	3333
+岄	yue4	3334
+漓	li2	3335
+楞	leng2 leng4	3336
+毗	pi2	3337
+赎	shu2	3338
+倭	wo1 wei1 wo3	3339
+変	bian4	3340
+玺	xi3	3341
+蝉	chan2	3342
+憎	zeng1	3343
+楷	kai3 jie1 jie4	3344
+柑	gan1 qian2	3345
+杠	gang1 gang4 gong1	3346
+蚊	wen2	3347
+妒	du4	3348
+馈	kui4	3349
+删	shan1	3350
+孜	zi1	3351
+滃	weng1 weng3	3352
+偅	zhong4 chong1 tong2	3353
+拙	zhuo1	3354
+韬	tao1	3355
+祷	dao3	3356
+熄	xi1	3357
+鸯	yang1	3358
+佹	gui3 gui1	3359
+樻	kui4	3360
+虐	nve4	3361
+蒯	kuai3 kuai4	3362
+紊	wen3 wen4	3363
+酰	xian1	3364
+佬	lao3 liao2	3365
+翌	yi4	3366
+妮	ni1 ni2	3367
+蚌	bang4 beng4 pi2 feng1	3368
+沁	qin4	3369
+侈	chi3	3370
+噶	ga2 ge2	3371
+剃	ti4	3372
+霳	long2	3373
+芭	ba1 pa1	3374
+烩	hui4	3375
+稠	chou2 tiao2 diao4	3376
+锭	ding4	3377
+娑	suo1 suo3 suo4	3378
+胧	long2	3379
+琅	lang2 lang4	3380
+坞	wu4	3381
+褂	gua4	3382
+筵	yan2	3383
+轧	ya4 zha2 ga2	3384
+褶	zhe3 die2 xi2	3385
+觑	qu4 qu1	3386
+酮	tong2 dong4 chong2	3387
+篆	zhuan4	3388
+醛	quan2 chuo4	3389
+洽	qia4 he2	3390
+唧	ji1 jie2	3391
+趴	pa1	3392
+绉	zhou4	3393
+崛	jue2 yu4	3394
+嗭	zhi2	3395
+圻	qi2 yin2	3396
+扼	e4	3397
+叨	dao1 dao2 tao1	3398
+蒜	suan4	3399
+寞	mo4	3400
+毡	zhan1	3401
+簧	huang2	3402
+砥	di3 zhi3	3403
+撬	qiao4	3404
+煨	wei1 yu4	3405
+嫉	ji2	3406
+腮	sai1	3407
+慑	she4	3408
+朦	meng2 mang3	3409
+鍘	zha2	3410
+閮	ting2 ting3	3411
+嗅	xiu4	3412
+鲢	lian2	3413
+聋	long2	3414
+炖	dun4 tun2	3415
+酌	zhuo2	3416
+冉	ran3 nan2 dan1	3417
+嗕	ru4	3418
+胤	yin4	3419
+攘	rang3 rang4 ning2 xiang3	3420
+牒	die2	3421
+吱	zhi1 zi1 qi4	3422
+嫔	pin2	3423
+笙	sheng1	3424
+蜿	wan1 wan3	3425
+裳	shang5 chang2	3426
+碘	dian3	3427
+霄	xiao1 xiao4	3428
+鏅	xiu1 xiu4	3429
+瘾	yin3	3430
+捻	nian3 nie1 nian1	3431
+乓	pang1	3432
+澧	li3	3433
+吆	yao1	3434
+嶈	qiang1	3435
+劾	he2 kai4	3436
+瞰	kan4	3437
+橘	ju2	3438
+澡	zao3 cao1	3439
+酋	qiu2	3440
+灸	jiu3	3441
+竿	gan1 gan4 gan3	3442
+梍	zao4	3443
+矗	chu4	3444
+耙	ba4 pa2	3445
+寥	liao2	3446
+钝	dun4	3447
+蛾	e2 yi3	3448
+姹	cha4	3449
+籗	zhuo2	3450
+勺	shao2 shuo4 zhuo2 di4	3451
+庚	geng1	3452
+剁	duo4	3453
+狩	shou4	3454
+隘	ai4 e4	3455
+靴	xue1	3456
+搓	cuo1 cuo3 chai1	3457
+篃	mei4	3458
+狸	li2	3459
+犲	chai2	3460
+讥	ji1	3461
+擂	lei2 lei4 lei1	3462
+犳	zhuo2	3463
+豌	wan1	3464
+馒	man2	3465
+茬	cha2 chi2	3466
+伶	ling2	3467
+秭	zi3	3468
+戝	zei2	3469
+鲸	jing1	3470
+苛	ke1 he1	3471
+镁	mei3	3472
+梵	fan4	3473
+傝	tan4 ta4	3474
+垛	duo3 duo4	3475
+臀	tun2	3476
+颌	he2 ge2	3477
+颅	lu2	3478
+夋	qun1	3479
+徊	huai2 hui2	3480
+捎	shao1 shao4 shao3 xiao1	3481
+鎬	hao4 gao3	3482
+幢	chuang2 zhuang4	3483
+弩	nu3	3484
+讧	hong4	3485
+咦	yi2 xi1	3486
+嘎	ga1 ga2 ga3	3487
+鍜	xia2	3488
+涕	ti4	3489
+俸	feng4 beng3	3490
+纂	zuan3	3491
+呻	shen1	3492
+卯	mao3	3493
+嗜	shi4	3494
+札	zha2 ya4	3495
+榆	yu2	3496
+噢	o1 yu3 yu4 ao4	3497
+锜	qi2	3498
+蔑	mie4	3499
+峙	zhi4 shi4	3500
+虘	cuo2	3501
+姬	ji1 yi2	3502
+萎	wei1 wei3 wei4	3503
+绷	beng1 beng3 beng4	3504
+赂	lu4	3505
+蚂	ma3 ma4 ma1	3506
+戮	lu4	3507
+瓮	weng4	3508
+蹦	beng4	3509
+穗	sui4	3510
+肋	le1 lei4 le4 jin1	3511
+壕	hao2	3512
+辇	nian3	3513
+陇	long3	3514
+椰	ye1	3515
+氓	mang2 meng2	3516
+蟾	chan2	3517
+勮	ju4	3518
+辕	yuan2	3519
+恃	shi4 zhi4	3520
+狈	bei4	3521
+孵	fu1	3522
+嘟	du1	3523
+濮	pu2	3524
+熸	jian1	3525
+粱	liang2	3526
+袜	wa4 mo4	3527
+浚	jun4 xun4 cun2	3528
+刨	pao2 bao4	3529
+蛟	jiao1	3530
+栈	zhan4	3531
+筝	zheng1	3532
+箢	yuan1 wan3	3533
+閭	lv2	3534
+铬	ge4	3535
+惺	xing1	3536
+糍	ci2	3537
+兮	xi1	3538
+蕊	rui3 juan3	3539
+褚	chu3 zhe3 zhu3	3540
+涝	lao4	3541
+潼	tong2 chong1 zhong1	3542
+驸	fu4	3543
+黛	dai4	3544
+繕	shan4	3545
+箍	gu1	3546
+匡	kuang1 wang1	3547
+勪	jue2	3548
+闈	wei2	3549
+椁	guo3	3550
+梧	wu2 wu4 yu3	3551
+庢	zhi4	3552
+嬫	rong2	3553
+惮	dan4	3554
+胰	yi2	3555
+擎	qing2	3556
+绥	sui2	3557
+荧	ying2	3558
+拗	ao3 ao4 niu4 yu4	3559
+啃	ken3	3560
+弛	chi2	3561
+匿	ni4 te4	3562
+蟠	pan2 fan2	3563
+寅	yin2	3564
+疹	zhen3 chen4	3565
+枭	xiao1	3566
+殡	bin4	3567
+噷	hm5 xin1 hen1	3568
+尧	yao2	3569
+悖	bei4 bei3	3570
+桦	hua4	3571
+骼	ge2	3572
+呛	qiang1 qiang4	3573
+繀	sui4 cui3	3574
+勯	dan1	3575
+黯	an4 an1	3576
+赃	zang1	3577
+茵	yin1	3578
+褪	tui4 tun4	3579
+甬	yong3 dong4	3580
+挚	zhi4	3581
+嗔	chen1 tian2	3582
+澈	che4	3583
+鐫	juan1	3584
+毋	wu2 mou2	3585
+拴	shuan1 quan2	3586
+啗	dan4	3587
+倏	shu1	3588
+帷	wei2	3589
+嗦	suo5 suo1	3590
+淙	cong2 shuang4	3591
+闀	hong4	3592
+蘑	mo2	3593
+夔	kui2	3594
+羚	ling2	3595
+屎	shi3 xi1	3596
+搀	chan1	3597
+閬	lang4 lang3 liang3	3598
+袄	ao3	3599
+岚	lan2	3600
+鑳	jian4	3601
+埌	lang4	3602
+沮	ju3 ju1 ju4 jian1	3603
+挎	kua4 ku1 kou1	3604
+侥	jiao3 yao2	3605
+箫	xiao1	3606
+醚	mi2	3607
+瀵	fen4	3608
+腌	yan1 a1 ang1	3609
+埠	bu4	3610
+搴	qian1	3611
+潃	xiu3	3612
+砾	li4	3613
+竣	jun4	3614
+睐	lai4	3615
+栓	shuan1 shuan4 quan2	3616
+龢	he2	3617
+秽	hui4	3618
+焊	han4	3619
+垬	hong2	3620
+禺	yu2 yu4	3621
+煽	shan1	3622
+攸	you1	3623
+琵	pi2	3624
+璺	wen4	3625
+睬	cai3	3626
+冢	zhong3	3627
+捶	chui2 duo3	3628
+诣	yi4	3629
+剔	ti1 ti4	3630
+拧	ning2 ning3 ning4	3631
+砚	yan4	3632
+捂	wu3 wu2	3633
+邸	di3	3634
+熠	yi4	3635
+娉	ping1 pin4	3636
+欏	luo2 luo3	3637
+眩	xuan4 huan4 juan4	3638
+犀	xi1	3639
+橱	chu2	3640
+汴	bian4	3641
+漩	xuan2	3642
+鏀	lu3	3643
+嗘	ji1	3644
+勭	tong2 dong4	3645
+馔	zhuan4	3646
+锈	xiu4	3647
+濡	ru2 ruan3 er2 nuan2	3648
+璐	lu4	3649
+诫	jie4	3650
+炊	chui1	3651
+榄	lan3	3652
+哮	xiao1 xiao4 xue1	3653
+冕	mian3	3654
+酵	jiao4	3655
+澹	dan4 tan2 dan1 shan4	3656
+瞿	qu2 ju4 ji2	3657
+琶	pa2	3658
+惫	bei4	3659
+酣	han1 han4	3660
+墮	duo4 hui1 hui4	3661
+筏	fa2	3662
+撩	liao1 liao2 liao3 lao4	3663
+鏍	luo2	3664
+龚	gong1	3665
+谍	die2	3666
+沥	li4	3667
+掳	lu3	3668
+欐	li4 li3	3669
+虔	qian2	3670
+掣	che4	3671
+萤	ying2	3672
+鐜	dui1 dun1	3673
+迥	jiong3	3674
+柿	shi4	3675
+涘	si4	3676
+琪	qi2	3677
+婷	ting2	3678
+獾	huan1 quan2	3679
+柩	jiu4	3680
+鹊	que4	3681
+忿	fen4	3682
+炽	chi4	3683
+貂	diao1	3684
+戊	wu4	3685
+噗	pu1	3686
+羟	qiang3	3687
+鐒	lao2	3688
+嘘	xu1 shi1	3689
+辍	chuo4	3690
+窒	zhi4 die2	3691
+淌	tang3 chang4 chang3	3692
+迸	beng4	3693
+暱	ni4	3694
+耆	qi2 zhi3 shi4	3695
+涤	di2	3696
+緱	gou1	3697
+贻	yi2	3698
+缰	jiang1	3699
+噬	shi4	3700
+縻	mi2	3701
+甄	zhen1 zhen4 juan4	3702
+崭	zhan3	3703
+阄	jiu1	3704
+祟	sui4	3705
+祐	you4	3706
+衅	xin4	3707
+蝴	hu2	3708
+樺	hua4	3709
+唆	suo1 shua4	3710
+堑	qian4	3711
+亯	xiang3	3712
+烃	ting1	3713
+嶄	zhan3 chan2	3714
+蹬	deng1 deng4	3715
+恪	ke4	3716
+竺	zhu2 du3	3717
+拷	kao3	3718
+绎	yi4	3719
+捅	tong3	3720
+驷	si4	3721
+谟	mo2	3722
+疤	ba1	3723
+颓	tui2	3724
+渺	miao3	3725
+戜	die2	3726
+黏	nian2	3727
+婊	biao3	3728
+谌	chen2	3729
+裏	li3	3730
+嬩	yu2	3731
+椿	chun1	3732
+胈	ba2	3733
+鑷	nie4	3734
+菑	zai1 zi1 zi4	3735
+忒	te4 tui1 tei1	3736
+哽	geng3 ying3 ying4 ng2	3737
+绊	ban4	3738
+篡	cuan4	3739
+禰	mi2 ni3 xian3	3740
+镂	lou4	3741
+侃	kan3	3742
+拰	nin3	3743
+涧	jian4	3744
+囧	jiong3	3745
+庝	tong2	3746
+糙	cao1	3747
+躇	chu2 chuo4	3748
+佷	hen3 heng2	3749
+啄	zhuo2 zhou4	3750
+钨	wu1	3751
+淞	song1	3752
+庡	yi3	3753
+珑	long2	3754
+鬓	bin4	3755
+枫	feng1	3756
+毓	yu4	3757
+拭	shi4	3758
+雏	chu2	3759
+卉	hui4	3760
+拯	zheng3	3761
+疙	ge1 yi4	3762
+釉	you4	3763
+徘	pai2	3764
+甭	beng2 qi4	3765
+綋	hong2	3766
+踌	chou2	3767
+笺	jian1	3768
+炫	xuan4	3769
+蚣	gong1 zhong1	3770
+苷	gan1	3771
+绾	wan3	3772
+妊	ren4 ren2	3773
+踵	zhong3 zhong4	3774
+戍	shu4	3775
+墅	shu4 ye3	3776
+茧	jian3 chong2	3777
+阉	yan1	3778
+辙	zhe2	3779
+咄	duo1	3780
+滕	teng2	3781
+瘩	da1 da5 da2	3782
+惰	duo4 tuo2	3783
+嚭	pi3	3784
+犱	ji3	3785
+盎	ang4	3786
+箔	bo2	3787
+抉	jue2	3788
+烙	lao4 luo4	3789
+籽	zi3	3790
+姗	shan1	3791
+垢	gou4	3792
+氬	ya4	3793
+屉	ti4	3794
+驮	tuo2 duo4	3795
+腋	ye4	3796
+掐	qia1	3797
+噜	lu1	3798
+崎	qi2 qi3 yi1	3799
+陨	yun3	3800
+钵	bo1	3801
+槦	yong1	3802
+暨	ji4 jie4	3803
+曝	pu4 bao4	3804
+仞	ren4	3805
+夯	hang1 ben4	3806
+钳	qian2	3807
+帛	bo2	3808
+蓟	ji4	3809
+蜈	wu2	3810
+镐	gao3 hao4	3811
+嚎	hao2	3812
+懦	nuo4	3813
+湍	tuan1 zhuan1	3814
+瑛	ying1	3815
+鐩	sui4	3816
+肽	tai4	3817
+秤	cheng4 cheng1 ping2	3818
+澎	peng1 peng2	3819
+傀	gui1 kui3 kuai4	3820
+咙	long2	3821
+钴	gu3	3822
+扈	hu4	3823
+遁	dun4 qun1 xun2	3824
+阱	jing3	3825
+幌	huang3	3826
+踉	liang2 liang4 lang2 lang4	3827
+圃	pu3	3828
+萃	cui4	3829
+汀	ting1 ting4 ding4	3830
+栎	li4 yue4	3831
+窘	jiong3	3832
+叱	chi4 hua4 e2	3833
+蠕	ru2	3834
+溺	ni4 ruo4 niao4	3835
+佟	tong2	3836
+懊	ao4 yu4	3837
+夎	cuo4	3838
+锄	chu2	3839
+橄	gan3	3840
+跷	qiao1	3841
+骏	jun4	3842
+恤	xu4	3843
+讹	e2	3844
+汾	fen2 pen2 fen1	3845
+佚	yi4 die2	3846
+睫	jie2 she4	3847
+蝎	xie1 he2	3848
+鳖	bie1	3849
+棰	chui2 duo3	3850
+繃	beng3 beng1 beng4	3851
+哆	duo1 chi3 zha4 chi4	3852
+咪	mi1 mi3 mie1 mai3	3853
+珀	po4	3854
+滀	chu4 xu4	3855
+儡	lei3 lei2 lei4	3856
+嫡	di2	3857
+笋	sun3	3858
+啷	lang1	3859
+馋	chan2	3860
+馏	liu2 liu4	3861
+叽	ji1 jiao4	3862
+紟	jin1 jin4	3863
+闵	min3	3864
+纨	wan2	3865
+蛤	ha2 ge2 ha1 e2	3866
+蔚	wei4 yu4	3867
+劧	zhi3	3868
+娠	shen1	3869
+铖	cheng2	3870
+眺	tiao4	3871
+淇	qi2	3872
+嗐	hai4	3873
+芸	yun2 yun4	3874
+熶	cuan4	3875
+跄	qiang1 qiang4	3876
+钗	chai1	3877
+鎸	juan1	3878
+蝗	huang2	3879
+拎	lin1 ling1	3880
+蹭	ceng4 ceng2	3881
+姘	pin1 pin2	3882
+紶	qu1 qu3	3883
+踱	duo2 chuo4	3884
+哧	chi1 xia4 he4	3885
+汲	ji2 ji1	3886
+槎	cha2	3887
+馍	mo2	3888
+鳔	biao4	3889
+嶇	qu1	3890
+饺	jiao3	3891
+呰	zi3 ci1 ji1 xi4	3892
+矾	fan2	3893
+掺	can4 chan1 shan3	3894
+磺	huang2 kuang4 gong3	3895
+莺	ying1	3896
+庑	wu3	3897
+踞	ju4	3898
+脯	pu2 fu3	3899
+楀	yu3	3900
+滆	ge2	3901
+髦	mao2	3902
+痪	huan4 tuan3	3903
+娲	wa1	3904
+壬	ren2	3905
+渎	du2	3906
+谒	ye4	3907
+珈	jia1	3908
+踁	jing4 keng1	3909
+鍓	ji2	3910
+奄	yan3 yan1	3911
+锺	zhong1	3912
+痹	bi4	3913
+撳	qin4	3914
+扉	fei1	3915
+婂	mian2	3916
+靛	dian4	3917
+迂	yu1	3918
+佺	quan2	3919
+棂	ling2	3920
+麝	she4	3921
+谛	di4	3922
+涟	lian2	3923
+彲	chi1	3924
+枷	jia1 jia4	3925
+貜	jue2	3926
+氖	nai3	3927
+酝	yun4	3928
+旌	jing1	3929
+熹	xi1	3930
+呸	pei1	3931
+簨	sun3 zhuan4	3932
+掇	duo1 duo2 zhuo1	3933
+於	yu2 yu1 wu1	3934
+鶴	he4	3935
+簌	su4	3936
+甯	ning2 ning4	3937
+曳	ye4	3938
+鏋	man3	3939
+咎	jiu4 gao1	3940
+喽	lou2 lou5	3941
+捍	han4 xian4 gan3	3942
+搔	sao1 sao4	3943
+锏	jian3 jian4	3944
+陙	chun2	3945
+沂	yi2 yin2	3946
+揩	kai1 jia2	3947
+蟆	ma2 mo4	3948
+喵	miao1	3949
+湅	lian4 lan4	3950
+鏁	suo3	3951
+刁	diao1	3952
+汶	wen4 wen2 min2 men2	3953
+糜	mi2 mei2	3954
+椂	lu4	3955
+圪	ge1 yi4	3956
+庹	tuo3	3957
+绗	hang2	3958
+辗	nian3 zhan3	3959
+箕	ji1	3960
+夌	ling2	3961
+掖	ye1 ye4	3962
+閫	kun3	3963
+癫	dian1	3964
+捋	lv3 luo1	3965
+稣	su1	3966
+楹	ying2	3967
+鳃	sai1	3968
+箣	ce4	3969
+锚	mao2	3970
+孰	shu2	3971
+跻	ji1	3972
+踅	xue2 chi4	3973
+蟒	mang3 meng3	3974
+畲	she1	3975
+绛	jiang4	3976
+篱	li2	3977
+晏	yan4	3978
+噩	e4	3979
+洺	ming2	3980
+胱	guang1	3981
+诘	ji2 jie2	3982
+苓	ling2 lian2	3983
+缭	liao2	3984
+疚	jiu4	3985
+嘀	di2 zhe2 di1	3986
+夭	yao1 wo4 wai1	3987
+婪	lan2 lan3	3988
+憨	han1	3989
+黝	you3 yi1	3990
+鳇	huang2	3991
+捺	na4	3992
+珰	dang1	3993
+鱿	you2	3994
+蛔	hui2	3995
+猩	xing1	3996
+忓	gan1 han4	3997
+炙	zhi4	3998
+鑻	pan4	3999
+赘	zhui4	4000
+帚	zhou3	4001
+菠	bo1	4002
+巅	dian1	4003
+帧	zhen1 zheng4	4004
+讪	shan4	4005
+淆	xiao2	4006
+谚	yan4	4007
+钮	niu3	4008
+吝	lin4	4009
+龈	ken3 yin2	4010
+俚	li3 li4	4011
+啬	se4	4012
+蚤	zao3 zhao3	4013
+熨	yun4 yu4 wei4	4014
+娅	ya4	4015
+痨	lao2	4016
+嗉	su4	4017
+诶	ei2	4018
+氵	shui5	4019
+讠	yan2	4020
+扌	shou5	4021
+亻	ren2	4022
+忄	xin5	4023

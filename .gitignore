@@ -1,0 +1,28 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.tar.gz
+renv/
+renv.lock
+# runtime data written by the app (point POLYGLOTR_DATA elsewhere in production)
+/user_data/
+# development artefacts
+dev/tests/node_modules/
+dev/tests/_*
+__pycache__/
+# OS / editors
+.DS_Store
+._*
+__MACOSX/
+.Spotlight-V100
+.fseventsd
+.Trashes
+/QuantSkill/
+/QuantSkill*.zip
+/polyglotr-app/
+/inst/html/
+*.tmp-*
+/Screenshot*.png
+data-raw/.pictures-cache/

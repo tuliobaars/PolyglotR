@@ -1,0 +1,1635 @@
+{
+ "generatedBy": "dev/tests/make_parity.mjs",
+ "engine": "srcjs/js/20-engine.js",
+ "names": [
+  {
+   "input": "अनीता शर्मा",
+   "clean": "अनीता शर्मा",
+   "key": "अनीता शर्मा",
+   "valid": true
+  },
+  {
+   "input": "محمد",
+   "clean": "محمد",
+   "key": "محمد",
+   "valid": true
+  },
+  {
+   "input": "Ana",
+   "clean": "Ana",
+   "key": "ana",
+   "valid": true
+  },
+  {
+   "input": "  ana   LIMA ",
+   "clean": "ana LIMA",
+   "key": "ana lima",
+   "valid": true
+  },
+  {
+   "input": "José da Silva",
+   "clean": "José da Silva",
+   "key": "josé da silva",
+   "valid": true
+  },
+  {
+   "input": "李明",
+   "clean": "李明",
+   "key": "李明",
+   "valid": true
+  },
+  {
+   "input": "O'Neil",
+   "clean": "O'Neil",
+   "key": "o'neil",
+   "valid": true
+  },
+  {
+   "input": "x_y",
+   "clean": "x_y",
+   "key": "x_y",
+   "valid": true
+  },
+  {
+   "input": "_bad",
+   "clean": "_bad",
+   "key": "_bad",
+   "valid": false
+  },
+  {
+   "input": "",
+   "clean": "",
+   "key": "",
+   "valid": false
+  },
+  {
+   "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "clean": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "valid": false
+  },
+  {
+   "input": "Ana Lima",
+   "clean": "Ana Lima",
+   "key": "ana lima",
+   "valid": true
+  },
+  {
+   "input": "Zoë-Ann",
+   "clean": "Zoë-Ann",
+   "key": "zoë-ann",
+   "valid": true
+  }
+ ],
+ "fold": [
+  {
+   "input": "Você é médico?",
+   "out": "voce e medico?"
+  },
+  {
+   "input": "ni3 hao3",
+   "out": "ni3 hao3"
+  },
+  {
+   "input": "NǏ HǍO!",
+   "out": "ni hao!"
+  },
+  {
+   "input": "xie4xie5",
+   "out": "xie4xie5"
+  },
+  {
+   "input": "lv4 se4",
+   "out": "lv4 se4"
+  },
+  {
+   "input": "Lü3",
+   "out": "lu3"
+  },
+  {
+   "input": "it's",
+   "out": "it's"
+  },
+  {
+   "input": "São  Paulo",
+   "out": "sao  paulo"
+  },
+  {
+   "input": "水",
+   "out": "水"
+  },
+  {
+   "input": "我 是 学生。",
+   "out": "我 是 学生。"
+  },
+  {
+   "input": "nü3er2",
+   "out": "nu3er2"
+  },
+  {
+   "input": "Straße",
+   "out": "strasse"
+  },
+  {
+   "input": "Œuvre",
+   "out": "oeuvre"
+  },
+  {
+   "input": "مَدْرَسَة",
+   "out": "مَدْرَسَه"
+  },
+  {
+   "input": "إلى",
+   "out": "الي"
+  },
+  {
+   "input": "ЁЛКА",
+   "out": "ёлка"
+  },
+  {
+   "input": "молоко́",
+   "out": "молоко́"
+  },
+  {
+   "input": "शहर",
+   "out": "शहर"
+  },
+  {
+   "input": "ज़रूर",
+   "out": "जरूर"
+  },
+  {
+   "input": "שָׁלוֹם",
+   "out": "שָׁלוֹם"
+  },
+  {
+   "input": "¿Qué tal?",
+   "out": "¿que tal?"
+  }
+ ],
+ "pinyin": [
+  {
+   "input": "Você é médico?",
+   "out": "Você é médico?"
+  },
+  {
+   "input": "ni3 hao3",
+   "out": "nǐ hǎo"
+  },
+  {
+   "input": "NǏ HǍO!",
+   "out": "NǏ HǍO!"
+  },
+  {
+   "input": "xie4xie5",
+   "out": "xièxie"
+  },
+  {
+   "input": "lv4 se4",
+   "out": "lǜ sè"
+  },
+  {
+   "input": "Lü3",
+   "out": "Lǚ"
+  },
+  {
+   "input": "it's",
+   "out": "it's"
+  },
+  {
+   "input": "São  Paulo",
+   "out": "São  Paulo"
+  },
+  {
+   "input": "水",
+   "out": "水"
+  },
+  {
+   "input": "我 是 学生。",
+   "out": "我 是 学生。"
+  },
+  {
+   "input": "nü3er2",
+   "out": "nǚér"
+  },
+  {
+   "input": "Straße",
+   "out": "Straße"
+  },
+  {
+   "input": "Œuvre",
+   "out": "Œuvre"
+  },
+  {
+   "input": "مَدْرَسَة",
+   "out": "مَدْرَسَة"
+  },
+  {
+   "input": "إلى",
+   "out": "إلى"
+  },
+  {
+   "input": "ЁЛКА",
+   "out": "ЁЛКА"
+  },
+  {
+   "input": "молоко́",
+   "out": "молоко́"
+  },
+  {
+   "input": "शहर",
+   "out": "शहर"
+  },
+  {
+   "input": "ज़रूर",
+   "out": "ज़रूर"
+  },
+  {
+   "input": "שָׁלוֹם",
+   "out": "שָׁלוֹם"
+  },
+  {
+   "input": "¿Qué tal?",
+   "out": "¿Qué tal?"
+  }
+ ],
+ "normText": [
+  {
+   "input": "Você é médico?",
+   "out": "você é médico"
+  },
+  {
+   "input": "ni3 hao3",
+   "out": "nǐ hǎo"
+  },
+  {
+   "input": "NǏ HǍO!",
+   "out": "nǐ hǎo"
+  },
+  {
+   "input": "xie4xie5",
+   "out": "xièxie"
+  },
+  {
+   "input": "lv4 se4",
+   "out": "lǜ sè"
+  },
+  {
+   "input": "Lü3",
+   "out": "lǚ"
+  },
+  {
+   "input": "it's",
+   "out": "its"
+  },
+  {
+   "input": "São  Paulo",
+   "out": "são paulo"
+  },
+  {
+   "input": "水",
+   "out": "水"
+  },
+  {
+   "input": "我 是 学生。",
+   "out": "我 是 学生"
+  },
+  {
+   "input": "nü3er2",
+   "out": "nǚér"
+  },
+  {
+   "input": "Straße",
+   "out": "straße"
+  },
+  {
+   "input": "Œuvre",
+   "out": "œuvre"
+  },
+  {
+   "input": "مَدْرَسَة",
+   "out": "مدرسة"
+  },
+  {
+   "input": "إلى",
+   "out": "إلى"
+  },
+  {
+   "input": "ЁЛКА",
+   "out": "елка"
+  },
+  {
+   "input": "молоко́",
+   "out": "молоко"
+  },
+  {
+   "input": "शहर",
+   "out": "शहर"
+  },
+  {
+   "input": "ज़रूर",
+   "out": "ज़रूर"
+  },
+  {
+   "input": "שָׁלוֹם",
+   "out": "שלום"
+  },
+  {
+   "input": "¿Qué tal?",
+   "out": "qué tal"
+  }
+ ],
+ "gradeText": [
+  {
+   "accepted": "têm",
+   "typed": "têm",
+   "score": 1
+  },
+  {
+   "accepted": "têm",
+   "typed": "tem",
+   "score": 0.5
+  },
+  {
+   "accepted": "têm",
+   "typed": "TÊM!",
+   "score": 1
+  },
+  {
+   "accepted": "水|shuǐ",
+   "typed": "shui3",
+   "score": 1
+  },
+  {
+   "accepted": "水|shuǐ",
+   "typed": "shui",
+   "score": 0.5
+  },
+  {
+   "accepted": "shuǐ",
+   "typed": "shuí",
+   "score": 0.5
+  },
+  {
+   "accepted": "是",
+   "typed": "是",
+   "score": 1
+  },
+  {
+   "accepted": "I am a student|I'm a student",
+   "typed": "im a student",
+   "score": 1
+  },
+  {
+   "accepted": "good morning",
+   "typed": "Good  morning.",
+   "score": 1
+  },
+  {
+   "accepted": "obrigado|obrigada",
+   "typed": "obrigada",
+   "score": 1
+  },
+  {
+   "accepted": "coração",
+   "typed": "coracao",
+   "score": 0.5
+  },
+  {
+   "accepted": "café",
+   "typed": "cafe!",
+   "score": 0.5
+  },
+  {
+   "accepted": "我是学生",
+   "typed": "我 是 学生",
+   "score": 1
+  },
+  {
+   "accepted": "",
+   "typed": "x",
+   "score": 0
+  },
+  {
+   "accepted": "abc",
+   "typed": "",
+   "score": 0
+  },
+  {
+   "accepted": "مدرسة",
+   "typed": "مَدْرَسَة",
+   "score": 1
+  },
+  {
+   "accepted": "إلى",
+   "typed": "الى",
+   "score": 0.5
+  },
+  {
+   "accepted": "ёлка",
+   "typed": "елка",
+   "score": 1
+  },
+  {
+   "accepted": "Straße",
+   "typed": "strasse",
+   "score": 0.5
+  },
+  {
+   "accepted": "ज़रूर",
+   "typed": "जरूर",
+   "score": 0.5
+  },
+  {
+   "accepted": "שלום",
+   "typed": "שָׁלוֹם",
+   "score": 1
+  },
+  {
+   "accepted": "молоко́",
+   "typed": "молоко",
+   "score": 1
+  }
+ ],
+ "grade": [
+  {
+   "type": "single",
+   "answer": "2",
+   "response": {
+    "choice": 2
+   },
+   "score": 1
+  },
+  {
+   "type": "single",
+   "answer": "2",
+   "response": {
+    "choice": 1
+   },
+   "score": 0
+  },
+  {
+   "type": "single",
+   "answer": "0",
+   "response": {
+    "dontKnow": true
+   },
+   "score": 0
+  },
+  {
+   "type": "single",
+   "answer": "1",
+   "response": {
+    "choice": null
+   },
+   "score": 0
+  },
+  {
+   "type": "order",
+   "answer": "2|0|1",
+   "response": {
+    "order": [
+     2,
+     0,
+     1
+    ]
+   },
+   "score": 1
+  },
+  {
+   "type": "order",
+   "answer": "2|0|1",
+   "response": {
+    "order": [
+     2,
+     1,
+     0
+    ]
+   },
+   "score": 0.333
+  },
+  {
+   "type": "order",
+   "answer": "2|0|1",
+   "response": {
+    "order": [
+     1,
+     0,
+     2
+    ]
+   },
+   "score": 0
+  },
+  {
+   "type": "order",
+   "answer": "0|1|2|3",
+   "response": {
+    "order": [
+     0,
+     2,
+     1,
+     3
+    ]
+   },
+   "score": 0.667
+  },
+  {
+   "type": "order",
+   "answer": "0|1|2|3",
+   "response": {
+    "order": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   "score": 0
+  },
+  {
+   "type": "text",
+   "answer": "têm",
+   "response": {
+    "text": "tem"
+   },
+   "score": 0.5
+  },
+  {
+   "type": "text",
+   "answer": "têm|tem",
+   "response": {
+    "text": "tem"
+   },
+   "score": 1
+  },
+  {
+   "type": "text",
+   "answer": "你好|nǐ hǎo",
+   "response": {
+    "text": "ni3 hao3"
+   },
+   "score": 1
+  }
+ ],
+ "eap": [
+  {
+   "responses": [],
+   "theta": 0,
+   "se": 1.241
+  },
+  {
+   "responses": [
+    {
+     "a": 1.5,
+     "b": 0,
+     "c": 0.25,
+     "score": 1
+    }
+   ],
+   "theta": 0.44,
+   "se": 1.161
+  },
+  {
+   "responses": [
+    {
+     "a": 1.5,
+     "b": 0,
+     "c": 0.25,
+     "score": 0
+    }
+   ],
+   "theta": -0.733,
+   "se": 1.002
+  },
+  {
+   "responses": [
+    {
+     "a": 1.5,
+     "b": -1,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 0,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 1,
+     "c": 0.25,
+     "score": 0
+    },
+    {
+     "a": 1.2,
+     "b": 0.5,
+     "c": 0.2,
+     "score": 0.5
+    }
+   ],
+   "theta": 0.129,
+   "se": 0.856
+  },
+  {
+   "responses": [
+    {
+     "a": 1.5,
+     "b": 1.5,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 1.5,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 2,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 2.5,
+     "c": 0,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 2.5,
+     "c": 0,
+     "score": 1
+    }
+   ],
+   "theta": 2.737,
+   "se": 0.625
+  },
+  {
+   "responses": [
+    {
+     "a": 1,
+     "b": -2,
+     "c": 0.33,
+     "score": 0
+    },
+    {
+     "a": 1,
+     "b": -1.5,
+     "c": 0.33,
+     "score": 0
+    },
+    {
+     "a": 1,
+     "b": -1,
+     "c": 0.33,
+     "score": 0
+    },
+    {
+     "a": 1,
+     "b": -2,
+     "c": 0,
+     "score": 0
+    },
+    {
+     "a": 1,
+     "b": -2,
+     "c": 0,
+     "score": 0
+    }
+   ],
+   "theta": -2.481,
+   "se": 0.722
+  },
+  {
+   "responses": [
+    {
+     "a": 0.8,
+     "b": 0.25,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.7,
+     "b": -0.5,
+     "c": 0,
+     "score": 0.667
+    },
+    {
+     "a": 1.3,
+     "b": 1.25,
+     "c": 0.2,
+     "score": 0.333
+    },
+    {
+     "a": 1.5,
+     "b": 0,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 0.75,
+     "c": 0.25,
+     "score": 0
+    }
+   ],
+   "theta": 0.083,
+   "se": 0.751
+  }
+ ],
+ "score10": [
+  {
+   "theta": -3,
+   "score": 0
+  },
+  {
+   "theta": -2.5,
+   "score": 0
+  },
+  {
+   "theta": -1.75,
+   "score": 1
+  },
+  {
+   "theta": -1,
+   "score": 2
+  },
+  {
+   "theta": -0.5,
+   "score": 3.3
+  },
+  {
+   "theta": -0.25,
+   "score": 4
+  },
+  {
+   "theta": 0,
+   "score": 4.5
+  },
+  {
+   "theta": 0.3,
+   "score": 5
+  },
+  {
+   "theta": 0.8,
+   "score": 6
+  },
+  {
+   "theta": 1,
+   "score": 6.6
+  },
+  {
+   "theta": 1.5,
+   "score": 8
+  },
+  {
+   "theta": 2,
+   "score": 9
+  },
+  {
+   "theta": 2.49,
+   "score": 10
+  },
+  {
+   "theta": 2.5,
+   "score": 10
+  },
+  {
+   "theta": 4,
+   "score": 10
+  },
+  {
+   "theta": 0.12345,
+   "score": 4.7
+  },
+  {
+   "theta": -0.6789,
+   "score": 2.9
+  }
+ ],
+ "band": [
+  {
+   "score": 0,
+   "band": 1,
+   "key": "starter"
+  },
+  {
+   "score": 1.99,
+   "band": 1,
+   "key": "starter"
+  },
+  {
+   "score": 2,
+   "band": 2,
+   "key": "a1"
+  },
+  {
+   "score": 3.5,
+   "band": 2,
+   "key": "a1"
+  },
+  {
+   "score": 4,
+   "band": 3,
+   "key": "a2"
+  },
+  {
+   "score": 5.99,
+   "band": 3,
+   "key": "a2"
+  },
+  {
+   "score": 6,
+   "band": 4,
+   "key": "b1"
+  },
+  {
+   "score": 7.95,
+   "band": 4,
+   "key": "b1"
+  },
+  {
+   "score": 8,
+   "band": 5,
+   "key": "b2"
+  },
+  {
+   "score": 9.9,
+   "band": 5,
+   "key": "b2"
+  },
+  {
+   "score": 10,
+   "band": 5,
+   "key": "b2"
+  }
+ ],
+ "scoreOf": [
+  {
+   "responses": [
+    {
+     "a": 1.5,
+     "b": -1,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 0,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 1,
+     "c": 0.25,
+     "score": 0
+    },
+    {
+     "a": 1.2,
+     "b": 0.5,
+     "c": 0.2,
+     "score": 0.5
+    }
+   ],
+   "self": 5,
+   "out": {
+    "n": 4,
+    "theta": 0.129,
+    "se": 0.856,
+    "score": 4.7,
+    "ciLow": 1.3,
+    "ciHigh": 8.6,
+    "level": 3,
+    "band": "a2",
+    "accuracy": 0.625,
+    "selfRating": 5,
+    "gap": 0.3
+   }
+  },
+  {
+   "responses": [
+    {
+     "a": 1.5,
+     "b": 1.5,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 1.5,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 2,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 2.5,
+     "c": 0,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 2.5,
+     "c": 0,
+     "score": 1
+    }
+   ],
+   "self": 3,
+   "out": {
+    "n": 5,
+    "theta": 2.737,
+    "se": 0.625,
+    "score": 10,
+    "ciLow": 8,
+    "ciHigh": 10,
+    "level": 5,
+    "band": "b2",
+    "accuracy": 1,
+    "selfRating": 3,
+    "gap": -7
+   }
+  },
+  {
+   "responses": [
+    {
+     "a": 1,
+     "b": -2,
+     "c": 0.33,
+     "score": 0
+    },
+    {
+     "a": 1,
+     "b": -1.5,
+     "c": 0.33,
+     "score": 0
+    },
+    {
+     "a": 1,
+     "b": -1,
+     "c": 0.33,
+     "score": 0
+    },
+    {
+     "a": 1,
+     "b": -2,
+     "c": 0,
+     "score": 0
+    },
+    {
+     "a": 1,
+     "b": -2,
+     "c": 0,
+     "score": 0
+    }
+   ],
+   "self": null,
+   "out": {
+    "n": 5,
+    "theta": -2.481,
+    "se": 0.722,
+    "score": 0,
+    "ciLow": 0,
+    "ciHigh": 1.9,
+    "level": 1,
+    "band": "starter",
+    "accuracy": 0,
+    "selfRating": null,
+    "gap": null
+   }
+  },
+  {
+   "responses": [
+    {
+     "a": 0.8,
+     "b": 0.25,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.7,
+     "b": -0.5,
+     "c": 0,
+     "score": 0.667
+    },
+    {
+     "a": 1.3,
+     "b": 1.25,
+     "c": 0.2,
+     "score": 0.333
+    },
+    {
+     "a": 1.5,
+     "b": 0,
+     "c": 0.25,
+     "score": 1
+    },
+    {
+     "a": 1.5,
+     "b": 0.75,
+     "c": 0.25,
+     "score": 0
+    }
+   ],
+   "self": 7,
+   "out": {
+    "n": 5,
+    "theta": 0.083,
+    "se": 0.751,
+    "score": 4.6,
+    "ciLow": 1.5,
+    "ciHigh": 8.1,
+    "level": 3,
+    "band": "a2",
+    "accuracy": 0.6,
+    "selfRating": 7,
+    "gap": 2.4
+   }
+  }
+ ],
+ "streak": [
+  {
+   "days": {},
+   "today": "2026-03-10",
+   "n": 0
+  },
+  {
+   "days": {
+    "2026-03-10": {
+     "xp": 10
+    }
+   },
+   "today": "2026-03-10",
+   "n": 1
+  },
+  {
+   "days": {
+    "2026-03-09": {
+     "xp": 10
+    },
+    "2026-03-08": {
+     "xp": 5
+    }
+   },
+   "today": "2026-03-10",
+   "n": 2
+  },
+  {
+   "days": {
+    "2026-03-10": {
+     "xp": 10
+    },
+    "2026-03-09": {
+     "xp": 1
+    },
+    "2026-03-08": {
+     "xp": 3
+    },
+    "2026-03-06": {
+     "xp": 8
+    }
+   },
+   "today": "2026-03-10",
+   "n": 3
+  },
+  {
+   "days": {
+    "2026-03-08": {
+     "xp": 10
+    },
+    "2026-03-07": {
+     "xp": 10
+    }
+   },
+   "today": "2026-03-10",
+   "n": 0
+  },
+  {
+   "days": {
+    "2026-03-10": {
+     "xp": 0
+    },
+    "2026-03-09": {
+     "xp": 10
+    }
+   },
+   "today": "2026-03-10",
+   "n": 1
+  },
+  {
+   "days": {
+    "2026-03-10": {
+     "xp": 5
+    },
+    "2026-03-09": {
+     "xp": 0
+    },
+    "2026-03-08": {
+     "xp": 10
+    }
+   },
+   "today": "2026-03-10",
+   "n": 1
+  }
+ ],
+ "merge": [
+  {
+   "a": {
+    "schema": "polyglotr/profile@2",
+    "key": "ana",
+    "name": "Ana",
+    "createdAt": 1000,
+    "updatedAt": 3000,
+    "xp": 50,
+    "settings": {},
+    "days": {
+     "2026-03-01": {
+      "xp": 20,
+      "ms": 1000
+     }
+    },
+    "badges": {
+     "first_lesson": 2500
+    },
+    "courses": {
+     "en>pt": {
+      "startedAt": 1000,
+      "lessons": {
+       "greetings:words1": {
+        "best": 80,
+        "stars": 1,
+        "done": 1,
+        "last": 2000
+       }
+      },
+      "cards": {
+       "w:hello": {
+        "due": "2026-03-05",
+        "ivl": 3,
+        "ease": 2.5,
+        "reps": 2,
+        "lapses": 0,
+        "last": "2026-03-02"
+       }
+      },
+      "skills": {
+       "vocab": {
+        "n": 10,
+        "ok": 8
+       }
+      },
+      "topics": {},
+      "mistakes": [
+       {
+        "ref": "w:hello",
+        "at": 2100,
+        "area": "vocab"
+       }
+      ],
+      "counters": {
+       "idioms": 2
+      },
+      "checks": [
+       {
+        "id": "ck-a",
+        "finishedAt": 2200,
+        "overall": 4.1
+       }
+      ],
+      "words": {
+       "hello": {
+        "r": 3,
+        "ro": 2,
+        "s": 1
+       }
+      }
+     }
+    },
+    "resets": {}
+   },
+   "b": {
+    "schema": "polyglotr/profile@2",
+    "key": "ana",
+    "name": "Ana",
+    "createdAt": 1000,
+    "updatedAt": 4000,
+    "xp": 70,
+    "settings": {
+     "goal": 30
+    },
+    "days": {
+     "2026-03-01": {
+      "xp": 15,
+      "ms": 5000
+     },
+     "2026-03-02": {
+      "xp": 30
+     }
+    },
+    "badges": {
+     "first_lesson": 2400,
+     "perfect": 3900
+    },
+    "courses": {
+     "en>pt": {
+      "startedAt": 1000,
+      "lessons": {
+       "greetings:words1": {
+        "best": 100,
+        "stars": 3,
+        "done": 2,
+        "last": 3900
+       },
+       "greetings:words2": {
+        "best": 90,
+        "stars": 2,
+        "done": 1,
+        "last": 3950
+       }
+      },
+      "cards": {
+       "w:hello": {
+        "due": "2026-03-04",
+        "ivl": 1,
+        "ease": 2.3,
+        "reps": 1,
+        "lapses": 1,
+        "last": "2026-03-03"
+       },
+       "w:thanks": {
+        "due": "2026-03-06",
+        "ivl": 1,
+        "ease": 2.5,
+        "reps": 1,
+        "lapses": 0,
+        "last": "2026-03-03"
+       }
+      },
+      "skills": {
+       "vocab": {
+        "n": 12,
+        "ok": 9
+       },
+       "grammar": {
+        "n": 3,
+        "ok": 3
+       }
+      },
+      "topics": {},
+      "mistakes": [
+       {
+        "ref": "w:thanks",
+        "at": 3000,
+        "area": "vocab"
+       },
+       {
+        "ref": "w:hello",
+        "at": 1500,
+        "area": "vocab"
+       }
+      ],
+      "counters": {
+       "idioms": 1,
+       "traces": 4
+      },
+      "checks": [
+       {
+        "id": "ck-b",
+        "finishedAt": 3500,
+        "overall": 5
+       },
+       {
+        "id": "ck-a",
+        "finishedAt": 2200,
+        "overall": 4.1
+       }
+      ],
+      "words": {
+       "hello": {
+        "r": 1,
+        "ro": 1,
+        "l": 2,
+        "lo": 2
+       },
+       "thanks": {
+        "w": 1,
+        "wo": 1
+       }
+      }
+     },
+     "en>zh": {
+      "startedAt": 3000,
+      "lessons": {},
+      "cards": {},
+      "skills": {},
+      "topics": {},
+      "mistakes": [],
+      "counters": {},
+      "checks": []
+     }
+    },
+    "resets": {}
+   },
+   "out": {
+    "edits": [],
+    "xp": 70,
+    "createdAt": 1000,
+    "updatedAt": 4000,
+    "settings": {
+     "goal": 30
+    },
+    "days": {
+     "2026-03-01": {
+      "xp": 20,
+      "ms": 5000
+     },
+     "2026-03-02": {
+      "xp": 30
+     }
+    },
+    "badges": {
+     "first_lesson": 2400,
+     "perfect": 3900
+    },
+    "resets": {},
+    "courses": {
+     "en>pt": {
+      "startedAt": 1000,
+      "lessons": {
+       "greetings:words1": {
+        "best": 100,
+        "stars": 3,
+        "done": 2,
+        "last": 3900
+       },
+       "greetings:words2": {
+        "best": 90,
+        "stars": 2,
+        "done": 1,
+        "last": 3950
+       }
+      },
+      "cards": {
+       "w:hello": {
+        "due": "2026-03-04",
+        "ivl": 1,
+        "ease": 2.3,
+        "reps": 1,
+        "lapses": 1,
+        "last": "2026-03-03"
+       },
+       "w:thanks": {
+        "due": "2026-03-06",
+        "ivl": 1,
+        "ease": 2.5,
+        "reps": 1,
+        "lapses": 0,
+        "last": "2026-03-03"
+       }
+      },
+      "skills": {
+       "vocab": {
+        "n": 12,
+        "ok": 9
+       },
+       "grammar": {
+        "n": 3,
+        "ok": 3
+       }
+      },
+      "counters": {
+       "idioms": 2,
+       "traces": 4
+      },
+      "words": {
+       "hello": {
+        "r": 3,
+        "ro": 2,
+        "s": 1,
+        "l": 2,
+        "lo": 2
+       },
+       "thanks": {
+        "w": 1,
+        "wo": 1
+       }
+      },
+      "mistakes": [
+       "w:thanks",
+       "w:hello"
+      ],
+      "checks": [
+       "ck-a",
+       "ck-b"
+      ]
+     },
+     "en>zh": {
+      "startedAt": 3000,
+      "lessons": {},
+      "cards": {},
+      "skills": {},
+      "counters": {},
+      "mistakes": [],
+      "checks": []
+     }
+    }
+   }
+  },
+  {
+   "a": {
+    "schema": "polyglotr/profile@2",
+    "key": "ana",
+    "name": "Ana",
+    "createdAt": 1000,
+    "updatedAt": 5000,
+    "xp": 10,
+    "settings": {},
+    "days": {},
+    "badges": {},
+    "courses": {
+     "en>zh": {
+      "startedAt": 1000,
+      "lessons": {
+       "greetings:words1": {
+        "best": 70,
+        "stars": 0,
+        "done": 1,
+        "last": 1200
+       }
+      },
+      "cards": {},
+      "skills": {},
+      "topics": {},
+      "mistakes": [],
+      "counters": {},
+      "checks": []
+     }
+    },
+    "resets": {}
+   },
+   "b": {
+    "schema": "polyglotr/profile@2",
+    "key": "ana",
+    "name": "Ana",
+    "createdAt": 1000,
+    "updatedAt": 6000,
+    "xp": 5,
+    "settings": {},
+    "days": {},
+    "badges": {},
+    "courses": {
+     "en>zh": {
+      "startedAt": 5600,
+      "lessons": {},
+      "cards": {},
+      "skills": {},
+      "topics": {},
+      "mistakes": [],
+      "counters": {},
+      "checks": []
+     }
+    },
+    "resets": {
+     "en>zh": 5500
+    }
+   },
+   "out": {
+    "edits": [],
+    "xp": 10,
+    "createdAt": 1000,
+    "updatedAt": 6000,
+    "settings": {},
+    "days": {},
+    "badges": {},
+    "resets": {
+     "en>zh": 5500
+    },
+    "courses": {
+     "en>zh": {
+      "startedAt": 5600,
+      "lessons": {},
+      "cards": {},
+      "skills": {},
+      "counters": {},
+      "mistakes": [],
+      "checks": []
+     }
+    }
+   }
+  },
+  {
+   "a": null,
+   "b": {
+    "schema": "polyglotr/profile@2",
+    "key": "ana",
+    "name": "Ana",
+    "createdAt": 1000,
+    "updatedAt": 2000,
+    "xp": 1,
+    "settings": {},
+    "days": {},
+    "badges": {},
+    "courses": {},
+    "resets": {}
+   },
+   "out": {
+    "edits": [],
+    "xp": 1,
+    "createdAt": 1000,
+    "updatedAt": 2000,
+    "settings": {},
+    "days": {},
+    "badges": {},
+    "resets": {},
+    "courses": {}
+   }
+  },
+  {
+   "a": {
+    "schema": "polyglotr/profile@2",
+    "key": "ana",
+    "name": "Ana",
+    "createdAt": 1000,
+    "updatedAt": 100,
+    "xp": 3,
+    "settings": {},
+    "days": {},
+    "badges": {},
+    "courses": {},
+    "resets": {},
+    "edits": [
+     {
+      "id": "e1",
+      "at": 50,
+      "kind": "word",
+      "ref": "hello",
+      "field": "t.pt",
+      "value": "oi"
+     },
+     {
+      "id": "e3",
+      "at": 90,
+      "kind": "ui",
+      "ref": "nav.path",
+      "field": "pt",
+      "value": "Caminho"
+     }
+    ]
+   },
+   "b": {
+    "schema": "polyglotr/profile@2",
+    "key": "ana",
+    "name": "Ana",
+    "createdAt": 1000,
+    "updatedAt": 200,
+    "xp": 4,
+    "settings": {},
+    "days": {},
+    "badges": {},
+    "courses": {},
+    "resets": {},
+    "edits": [
+     {
+      "id": "e2",
+      "at": 70,
+      "kind": "word",
+      "ref": "bye",
+      "field": "t.pt",
+      "value": "tchau"
+     },
+     {
+      "id": "e1",
+      "at": 50,
+      "kind": "word",
+      "ref": "hello",
+      "field": "t.pt",
+      "value": "oi"
+     }
+    ]
+   },
+   "out": {
+    "edits": [
+     "e1",
+     "e2",
+     "e3"
+    ],
+    "xp": 4,
+    "createdAt": 1000,
+    "updatedAt": 200,
+    "settings": {},
+    "days": {},
+    "badges": {},
+    "resets": {},
+    "courses": {}
+   }
+  }
+ ]
+}

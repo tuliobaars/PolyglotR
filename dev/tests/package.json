@@ -1,0 +1,7 @@
+{
+  "name": "polyglotr-dev-tests",
+  "private": true,
+  "description": "Test dependencies: webR (R compiled to WebAssembly) runs the R build, engine, server and Shiny-bridge tests without a local R.",
+  "type": "module",
+  "dependencies": { "webr": "^0.6.0" }
+}

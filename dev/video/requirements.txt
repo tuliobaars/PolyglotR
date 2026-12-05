@@ -1,0 +1,15 @@
+# python3 -m pip install -r dev/video/requirements.txt && python3 -m playwright install chromium
+numpy
+scipy
+pillow
+playwright>=1.45
+fonttools
+brotli
+# voice-over: Kokoro-82M (neural, offline; the shipped films), see kokoro_tts.py for the model files
+onnxruntime
+misaki[en]          # English phonemes (lexicon + spaCy); also needs the spaCy model en_core_web_sm
+phonemizer-fork     # espeak-ng phonemes for Brazilian Portuguese, Spanish, French, Hindi, Italian
+# misaki[zh]        # Mandarin phonemes, for the app's natural voice (dev/tts_server.py)
+espeakng-loader     # a bundled espeak-ng library and its data
+# fallbacks: macOS has `say`; SVOX Pico for English on Linux
+# ttspico

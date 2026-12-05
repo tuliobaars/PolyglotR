@@ -1,0 +1,39 @@
+1
+00:00:00,950 --> 00:00:05,309
+Aprender um idioma deveria parecer um jogo, e funcionar como um método.
+
+2
+00:00:05,609 --> 00:00:12,652
+O PolyglotR ensina inglês, mandarim e português a partir da língua que você já fala, com a interface em dez idiomas.
+
+3
+00:00:12,902 --> 00:00:18,763
+Conte o que você quer fazer (viajar, trabalhar, ver filmes) e a sua trilha põe primeiro o que importa.
+
+4
+00:00:18,963 --> 00:00:25,195
+Lições curtas misturam palavras novas, escuta, frases e fala, e mostram a regra quando você erra.
+
+5
+00:00:25,345 --> 00:00:28,370
+Deixe a voz mais lenta, ou tire o som, com um toque.
+
+6
+00:00:28,570 --> 00:00:34,348
+Cada palavra vira um cartão, e a repetição espaçada o traz de volta pouco antes de você esquecer.
+
+7
+00:00:34,548 --> 00:00:41,906
+No mandarim, o treinador de tons desenha a altura da sua voz sobre cada tom, e cada palavra do HSK 1 e 2 é acompanhada.
+
+8
+00:00:42,106 --> 00:00:47,709
+O progresso mostra o que você praticou, e um teste adaptativo mede onde você realmente está.
+
+9
+00:00:47,909 --> 00:00:53,166
+Instale no celular e ele funciona sem internet, ou rode no Shiny para uma turma inteira.
+
+10
+00:00:53,666 --> 00:00:56,168
+PolyglotR. Línguas, aprendidas.

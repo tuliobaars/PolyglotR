@@ -1,0 +1,1003 @@
+id	unit	level	pos	en	en_alt	pt	pt_alt	pt_gender	zh	zh_roman	zh_alt	es	es_alt	es_gender	fr	fr_alt	fr_gender	de	de_alt	de_gender	hi	hi_alt	hi_roman	ar	ar_alt	ar_roman	ru	ru_alt	ru_roman	he	he_alt	he_roman	langs
+hello	greetings	A1	phrase	hello	hi	olá	oi		你好	nǐ hǎo		hola	buenas		bonjour	salut		hallo	guten Tag|servus		नमस्ते	हैलो|नमस्कार	namaste	مرحبا	أهلا|السلام عليكم	marḥaban	привет	здравствуйте	privet	שלום	היי|הי	shalom	
+goodbye	greetings	A1	phrase	goodbye	bye	tchau	adeus|até logo		再见	zàijiàn	拜拜	adiós	chao|hasta luego		au revoir	salut|à plus tard		tschüss	auf Wiedersehen		अलविदा	फिर मिलेंगे	alvidā	مع السلامة	وداعا|إلى اللقاء	maʿa s-salāma	до свидания	пока	do svidaniya	להתראות	ביי|שלום	lehitra'ot	
+please	greetings	A1	phrase	please		por favor			请	qǐng		por favor			s'il vous plaît	s'il te plaît		bitte			कृपया	प्लीज़	kṛpayā	من فضلك	لو سمحت	min faḍlik	пожалуйста		pozhaluysta	בבקשה		bevakasha	
+thanks	greetings	A1	phrase	thank you	thanks	obrigado	obrigada		谢谢	xièxie		gracias	muchas gracias		merci	merci beaucoup		danke	danke schön|vielen Dank		धन्यवाद	शुक्रिया	dhanyavād	شكرا	شكرا جزيلا	shukran	спасибо	благодарю	spasibo	תודה	תודה רבה	toda	
+yes	greetings	A1	phrase	yes		sim			是	shì	对	sí			oui			ja			हाँ	जी हाँ	hā̃	نعم	أجل|أيوه	naʿam	да		da	כן		ken	
+no	greetings	A1	phrase	no		não			不是	bú shì	不|不对	no			non			nein			नहीं	जी नहीं	nahī̃	لا		lā	нет		net	לא		lo	
+sorry	greetings	A1	phrase	sorry	I'm sorry	desculpa	desculpe|me desculpe		对不起	duìbuqǐ		perdón	lo siento|disculpa		pardon	désolé|désolée		Entschuldigung	tut mir leid		माफ़ कीजिए	सॉरी|क्षमा कीजिए	māf kījie	آسف	عفوا|آسفة	āsif	извините	простите|прости	izvinite	סליחה	מצטער|מצטערת	slikha	
+morning	greetings	A1	phrase	good morning		bom dia			早上好	zǎoshang hǎo	早|早安	buenos días			bonjour (le matin)	bon matin		guten Morgen			सुप्रभात	गुड मॉर्निंग	suprabhāt	صباح الخير		ṣabāḥ al-khayr	доброе утро		dobroe utro	בוקר טוב		boker tov	
+goodnight	greetings	A1	phrase	good night		boa noite			晚安	wǎn'ān		buenas noches			bonne nuit			gute Nacht			शुभ रात्रि	गुड नाइट	śubh rātri	تصبح على خير	ليلة سعيدة	tuṣbiḥ ʿalā khayr	спокойной ночи		spokoynoy nochi	לילה טוב		layla tov	
+excuse	greetings	A1	phrase	excuse me		com licença	licença		不好意思	bù hǎoyìsi	打扰一下|请问	disculpe	perdone|con permiso		excusez-moi	pardon		entschuldigen Sie	Entschuldigung		सुनिए	माफ़ कीजिए	suniye	عفوا	لو سمحت	ʿafwan	простите	извините	prostite	סלח לי	סליחה רגע	slakh li	
+welcome	greetings	A1	phrase	you're welcome	you are welcome	de nada	por nada		不客气	bú kèqi		de nada	no hay de qué		de rien	je vous en prie|il n'y a pas de quoi		bitte schön	gern geschehen|keine Ursache		कोई बात नहीं	आपका स्वागत है	koī bāt nahī̃	العفو	عفوا|لا شكر على واجب	al-ʿafw	не за что	пожалуйста	ne za chto	בבקשה (בתשובה לתודה)	אין בעד מה|על לא דבר	bevakasha	
+nice_meet	greetings	A1	phrase	nice to meet you	pleased to meet you	prazer	muito prazer|prazer em conhecer		很高兴认识你	hěn gāoxìng rènshi nǐ	认识你很高兴	mucho gusto	encantado|encantada		enchanté	enchantée|ravi de vous rencontrer		freut mich	sehr erfreut		आपसे मिलकर ख़ुशी हुई	मिलकर अच्छा लगा	āpse milkar khuśī huī	تشرفنا	فرصة سعيدة	tasharrafnā	очень приятно	приятно познакомиться	ochen' priyatno	נעים מאוד	נעים להכיר	na'im me'od	
+name	greetings	A1	noun	name		nome		m	名字	míngzi		nombre		m	nom	prénom	m	Name		m	नाम		nām	اسم		ism	имя		imya	שם		shem	
+how_are_you	greetings	A1	phrase	how are you?	how are you	tudo bem?	tudo bem|como vai?|como vai você?		你好吗？	nǐ hǎo ma?	你好吗	¿qué tal?	¿cómo estás?		comment ça va ?	ça va ?|comment allez-vous ?		wie geht's?	wie geht es dir?|wie geht es Ihnen?		आप कैसे हैं?	कैसे हो?|आप कैसी हैं?	āp kaise ha͠i?	كيف حالك؟	كيف الحال؟	kayfa ḥāluk?	как дела?	как ты?|как вы?	kak dela?	מה שלומך?	מה נשמע?|מה שלומך	ma shlomkha?	
+fine	greetings	A1	phrase	I'm fine	I am fine|fine	estou bem	tudo bem|bem		我很好	wǒ hěn hǎo	很好	estoy bien	bien		je vais bien	ça va|bien		mir geht's gut	gut		मैं ठीक हूँ	ठीक	ma͠i ṭhīk hū̃	أنا بخير	بخير|الحمد لله	anā bi-khayr	у меня всё хорошо	хорошо|нормально	u menya vsyo khorosho	אני בסדר	בסדר|טוב	ani beseder	
+n0	numbers	A1	num	zero		zero			零	líng		cero			zéro			null			शून्य		śūnya	صفر		ṣifr	ноль		nol'	אפס		efes	
+n1	numbers	A1	num	one		um	uma		一	yī		uno	un|una		un	une		eins	ein|eine		एक		ek	واحد	واحدة	wāḥid	один	одна|одно	odin	אחת	אחד	akhat	
+n2	numbers	A1	num	two		dois	duas		二	èr	两	dos			deux			zwei			दो		do	اثنان	اثنين	ithnān	два	две	dva	שתיים	שניים	shtayim	
+n3	numbers	A1	num	three		três			三	sān		tres			trois			drei			तीन		tīn	ثلاثة		thalātha	три		tri	שלוש	שלושה	shalosh	
+n4	numbers	A1	num	four		quatro			四	sì		cuatro			quatre			vier			चार		cār	أربعة		arbaʿa	четыре		chetyre	ארבע	ארבעה	arba	
+n5	numbers	A1	num	five		cinco			五	wǔ		cinco			cinq			fünf			पाँच		pā̃c	خمسة		khamsa	пять		pyat'	חמש	חמישה	khamesh	
+n6	numbers	A1	num	six		seis			六	liù		seis			six			sechs			छह		chah	ستة		sitta	шесть		shest'	שש	שישה	shesh	
+n7	numbers	A1	num	seven		sete			七	qī		siete			sept			sieben			सात		sāt	سبعة		sabʿa	семь		sem'	שבע	שבעה	sheva	
+n8	numbers	A1	num	eight		oito			八	bā		ocho			huit			acht			आठ		āṭh	ثمانية		thamāniya	восемь		vosem'	שמונה		shmone	
+n9	numbers	A1	num	nine		nove			九	jiǔ		nueve			neuf			neun			नौ		nau	تسعة		tisʿa	девять		devyat'	תשע	תשעה	tesha	
+n10	numbers	A1	num	ten		dez			十	shí		diez			dix			zehn			दस		das	عشرة		ʿashara	десять		desyat'	עשר	עשרה	eser	
+n100	numbers	A1	num	one hundred	a hundred|hundred	cem	cento		一百	yìbǎi	百	cien	ciento		cent			hundert	einhundert		सौ	एक सौ	sau	مئة	مائة	miʾa	сто		sto	מאה		me'a	
+number	numbers	A1	noun	number		número		m	号码	hàomǎ	数字	número		m	numéro	nombre	m	Nummer	Zahl	f	संख्या	नंबर	saṅkhyā	رقم	عدد	raqm	номер	число	nomer	מספר		mispar	
+mother	family	A1	noun	mother	mom|mum	mãe		f	妈妈	māma	母亲	madre	mamá	f	mère	maman	f	Mutter	Mama	f	माँ	माता|मम्मी	mā̃	أم	ماما|والدة	umm	мать	мама	mat'	אמא	אם	ima	
+father	family	A1	noun	father	dad	pai		m	爸爸	bàba	父亲	padre	papá	m	père	papa	m	Vater	Papa	m	पिता	पापा|पिताजी	pitā	أب	بابا|والد	ab	отец	папа	otets	אבא	אב	aba	
+brother	family	A1	noun	brother		irmão		m	哥哥	gēge	弟弟|兄弟	hermano		m	frère		m	Bruder		m	भाई		bhāī	أخ		akh	брат		brat	אח		akh	
+sister	family	A1	noun	sister		irmã		f	姐姐	jiějie	妹妹|姐妹	hermana		f	sœur		f	Schwester		f	बहन		bahan	أخت		ukht	сестра		sestra	אחות		akhot	
+son	family	A1	noun	son		filho		m	儿子	érzi		hijo		m	fils		m	Sohn		m	बेटा	पुत्र	beṭā	ابن		ibn	сын		syn	בן		ben	
+daughter	family	A1	noun	daughter		filha		f	女儿	nǚ'ér		hija		f	fille		f	Tochter		f	बेटी	पुत्री	beṭī	بنت	ابنة	bint	дочь		doch'	בת		bat	
+friend	family	A1	noun	friend		amigo	amiga	m	朋友	péngyou		amigo	amiga	m	ami	amie|copain	m	Freund	Freundin	m	दोस्त	मित्र	dost	صديق	صديقة	ṣadīq	друг	подруга	drug	חבר	חברה|ידיד	khaver	
+child	family	A1	noun	child	kid	criança		f	孩子	háizi	小孩	niño	niña	m	enfant	gamin	m	Kind		n	बच्चा	बच्ची	baccā	طفل	طفلة|ولد	ṭifl	ребёнок		rebyonok	ילד	ילדה	yeled	
+family	family	A1	noun	family		família		f	家人	jiārén	家庭|家	familia		f	famille		f	Familie		f	परिवार		parivār	عائلة	أسرة	ʿāʾila	семья		sem'ya	משפחה		mishpakha	
+man	family	A1	noun	man		homem		m	男人	nánrén		hombre		m	homme		m	Mann		m	आदमी	पुरुष	ādmī	رجل		rajul	мужчина		muzhchina	גבר	איש	gever	
+woman	family	A1	noun	woman		mulher		f	女人	nǚrén		mujer		f	femme		f	Frau		f	औरत	महिला|स्त्री	aurat	امرأة	سيدة	imraʾa	женщина		zhenshchina	אישה		isha	
+person	family	A1	noun	person		pessoa		f	人	rén		persona		f	personne		f	Person	Mensch	f	व्यक्ति	इंसान	vyakti	شخص	إنسان	shakhṣ	человек		chelovek	אדם	בן אדם	adam	
+husband	family	A1	noun	husband		marido		m	丈夫	zhàngfu	老公	marido	esposo	m	mari	époux	m	Ehemann	Mann	m	पति		pati	زوج		zawj	муж		muzh	בעל		ba'al	
+wife	family	A1	noun	wife		esposa	mulher	f	妻子	qīzi	老婆	esposa	mujer	f	épouse	femme	f	Ehefrau	Frau	f	पत्नी		patnī	زوجة		zawja	жена		zhena	אשתו	רעיה	ishto	
+baby	family	A1	noun	baby		bebê	neném|bebé	m	婴儿	yīng'ér	宝宝	bebé		m	bébé		m	Baby		n	शिशु	बच्चा	śiśu	رضيع	بيبي	raḍīʿ	малыш	младенец	malysh	תינוק	תינוקת	tinok	
+water	food	A1	noun	water		água		f	水	shuǐ		agua		f	eau		f	Wasser		n	पानी	जल	pānī	ماء	مياه	māʾ	вода		voda	מים		mayim	
+rice	food	A1	noun	rice		arroz		m	米饭	mǐfàn	饭|米	arroz		m	riz		m	Reis		m	चावल		cāval	أرز	رز	aruzz	рис		ris	אורז		orez	
+bread	food	A1	noun	bread		pão		m	面包	miànbāo		pan		m	pain		m	Brot		n	रोटी	ब्रेड	roṭī	خبز	عيش	khubz	хлеб		khleb	לחם		lekhem	
+coffee	food	A1	noun	coffee		café		m	咖啡	kāfēi		café		m	café		m	Kaffee		m	कॉफ़ी		kôfī	قهوة		qahwa	кофе		kofe	קפה		kafe	
+tea	food	A1	noun	tea		chá		m	茶	chá		té		m	thé		m	Tee		m	चाय		cāy	شاي		shāy	чай		chay	תה		te	
+milk	food	A1	noun	milk		leite		m	牛奶	niúnǎi	奶	leche		f	lait		m	Milch		f	दूध		dūdh	حليب	لبن	ḥalīb	молоко		moloko	חלב		khalav	
+fruit	food	A1	noun	fruit		fruta		f	水果	shuǐguǒ		fruta		f	fruit	fruits	m	Obst	Frucht	n	फल		phal	فاكهة	فواكه	fākiha	фрукты	фрукт	frukty	פרי	פירות	pri	
+meat	food	A1	noun	meat		carne		f	肉	ròu		carne		f	viande		f	Fleisch		n	मांस	गोश्त	mā̃s	لحم	لحوم	laḥm	мясо		myaso	בשר		basar	
+fish	food	A1	noun	fish		peixe		m	鱼	yú		pescado	pez	m	poisson		m	Fisch		m	मछली		machlī	سمك		samak	рыба		ryba	דג	דגים	dag	
+egg	food	A1	noun	egg		ovo		m	鸡蛋	jīdàn	蛋	huevo		m	œuf		m	Ei		n	अंडा		aṇḍā	بيضة	بيض	bayḍa	яйцо		yaytso	ביצה		beytsa	
+apple	food	A1	noun	apple		maçã		f	苹果	píngguǒ		manzana		f	pomme		f	Apfel		m	सेब		seb	تفاحة	تفاح	tuffāḥa	яблоко		yabloko	תפוח		tapu'akh	
+vegetables	food	A1	noun	vegetables	vegetable	legumes	verduras|legume	mp	蔬菜	shūcài	青菜	verduras	verdura	fp	légumes	légume	mp	Gemüse		n	सब्ज़ियाँ	सब्ज़ी	sabziyā̃	خضروات	خضار	khuḍrawāt	овощи		ovoshchi	ירקות	ירק	yerakot	
+soup	food	A1	noun	soup		sopa		f	汤	tāng		sopa		f	soupe		f	Suppe		f	सूप		sūp	حساء	شوربة	ḥasāʾ	суп		sup	מרק		marak	
+breakfast	food	A1	noun	breakfast		café da manhã	pequeno-almoço	m	早饭	zǎofàn	早餐	desayuno		m	petit-déjeuner	petit déjeuner	m	Frühstück		n	नाश्ता		nāśtā	فطور	إفطار	fuṭūr	завтрак		zavtrak	ארוחת בוקר		arukhat boker	
+house	home	A1	noun	house	home	casa		f	房子	fángzi	家	casa	hogar	f	maison	chez soi	f	Haus	Zuhause	n	घर	मकान	ghar	بيت	منزل|دار	bayt	дом		dom	בית		bayit	
+room	home	A1	noun	room		quarto	sala	m	房间	fángjiān		habitación	cuarto	f	chambre	pièce	f	Zimmer	Raum	n	कमरा		kamrā	غرفة		ghurfa	комната		komnata	חדר		kheder	
+door	home	A1	noun	door		porta		f	门	mén		puerta		f	porte		f	Tür		f	दरवाज़ा		darvāzā	باب		bāb	дверь		dver'	דלת		delet	
+window	home	A1	noun	window		janela		f	窗户	chuānghu	窗	ventana		f	fenêtre		f	Fenster		n	खिड़की		khiṛkī	نافذة	شباك	nāfidha	окно		okno	חלון		khalon	
+table	home	A1	noun	table		mesa		f	桌子	zhuōzi		mesa		f	table		f	Tisch		m	मेज़	टेबल	mez	طاولة	منضدة	ṭāwila	стол		stol	שולחן		shulkhan	
+chair	home	A1	noun	chair		cadeira		f	椅子	yǐzi		silla		f	chaise		f	Stuhl		m	कुर्सी		kursī	كرسي		kursī	стул		stul	כיסא		kise	
+bed	home	A1	noun	bed		cama		f	床	chuáng		cama		f	lit		m	Bett		n	बिस्तर	पलंग	bistar	سرير		sarīr	кровать		krovat'	מיטה		mita	
+book	home	A1	noun	book		livro		m	书	shū		libro		m	livre		m	Buch		n	किताब	पुस्तक	kitāb	كتاب		kitāb	книга		kniga	ספר		sefer	
+phone	home	A1	noun	phone	cell phone|mobile phone|telephone	celular	telefone|telemóvel	m	手机	shǒujī	电话	teléfono	móvil|celular	m	téléphone	portable	m	Telefon	Handy	n	फ़ोन	मोबाइल	fon	هاتف	جوال|موبايل	hātif	телефон	мобильник	telefon	טלפון	פלאפון|נייד	telefon	
+key	home	A1	noun	key		chave		f	钥匙	yàoshi		llave		f	clé	clef	f	Schlüssel		m	चाबी		cābī	مفتاح		miftāḥ	ключ		klyuch	מפתח		mafte'akh	
+car	home	A1	noun	car		carro		m	车	chē	汽车	coche	carro|auto	m	voiture		f	Auto	Wagen	n	गाड़ी	कार	gāṛī	سيارة		sayyāra	машина	автомобиль	mashina	מכונית	אוטו|רכב	mekhonit	
+computer	home	A1	noun	computer		computador		m	电脑	diànnǎo	计算机	ordenador	computadora	m	ordinateur		m	Computer	Rechner	m	कंप्यूटर		kampyūṭar	حاسوب	كمبيوتر	ḥāsūb	компьютер		komp'yuter	מחשב		makhshev	
+bag	home	A1	noun	bag		bolsa	mochila	f	包	bāo	书包	bolsa	bolso	f	sac		m	Tasche		f	बैग	थैला	baig	حقيبة	شنطة	ḥaqība	сумка		sumka	תיק	שקית	tik	
+clock	home	A1	noun	clock	watch	relógio		m	钟	zhōng	表|钟表	reloj		m	horloge	montre	f	Uhr		f	घड़ी		ghaṛī	ساعة (حائط)	ساعة	sāʿa	часы		chasy	שעון קיר	שעון	sha'on kir	
+day	time	A1	noun	day		dia		m	天	tiān	日	día		m	jour	journée	m	Tag		m	दिन		din	يوم		yawm	день		den'	יום		yom	
+week	time	A1	noun	week		semana		f	星期	xīngqī	周|礼拜	semana		f	semaine		f	Woche		f	हफ़्ता	सप्ताह	haftā	أسبوع		usbūʿ	неделя		nedelya	שבוע		shavu'a	
+month	time	A1	noun	month		mês		m	月	yuè	个月	mes		m	mois		m	Monat		m	महीना		mahīnā	شهر		shahr	месяц		mesyats	חודש		khodesh	
+year	time	A1	noun	year		ano		m	年	nián		año		m	an	année	m	Jahr		n	साल	वर्ष	sāl	سنة	عام	sana	год		god	שנה		shana	
+today	time	A1	adv	today		hoje			今天	jīntiān		hoy			aujourd'hui			heute			आज		āj	اليوم		al-yawm	сегодня		segodnya	היום		hayom	
+tomorrow	time	A1	adv	tomorrow		amanhã			明天	míngtiān		mañana			demain			morgen			कल (आने वाला)	कल	kal	غدا	بكرة	ghadan	завтра		zavtra	מחר		makhar	
+yesterday	time	A1	adv	yesterday		ontem			昨天	zuótiān		ayer			hier			gestern			कल (बीता हुआ)	कल	kal	أمس	البارحة	ams	вчера		vchera	אתמול		etmol	
+now	time	A1	adv	now		agora			现在	xiànzài		ahora			maintenant			jetzt			अब	अभी	ab	الآن		al-ān	сейчас		seychas	עכשיו		akhshav	
+hour	time	A1	noun	hour		hora		f	小时	xiǎoshí	钟头	hora		f	heure		f	Stunde		f	घंटा		ghaṇṭā	ساعة (زمن)	ساعة	sāʿa	час		chas	שעה		sha'a	
+minute	time	A1	noun	minute		minuto		m	分钟	fēnzhōng		minuto		m	minute		f	Minute		f	मिनट		minaṭ	دقيقة		daqīqa	минута		minuta	דקה		daka	
+monday	time	A1	noun	Monday		segunda-feira	segunda	f	星期一	xīngqīyī	周一	lunes		m	lundi		m	Montag		m	सोमवार		somvār	الاثنين	يوم الاثنين	al-ithnayn	понедельник		ponedel'nik	יום שני		yom sheni	
+sunday	time	A1	noun	Sunday		domingo		m	星期天	xīngqītiān	星期日|周日	domingo		m	dimanche		m	Sonntag		m	रविवार	इतवार	ravivār	الأحد	يوم الأحد	al-aḥad	воскресенье		voskresen'e	יום ראשון		yom rishon	
+afternoon	time	A1	noun	afternoon		tarde		f	下午	xiàwǔ		tarde		f	après-midi		m	Nachmittag		m	दोपहर		dopahar	بعد الظهر	العصر	baʿd aẓ-ẓuhr	день (после обеда)	после обеда	den' (posle obeda)	אחר הצהריים	צהריים	akhar hatsohorayim	
+night	time	A1	noun	night	evening	noite		f	晚上	wǎnshang	夜里	noche		f	nuit	soir	f	Nacht	Abend	f	रात	शाम	rāt	ليل	مساء|ليلة	layl	ночь	вечер	noch'	לילה	ערב	layla	
+red	describe	A1	adj	red		vermelho	vermelha		红色	hóngsè	红	rojo	roja		rouge			rot			लाल		lāl	أحمر	حمراء	aḥmar	красный		krasnyy	אדום	אדומה	adom	
+blue	describe	A1	adj	blue		azul			蓝色	lánsè	蓝	azul			bleu	bleue		blau			नीला		nīlā	أزرق	زرقاء	azraq	синий	голубой	siniy	כחול	כחולה	kakhol	
+green	describe	A1	adj	green		verde			绿色	lǜsè	绿	verde			vert	verte		grün			हरा		harā	أخضر	خضراء	akhḍar	зелёный		zelyonyy	ירוק	ירוקה	yarok	
+white	describe	A1	adj	white		branco	branca		白色	báisè	白	blanco	blanca		blanc	blanche		weiß			सफ़ेद		safed	أبيض	بيضاء	abyaḍ	белый		belyy	לבן	לבנה	lavan	
+black	describe	A1	adj	black		preto	preta|negro		黑色	hēisè	黑	negro	negra		noir	noire		schwarz			काला		kālā	أسود	سوداء	aswad	чёрный		chyornyy	שחור	שחורה	shakhor	
+yellow	describe	A1	adj	yellow		amarelo	amarela		黄色	huángsè	黄	amarillo	amarilla		jaune			gelb			पीला		pīlā	أصفر	صفراء	aṣfar	жёлтый		zhyoltyy	צהוב	צהובה	tsahov	
+big	describe	A1	adj	big	large	grande			大	dà		grande			grand	gros|grande		groß			बड़ा		baṛā	كبير	كبيرة	kabīr	большой		bol'shoy	גדול	גדולה	gadol	
+small	describe	A1	adj	small	little	pequeno	pequena		小	xiǎo		pequeño	pequeña		petit	petite		klein			छोटा		choṭā	صغير	صغيرة	ṣaghīr	маленький		malen'kiy	קטן	קטנה	katan	
+good	describe	A1	adj	good		bom	boa		好	hǎo		bueno	buena		bon	bonne		gut			अच्छा		acchā	جيد	حسن|جيدة	jayyid	хороший		khoroshiy	טוב	טובה	tov	
+bad	describe	A1	adj	bad		ruim	mau|má		坏	huài	不好	malo	mala		mauvais	mauvaise		schlecht			बुरा	ख़राब	burā	سيئ	سيئة	sayyiʾ	плохой		plokhoy	רע	גרוע|רעה	ra	
+new	describe	A1	adj	new		novo	nova		新	xīn	新的	nuevo	nueva		nouveau	neuf|nouvelle		neu			नया		nayā	جديد	جديدة	jadīd	новый		novyy	חדש	חדשה	khadash	
+old	describe	A1	adj	old		velho	velha		旧	jiù	老	viejo	antiguo		vieux	ancien|vieille		alt			पुराना	बूढ़ा	purānā	قديم	عجوز|كبير في السن	qadīm	старый		staryy	ישן	זקן|ישנה	yashan	
+hot	describe	A1	adj	hot		quente			热	rè		caliente	hace calor		chaud	chaude		heiß			गरम		garam	حار	ساخن	ḥārr	горячий	жаркий	goryachiy	חם	חמה	kham	
+cold	describe	A1	adj	cold		frio	fria		冷	lěng		frío	fría		froid	froide		kalt			ठंडा		ṭhaṇḍā	بارد	باردة	bārid	холодный		kholodnyy	קר	קרה	kar	
+beautiful	describe	A1	adj	beautiful	pretty	bonito	bonita|lindo|linda		漂亮	piàoliang	美|好看	bonito	hermoso|bello		beau	belle|joli		schön	hübsch		सुंदर	ख़ूबसूरत	sundar	جميل	جميلة	jamīl	красивый		krasivyy	יפה		yafe	
+be	actions	A1	verb	to be	be	ser	estar		是	shì		ser	estar		être			sein			होना		honā	يكون	كان	yakūn	быть		byt'	להיות		lihyot	
+have	actions	A1	verb	to have	have	ter			有	yǒu		tener			avoir			haben			पास होना	रखना	pās honā	يملك	عنده|لديه	yamlik	иметь	у меня есть	imet'	יש לי	להחזיק	yesh li	
+go	actions	A1	verb	to go	go	ir			去	qù		ir			aller			gehen	fahren		जाना		jānā	يذهب	ذهب	yadhhab	идти	ехать	idti	ללכת	לנסוע	lalekhet	
+come	actions	A1	verb	to come	come	vir			来	lái		venir			venir			kommen			आना		ānā	يأتي	جاء	yaʾtī	приходить	прийти	prikhodit'	לבוא		lavo	
+eat	actions	A1	verb	to eat	eat	comer			吃	chī		comer			manger			essen			खाना		khānā	يأكل	أكل	yaʾkul	есть	кушать	est'	לאכול		le'ekhol	
+drink	actions	A1	verb	to drink	drink	beber	tomar		喝	hē		beber	tomar		boire			trinken			पीना		pīnā	يشرب	شرب	yashrab	пить		pit'	לשתות		lishtot	
+speak	actions	A1	verb	to speak	speak|to talk|talk	falar			说	shuō	说话|讲	hablar			parler			sprechen	reden		बोलना	बात करना	bolnā	يتكلم	يتحدث	yatakallam	говорить		govorit'	לדבר		ledaber	
+see	actions	A1	verb	to see	see	ver			看	kàn	看见	ver			voir			sehen			देखना		dekhnā	يرى	رأى	yarā	видеть		videt'	לראות		lir'ot	
+like	actions	A1	verb	to like	like	gostar	gostar de		喜欢	xǐhuan		gustar			aimer			mögen	gern haben		पसंद करना	पसंद होना	pasand karnā	يحب	يعجبه	yuḥibb	нравиться	любить	nravit'sya	לאהוב	מוצא חן	le'ehov	
+want	actions	A1	verb	to want	want	querer			想要	xiǎngyào	要|想	querer			vouloir			wollen			चाहना		cāhnā	يريد	أراد	yurīd	хотеть		khotet'	לרצות		lirtsot	
+do	actions	A1	verb	to do	do|to make|make	fazer			做	zuò	干	hacer			faire			machen	tun		करना		karnā	يفعل	يعمل	yafʿal	делать		delat'	לעשות		la'asot	
+live	actions	A1	verb	to live	live	morar	viver		住	zhù		vivir			vivre	habiter		leben	wohnen		रहना		rahnā	يسكن	يعيش	yaskun	жить		zhit'	לגור	לחיות	lagur	
+work	actions	A1	verb	to work	work	trabalhar			工作	gōngzuò		trabajar			travailler			arbeiten			काम करना		kām karnā	يعمل	يشتغل	yaʿmal	работать		rabotat'	לעבוד		la'avod	
+study	actions	A1	verb	to study	study	estudar			学习	xuéxí	学	estudiar			étudier			lernen	studieren		पढ़ाई करना	पढ़ना	paṛhāī karnā	يدرس	درس	yadrus	учиться	изучать	uchit'sya	ללמוד		lilmod	
+sleep	actions	A1	verb	to sleep	sleep	dormir			睡觉	shuìjiào	睡	dormir			dormir			schlafen			सोना		sonā	ينام	نام	yanām	спать		spat'	לישון		lishon	
+read	actions	A1	verb	to read	read	ler			读	dú	看	leer			lire			lesen			पढ़ना		paṛhnā	يقرأ	قرأ	yaqraʾ	читать		chitat'	לקרוא		likro	
+write	actions	A1	verb	to write	write	escrever			写	xiě		escribir			écrire			schreiben			लिखना		likhnā	يكتب	كتب	yaktub	писать		pisat'	לכתוב		likhtov	
+city	city	A1	noun	city		cidade		f	城市	chéngshì		ciudad		f	ville		f	Stadt		f	शहर	नगर	śahar	مدينة		madīna	город		gorod	עיר		ir	
+street	city	A1	noun	street	road	rua		f	街	jiē	街道|路	calle		f	rue		f	Straße		f	सड़क	गली	saṛak	شارع	طريق	shāriʿ	улица		ulitsa	רחוב	כביש	rekhov	
+station	city	A1	noun	station		estação		f	车站	chēzhàn	站	estación		f	gare	station	f	Bahnhof	Station	m	स्टेशन		sṭeśan	محطة		maḥaṭṭa	станция	вокзал	stantsiya	תחנה		takhana	
+airport	city	A1	noun	airport		aeroporto		m	机场	jīchǎng		aeropuerto		m	aéroport		m	Flughafen		m	हवाई अड्डा	एयरपोर्ट	havāī aḍḍā	مطار		maṭār	аэропорт		aeroport	שדה תעופה	נמל תעופה	sde te'ufa	
+hotel	city	A1	noun	hotel		hotel		m	酒店	jiǔdiàn	宾馆|饭店	hotel		m	hôtel		m	Hotel		n	होटल		hoṭal	فندق		funduq	гостиница	отель	gostinitsa	מלון	בית מלון	malon	
+restaurant	city	A1	noun	restaurant		restaurante		m	饭馆	fànguǎn	餐厅|饭店	restaurante		m	restaurant		m	Restaurant		n	रेस्तराँ	रेस्टोरेंट	restarā̃	مطعم		maṭʿam	ресторан		restoran	מסעדה		mis'ada	
+hospital	city	A1	noun	hospital		hospital		m	医院	yīyuàn		hospital		m	hôpital		m	Krankenhaus		n	अस्पताल		aspatāl	مستشفى		mustashfā	больница		bol'nitsa	בית חולים		beit kholim	
+bank	city	A1	noun	bank		banco		m	银行	yínháng		banco		m	banque		f	Bank		f	बैंक		baink	بنك	مصرف	bank	банк		bank	בנק		bank	
+shop	city	A1	noun	shop	store	loja		f	商店	shāngdiàn	店	tienda		f	magasin	boutique	m	Geschäft	Laden	n	दुकान		dukān	متجر	محل|دكان	matjar	магазин		magazin	חנות		khanut	
+school	city	A1	noun	school		escola		f	学校	xuéxiào		escuela	colegio	f	école		f	Schule		f	स्कूल	विद्यालय	skūl	مدرسة		madrasa	школа		shkola	בית ספר		beit sefer	
+train	city	A1	noun	train		trem	comboio	m	火车	huǒchē		tren		m	train		m	Zug		m	रेलगाड़ी	ट्रेन	relgāṛī	قطار		qiṭār	поезд		poezd	רכבת		rakevet	
+bus	city	A1	noun	bus		ônibus	autocarro	m	公交车	gōngjiāochē	公共汽车|巴士	autobús	bus	m	bus	autobus	m	Bus		m	बस		bas	حافلة	باص	ḥāfila	автобус		avtobus	אוטובוס		otobus	
+ticket	city	A1	noun	ticket		passagem	bilhete|ingresso	f	票	piào		billete	boleto|entrada	m	billet	ticket	m	Fahrkarte	Ticket	f	टिकट		ṭikaṭ	تذكرة		tadhkira	билет		bilet	כרטיס		kartis	
+map	city	A1	noun	map		mapa		m	地图	dìtú		mapa		m	carte	plan	f	Karte	Stadtplan	f	नक़्शा		naqśā	خريطة		kharīṭa	карта		karta	מפה		mapa	
+left	city	A1	noun	left		esquerda			左边	zuǒbian	左	izquierda		f	gauche		f	links			बायाँ	बाएँ	bāyā̃	يسار	شمال	yasār	лево	налево|слева	levo	שמאל		smol	
+right	city	A1	noun	right		direita			右边	yòubian	右	derecha		f	droite		f	rechts			दायाँ	दाएँ	dāyā̃	يمين		yamīn	право	направо|справа	pravo	ימין		yamin	
+head	body	A1	noun	head		cabeça		f	头	tóu		cabeza		f	tête		f	Kopf		m	सिर		sir	رأس		raʾs	голова		golova	ראש		rosh	
+hand	body	A1	noun	hand		mão		f	手	shǒu		mano		f	main		f	Hand		f	हाथ		hāth	يد		yad	рука		ruka	יד		yad	
+eye	body	A1	noun	eye		olho		m	眼睛	yǎnjing		ojo		m	œil	yeux	m	Auge		n	आँख		ā̃kh	عين		ʿayn	глаз		glaz	עין		ayin	
+mouth	body	A1	noun	mouth		boca		f	嘴	zuǐ	嘴巴	boca		f	bouche		f	Mund		m	मुँह		mũh	فم		fam	рот		rot	פה		pe	
+ear	body	A1	noun	ear		orelha	ouvido	f	耳朵	ěrduo		oreja	oído	f	oreille		f	Ohr		n	कान		kān	أذن		udhun	ухо		ukho	אוזן		ozen	
+nose	body	A1	noun	nose		nariz		m	鼻子	bízi		nariz		f	nez		m	Nase		f	नाक		nāk	أنف		anf	нос		nos	אף		af	
+foot	body	A1	noun	foot		pé		m	脚	jiǎo		pie		m	pied		m	Fuß		m	पैर	पाँव	pair	قدم	رجل	qadam	нога	ступня	noga	כף רגל	רגל	kaf regel	
+heart	body	A1	noun	heart		coração		m	心	xīn	心脏	corazón		m	cœur		m	Herz		n	दिल	हृदय	dil	قلب		qalb	сердце		serdtse	לב		lev	
+doctor	body	A1	noun	doctor		médico	médica	m	医生	yīshēng	大夫	médico	doctor|médica	m	médecin	docteur	m	Arzt	Ärztin|Doktor	m	डॉक्टर	चिकित्सक	ḍôkṭar	طبيب	دكتور|طبيبة	ṭabīb	врач	доктор	vrach	רופא	רופאה|דוקטור	rofe	
+medicine	body	A1	noun	medicine		remédio	medicamento	m	药	yào		medicina	medicamento	f	médicament	remède	m	Medikament	Medizin	n	दवा	दवाई	davā	دواء		dawāʾ	лекарство		lekarstvo	תרופה		trufa	
+sick	body	A1	adj	sick	ill	doente			生病	shēngbìng	病了|病	enfermo	enferma		malade			krank			बीमार		bīmār	مريض	مريضة	marīḍ	больной		bol'noy	חולה		khole	
+pain	body	A1	noun	pain		dor		f	疼	téng	痛|疼痛	dolor		m	douleur		f	Schmerz	Schmerzen	m	दर्द		dard	ألم	وجع	alam	боль		bol'	כאב		ke'ev	
+tired	body	A1	adj	tired		cansado	cansada		累	lèi		cansado	cansada		fatigué	fatiguée		müde			थका हुआ	थका	thakā huā	متعب	تعبان	mutʿab	усталый	устал	ustalyy	עייף	עייפה	ayef	
+weather	weather	A2	noun	weather		tempo	clima	m	天气	tiānqì		tiempo	clima	m	temps	météo	m	Wetter		n	मौसम		mausam	طقس	جو	ṭaqs	погода		pogoda	מזג אוויר		mezeg avir	
+sun	weather	A2	noun	sun		sol		m	太阳	tàiyáng		sol		m	soleil		m	Sonne		f	सूरज	धूप	sūraj	شمس		shams	солнце		solntse	שמש		shemesh	
+rain	weather	A2	noun	rain		chuva		f	雨	yǔ		lluvia		f	pluie		f	Regen		m	बारिश	वर्षा	bāriś	مطر		maṭar	дождь		dozhd'	גשם		geshem	
+snow	weather	A2	noun	snow		neve		f	雪	xuě		nieve		f	neige		f	Schnee		m	बर्फ़		barf	ثلج		thalj	снег		sneg	שלג		sheleg	
+wind	weather	A2	noun	wind		vento		m	风	fēng		viento		m	vent		m	Wind		m	हवा		havā	ريح	رياح|هواء	rīḥ	ветер		veter	רוח		ru'akh	
+cloud	weather	A2	noun	cloud		nuvem		f	云	yún		nube		f	nuage		m	Wolke		f	बादल		bādal	سحابة	غيمة	saḥāba	облако	туча	oblako	ענן		anan	
+summer	weather	A2	noun	summer		verão		m	夏天	xiàtiān	夏季	verano		m	été		m	Sommer		m	गर्मी	गर्मियाँ	garmī	صيف		ṣayf	лето		leto	קיץ		kayits	
+winter	weather	A2	noun	winter		inverno		m	冬天	dōngtiān	冬季	invierno		m	hiver		m	Winter		m	सर्दी	जाड़ा	sardī	شتاء		shitāʾ	зима		zima	חורף		khoref	
+spring	weather	A2	noun	spring		primavera		f	春天	chūntiān	春季	primavera		f	printemps		m	Frühling		m	बसंत	वसंत	basant	ربيع		rabīʿ	весна		vesna	אביב		aviv	
+autumn	weather	A2	noun	autumn	fall	outono		m	秋天	qiūtiān	秋季	otoño		m	automne		m	Herbst		m	पतझड़		patjhaṛ	خريف		kharīf	осень		osen'	סתיו		stav	
+temperature	weather	A2	noun	temperature		temperatura		f	温度	wēndù	气温	temperatura		f	température		f	Temperatur		f	तापमान		tāpmān	درجة الحرارة	حرارة	darajat al-ḥarāra	температура		temperatura	טמפרטורה		temperatura	
+umbrella	weather	A2	noun	umbrella		guarda-chuva		m	雨伞	yǔsǎn	伞	paraguas		m	parapluie		m	Regenschirm	Schirm	m	छाता		chātā	مظلة	شمسية	miẓalla	зонт	зонтик	zont	מטרייה		mitriya	
+teacher	office	A2	noun	teacher		professor	professora	m	老师	lǎoshī		profesor	profesora|maestro	m	professeur	prof|enseignant	m	Lehrer	Lehrerin	m	शिक्षक	अध्यापक|टीचर	śikṣak	معلم	مدرس|معلمة	muʿallim	учитель	преподаватель	uchitel'	מורה		more	
+student	office	A2	noun	student		aluno	aluna|estudante	m	学生	xuésheng		estudiante	alumno	m	étudiant	élève|étudiante	m	Student	Schüler|Studentin	m	छात्र	विद्यार्थी|छात्रा	chātra	طالب	طالبة|تلميذ	ṭālib	студент	ученик|студентка	student	סטודנט	תלמיד|סטודנטית	student	
+office	office	A2	noun	office		escritório		m	办公室	bàngōngshì		oficina		f	bureau		m	Büro		n	दफ़्तर	ऑफ़िस|कार्यालय	daftar	مكتب		maktab	офис		ofis	משרד		misrad	
+meeting	office	A2	noun	meeting		reunião		f	会议	huìyì		reunión		f	réunion		f	Besprechung	Meeting|Sitzung	f	बैठक	मीटिंग	baiṭhak	اجتماع		ijtimāʿ	совещание	встреча	soveshchanie	פגישה	ישיבה	pgisha	
+boss	office	A2	noun	boss		chefe		m	老板	lǎobǎn	领导	jefe	jefa	m	patron	chef|patronne	m	Chef	Chefin	m	बॉस	मालिक	bôs	مدير	رئيس	mudīr	начальник	шеф	nachal'nik	בוס	מנהל	bos	
+colleague	office	A2	noun	colleague	coworker	colega		m	同事	tóngshì		compañero de trabajo	colega	m	collègue		m	Kollege	Kollegin	m	सहकर्मी		sahkarmī	زميل	زميلة	zamīl	коллега		kollega	עמית	עמיתה|חבר לעבודה	amit	
+homework	office	A2	noun	homework		dever de casa	lição de casa|tarefa	m	作业	zuòyè		deberes	tarea	mp	devoirs		mp	Hausaufgaben		fp	गृहकार्य	होमवर्क	gṛhkārya	واجب منزلي	واجب	wājib manzilī	домашнее задание		domashnee zadanie	שיעורי בית		shi'urei bayit	
+class	office	A2	noun	class	lesson	aula		f	课	kè		clase		f	cours	classe	m	Unterricht	Kurs	m	कक्षा	क्लास	kakṣā	درس	حصة|صف	dars	урок	занятие	urok	שיעור	כיתה	shi'ur	
+exam	office	A2	noun	exam	test	prova	exame	f	考试	kǎoshì		examen	prueba	m	examen	contrôle	m	Prüfung	Test	f	परीक्षा	इम्तिहान	parīkṣā	امتحان	اختبار	imtiḥān	экзамен	тест	ekzamen	מבחן	בחינה	mivkhan	
+question	office	A2	noun	question		pergunta		f	问题	wèntí		pregunta		f	question		f	Frage		f	सवाल	प्रश्न	savāl	سؤال		suʾāl	вопрос		vopros	שאלה		she'ela	
+answer	office	A2	noun	answer		resposta		f	答案	dá'àn	回答	respuesta		f	réponse		f	Antwort		f	जवाब	उत्तर	javāb	جواب	إجابة	jawāb	ответ		otvet	תשובה		tshuva	
+company	office	A2	noun	company		empresa		f	公司	gōngsī		empresa	compañía	f	entreprise	société	f	Firma	Unternehmen	f	कंपनी		kampanī	شركة		sharika	компания	фирма	kompaniya	חברה (עסק)	חברה	khevra	
+salary	office	A2	noun	salary		salário		m	工资	gōngzī	薪水	salario	sueldo	m	salaire		m	Gehalt	Lohn	n	तनख़्वाह	वेतन	tanakhvāh	راتب		rātib	зарплата		zarplata	משכורת		maskoret	
+money	shopping	A2	noun	money		dinheiro		m	钱	qián		dinero		m	argent		m	Geld		n	पैसा	पैसे	paisā	مال	فلوس|نقود	māl	деньги		den'gi	כסף		kesef	
+price	shopping	A2	noun	price		preço		m	价格	jiàgé	价钱	precio		m	prix		m	Preis		m	दाम	क़ीमत	dām	سعر	ثمن	siʿr	цена		tsena	מחיר		mekhir	
+expensive	shopping	A2	adj	expensive		caro	cara		贵	guì		caro	cara		cher	chère		teuer			महँगा		mahãgā	غالي	غالية|مكلف	ghālī	дорогой		dorogoy	יקר	יקרה	yakar	
+cheap	shopping	A2	adj	cheap		barato	barata		便宜	piányi		barato	barata		pas cher	bon marché		billig	günstig		सस्ता		sastā	رخيص	رخيصة	rakhīṣ	дешёвый		deshyovyy	זול	זולה	zol	
+buy	shopping	A2	verb	to buy	buy	comprar			买	mǎi		comprar			acheter			kaufen			ख़रीदना		kharīdnā	يشتري	اشترى	yashtarī	покупать	купить	pokupat'	לקנות		liknot	
+pay	shopping	A2	verb	to pay	pay	pagar			付钱	fùqián	付|支付	pagar			payer			bezahlen	zahlen		भुगतान करना	पैसे देना	bhugtān karnā	يدفع	دفع	yadfaʿ	платить		platit'	לשלם		leshalem	
+sell	shopping	A2	verb	to sell	sell	vender			卖	mài		vender			vendre			verkaufen			बेचना		becnā	يبيع	باع	yabīʿ	продавать		prodavat'	למכור		limkor	
+clothes	shopping	A2	noun	clothes		roupa	roupas	f	衣服	yīfu		ropa		f	vêtements	habits	mp	Kleidung	Klamotten	f	कपड़े		kapṛe	ملابس	ثياب	malābis	одежда		odezhda	בגדים		bgadim	
+shoes	shopping	A2	noun	shoes		sapatos	sapato	mp	鞋	xié	鞋子	zapatos		mp	chaussures		fp	Schuhe		mp	जूते		jūte	أحذية	حذاء	aḥdhiya	обувь	туфли	obuv'	נעליים		na'alayim	
+shirt	shopping	A2	noun	shirt		camisa		f	衬衫	chènshān		camisa		f	chemise		f	Hemd		n	क़मीज़	शर्ट	qamīz	قميص		qamīṣ	рубашка		rubashka	חולצה		khultsa	
+size	shopping	A2	noun	size		tamanho		m	大小	dàxiǎo	号|尺码	talla	tamaño	f	taille		f	Größe		f	साइज़	नाप	sāiz	مقاس	حجم	maqās	размер		razmer	מידה		mida	
+market	shopping	A2	noun	market	supermarket	mercado	supermercado	m	市场	shìchǎng	超市	mercado	supermercado	m	marché	supermarché	m	Markt	Supermarkt	m	बाज़ार	सुपरमार्केट	bāzār	سوق	سوبرماركت	sūq	рынок	супермаркет	rynok	שוק	סופרמרקט	shuk	
+card	shopping	A2	noun	card	credit card	cartão		m	卡	kǎ	银行卡	tarjeta		f	carte bancaire	carte	f	Karte	Kreditkarte	f	कार्ड		kārḍ	بطاقة	كارت	biṭāqa	карта	карточка	karta	כרטיס אשראי	כרטיס	kartis ashrai	
+discount	shopping	A2	noun	discount		desconto		m	打折	dǎzhé	折扣	descuento		m	réduction	remise|promo	f	Rabatt		m	छूट	डिस्काउंट	chūṭ	خصم	تخفيض	khaṣm	скидка		skidka	הנחה		hanakha	
+music	leisure	A2	noun	music		música		f	音乐	yīnyuè		música		f	musique		f	Musik		f	संगीत		saṅgīt	موسيقى		mūsīqā	музыка		muzyka	מוזיקה		muzika	
+movie	leisure	A2	noun	movie	film	filme		m	电影	diànyǐng		película	peli	f	film		m	Film		m	फ़िल्म		film	فيلم		film	фильм	кино	fil'm	סרט		seret	
+sport	leisure	A2	noun	sport	sports	esporte	desporto	m	运动	yùndòng	体育	deporte		m	sport		m	Sport		m	खेल		khel	رياضة		riyāḍa	спорт		sport	ספורט		sport	
+soccer	leisure	A2	noun	soccer	football	futebol		m	足球	zúqiú		fútbol		m	football	foot	m	Fußball		m	फ़ुटबॉल		fuṭbôl	كرة القدم		kurat al-qadam	футбол		futbol	כדורגל		kaduregel	
+swim	leisure	A2	verb	to swim	swim	nadar			游泳	yóuyǒng		nadar			nager			schwimmen			तैरना		tairnā	يسبح	سبح	yasbaḥ	плавать		plavat'	לשחות		liskhot	
+dance	leisure	A2	verb	to dance	dance	dançar			跳舞	tiàowǔ		bailar			danser			tanzen			नाचना		nācnā	يرقص	رقص	yarquṣ	танцевать		tantsevat'	לרקוד		lirkod	
+sing	leisure	A2	verb	to sing	sing	cantar			唱歌	chànggē		cantar			chanter			singen			गाना गाना	गाना	gānā gānā	يغني	غنى	yughannī	петь		pet'	לשיר		lashir	
+game	leisure	A2	noun	game		jogo		m	游戏	yóuxì	比赛	juego		m	jeu		m	Spiel		n	खेल (गेम)	गेम	khel	لعبة		luʿba	игра		igra	משחק		miskhak	
+park	leisure	A2	noun	park		parque		m	公园	gōngyuán		parque		m	parc		m	Park		m	पार्क	बाग़	pārk	حديقة عامة	منتزه	ḥadīqa ʿāmma	парк		park	פארק	גן ציבורי	park	
+beach	leisure	A2	noun	beach		praia		f	海滩	hǎitān	沙滩	playa		f	plage		f	Strand		m	समुद्र तट	बीच	samudra taṭ	شاطئ		shāṭiʾ	пляж		plyazh	חוף	חוף ים	khof	
+travel	leisure	A2	verb	to travel	travel	viajar			旅行	lǚxíng	旅游	viajar			voyager			reisen			यात्रा करना	सफ़र करना	yātrā karnā	يسافر	سافر	yusāfir	путешествовать		puteshestvovat'	לטייל	לנסוע	letayel	
+photo	leisure	A2	noun	photo	picture	foto	fotografia	f	照片	zhàopiàn	相片	foto	fotografía	f	photo		f	Foto	Bild	n	फ़ोटो	तस्वीर	foṭo	صورة		ṣūra	фотография	фото	fotografiya	תמונה		tmuna	
+party	leisure	A2	noun	party		festa		f	聚会	jùhuì	派对	fiesta		f	fête	soirée	f	Party	Feier	f	पार्टी		pārṭī	حفلة		ḥafla	вечеринка	праздник	vecherinka	מסיבה		mesiba	
+weekend	leisure	A2	noun	weekend		fim de semana		m	周末	zhōumò		fin de semana		m	week-end		m	Wochenende		n	सप्ताहांत	वीकेंड	saptāhānt	عطلة نهاية الأسبوع	الويكند	ʿuṭlat nihāyat al-usbūʿ	выходные		vykhodnye	סוף שבוע	סופ"ש	sof shavu'a	
+happy	feelings	A2	adj	happy		feliz	contente		高兴	gāoxìng	开心|快乐	feliz	contento		heureux	content|heureuse		glücklich	froh		ख़ुश	प्रसन्न	khuś	سعيد	فرحان|سعيدة	saʿīd	счастливый	рад	schastlivyy	שמח	מאושר|שמחה	same'akh	
+sad	feelings	A2	adj	sad		triste			难过	nánguò	伤心	triste			triste			traurig			उदास	दुखी	udās	حزين	حزينة	ḥazīn	грустный		grustnyy	עצוב	עצובה	atsuv	
+angry	feelings	A2	adj	angry		bravo	zangado|irritado|com raiva		生气	shēngqì		enfadado	enojado		en colère	fâché		wütend	sauer		नाराज़	गुस्से में	nārāz	غاضب	زعلان	ghāḍib	сердитый	злой	serdityy	כועס	כועסת	ko'es	
+afraid	feelings	A2	adj	afraid	scared	com medo	assustado|assustada		害怕	hàipà	怕	asustado	con miedo		effrayé	qui a peur		ängstlich	hat Angst		डरा हुआ	डरा	ḍarā huā	خائف	خائفة	khāʾif	испуганный	боится	ispugannyy	מפחד	מפחדת	mefakhed	
+love	feelings	A2	noun	love		amor		m	爱	ài		amor		m	amour		m	Liebe		f	प्यार	प्रेम	pyār	حب		ḥubb	любовь		lyubov'	אהבה		ahava	
+bored	feelings	A2	adj	bored		entediado	entediada		无聊	wúliáo		aburrido	aburrida		qui s'ennuie	ennuyé		gelangweilt			ऊबा हुआ	बोर	ūbā huā	ملول	زهقان|يشعر بالملل	malūl	скучающий	скучно	skuchayushchiy	משועמם	משועממת	meshu'amam	
+calm	feelings	A2	adj	calm		calmo	calma|tranquilo|tranquila		平静	píngjìng	冷静	tranquilo	calmado		calme			ruhig			शांत		śānt	هادئ	هادئة	hādiʾ	спокойный		spokoynyy	רגוע	רגועה	ragu'a	
+nervous	feelings	A2	adj	nervous		nervoso	nervosa		紧张	jǐnzhāng		nervioso	nerviosa		nerveux	nerveuse		nervös			घबराया हुआ	नर्वस	ghabrāyā huā	متوتر	عصبي	mutawattir	нервный		nervnyy	לחוץ	עצבני	lakhuts	
+kind	feelings	A2	adj	kind		gentil	simpático|bondoso		善良	shànliáng	友好|好心	amable			gentil	gentille		nett	freundlich		दयालु	मेहरबान	dayālu	لطيف	طيب	laṭīf	добрый		dobryy	נחמד	נחמדה	nekhmad	
+funny	feelings	A2	adj	funny		engraçado	engraçada		有趣	yǒuqù	好笑|搞笑	gracioso	divertido		drôle	marrant		lustig	witzig		मज़ेदार		mazedār	مضحك	ظريف	muḍḥik	смешной	весёлый	smeshnoy	מצחיק	מצחיקה	matskhik	
+shy	feelings	A2	adj	shy		tímido	tímida		害羞	hàixiū		tímido	tímida		timide			schüchtern			शर्मीला		śarmīlā	خجول		khajūl	застенчивый		zastenchivyy	ביישן	ביישנית	bayshan	
+surprised	feelings	A2	adj	surprised		surpreso	surpresa		惊讶	jīngyà	吃惊	sorprendido	sorprendida		surpris	surprise		überrascht			हैरान	चकित	hairān	متفاجئ	مندهش	mutafājiʾ	удивлённый		udivlyonnyy	מופתע	מופתעת	muftah	
+worried	feelings	A2	adj	worried		preocupado	preocupada		担心	dānxīn		preocupado	preocupada		inquiet	inquiète		besorgt			चिंतित	परेशान	cintit	قلق	قلقة	qaliq	обеспокоенный	волнуется	obespokoennyy	מודאג	מודאגת	mud'ag	
+dog	nature	A2	noun	dog		cachorro	cão	m	狗	gǒu		perro		m	chien		m	Hund		m	कुत्ता		kuttā	كلب		kalb	собака		sobaka	כלב		kelev	
+cat	nature	A2	noun	cat		gato		m	猫	māo		gato		m	chat		m	Katze		f	बिल्ली		billī	قطة	قط	qiṭṭa	кошка	кот	koshka	חתול	חתולה	khatul	
+bird	nature	A2	noun	bird		pássaro	ave	m	鸟	niǎo		pájaro	ave	m	oiseau		m	Vogel		m	चिड़िया	पक्षी	ciṛiyā	طائر	عصفور	ṭāʾir	птица		ptitsa	ציפור		tsipor	
+horse	nature	A2	noun	horse		cavalo		m	马	mǎ		caballo		m	cheval		m	Pferd		n	घोड़ा		ghoṛā	حصان		ḥiṣān	лошадь		loshad'	סוס		sus	
+tree	nature	A2	noun	tree		árvore		f	树	shù		árbol		m	arbre		m	Baum		m	पेड़	वृक्ष	peṛ	شجرة		shajara	дерево		derevo	עץ		ets	
+flower	nature	A2	noun	flower		flor		f	花	huā		flor		f	fleur		f	Blume		f	फूल		phūl	زهرة	وردة	zahra	цветок		tsvetok	פרח		perakh	
+river	nature	A2	noun	river		rio		m	河	hé	江	río		m	rivière	fleuve	f	Fluss		m	नदी		nadī	نهر		nahr	река		reka	נהר		nahar	
+mountain	nature	A2	noun	mountain		montanha		f	山	shān		montaña		f	montagne		f	Berg		m	पहाड़	पर्वत	pahāṛ	جبل		jabal	гора		gora	הר		har	
+sea	nature	A2	noun	sea		mar		m	海	hǎi	大海	mar		m	mer		f	Meer	See	n	समुद्र	सागर	samudra	بحر		baḥr	море		more	ים		yam	
+sky	nature	A2	noun	sky		céu		m	天空	tiānkōng	天	cielo		m	ciel		m	Himmel		m	आसमान	आकाश	āsmān	سماء		samāʾ	небо		nebo	שמיים		shamayim	
+forest	nature	A2	noun	forest		floresta	mata	f	森林	sēnlín		bosque		m	forêt		f	Wald		m	जंगल	वन	jaṅgal	غابة		ghāba	лес		les	יער		ya'ar	
+animal	nature	A2	noun	animal		animal		m	动物	dòngwù		animal		m	animal		m	Tier		n	जानवर	पशु	jānvar	حيوان		ḥayawān	животное		zhivotnoe	חיה	בעל חיים	khaya	
+moon	nature	A2	noun	moon		lua		f	月亮	yuèliang		luna		f	lune		f	Mond		m	चाँद	चंद्रमा	cā̃d	قمر		qamar	луна		luna	ירח		yare'akh	
+star	nature	A2	noun	star		estrela		f	星星	xīngxing		estrella		f	étoile		f	Stern		m	तारा		tārā	نجمة	نجم	najma	звезда		zvezda	כוכב		kokhav	
+government	society	B1	noun	government		governo		m	政府	zhèngfǔ		gobierno		m	gouvernement		m	Regierung		f	सरकार		sarkār	حكومة		ḥukūma	правительство		pravitel'stvo	ממשלה		memshala	
+law	society	B1	noun	law		lei		f	法律	fǎlǜ		ley		f	loi		f	Gesetz		n	क़ानून		qānūn	قانون		qānūn	закон		zakon	חוק		khok	
+news	society	B1	noun	news		notícias	notícia	fp	新闻	xīnwén	消息	noticias		fp	actualités	nouvelles|infos	fp	Nachrichten		fp	ख़बर	समाचार	khabar	أخبار		akhbār	новости		novosti	חדשות		khadashot	
+solution	society	B1	noun	solution		solução		f	办法	bànfǎ	解决办法	solución		f	solution		f	Lösung		f	हल	समाधान	hal	حل		ḥall	решение		reshenie	פתרון		pitaron	
+opinion	society	B1	noun	opinion		opinião		f	看法	kànfǎ	意见|观点	opinión		f	opinion	avis	f	Meinung		f	राय	विचार	rāy	رأي		raʾy	мнение		mnenie	דעה		de'a	
+agree	society	B1	verb	to agree	agree	concordar			同意	tóngyì		estar de acuerdo			être d'accord			einverstanden sein	zustimmen		सहमत होना	सहमत	sahmat honā	يوافق	اتفق	yuwāfiq	соглашаться	согласен	soglashat'sya	להסכים		lehaskim	
+environment	society	B1	noun	environment		meio ambiente	ambiente	m	环境	huánjìng		medio ambiente		m	environnement		m	Umwelt		f	पर्यावरण		paryāvaraṇ	بيئة		bīʾa	окружающая среда		okruzhayushchaya sreda	סביבה		sviva	
+economy	society	B1	noun	economy		economia		f	经济	jīngjì		economía		f	économie		f	Wirtschaft		f	अर्थव्यवस्था		arthvyavasthā	اقتصاد		iqtiṣād	экономика		ekonomika	כלכלה		kalkala	
+culture	society	B1	noun	culture		cultura		f	文化	wénhuà		cultura		f	culture		f	Kultur		f	संस्कृति		sanskṛti	ثقافة		thaqāfa	культура		kul'tura	תרבות		tarbut	
+history	society	B1	noun	history		história		f	历史	lìshǐ		historia		f	histoire		f	Geschichte		f	इतिहास		itihās	تاريخ		tārīkh	история		istoriya	היסטוריה		historya	
+future	society	B1	noun	future		futuro		m	未来	wèilái	将来	futuro		m	avenir	futur	m	Zukunft		f	भविष्य		bhaviṣya	مستقبل		mustaqbal	будущее		budushchee	עתיד		atid	
+country	society	B1	noun	country		país		m	国家	guójiā		país		m	pays		m	Land		n	देश		deś	بلد	دولة	balad	страна		strana	ארץ	מדינה	erets	
+language	society	B1	noun	language		língua	idioma	f	语言	yǔyán		idioma	lengua	m	langue		f	Sprache		f	भाषा		bhāṣā	لغة		lugha	язык		yazyk	שפה		safa	
+election	society	B1	noun	election		eleição		f	选举	xuǎnjǔ		elecciones	elección	fp	élection	élections	f	Wahl	Wahlen	f	चुनाव		cunāv	انتخابات	انتخاب	intikhābāt	выборы		vybory	בחירות		bkhirot	
+internet	tech	B1	noun	internet		internet		f	互联网	hùliánwǎng	网络|网	internet		m	internet		m	Internet		n	इंटरनेट		inṭarneṭ	إنترنت	الإنترنت	intarnit	интернет		internet	אינטרנט		internet	
+email	tech	B1	noun	email	e-mail	e-mail	email	m	电子邮件	diànzǐ yóujiàn	邮件	correo electrónico	email|correo	m	e-mail	courriel|mail	m	E-Mail	Mail	f	ईमेल		īmel	بريد إلكتروني	إيميل	barīd iliktrūnī	электронная почта	имейл	elektronnaya pochta	דואר אלקטרוני	מייל	do'ar elektroni	
+password	tech	B1	noun	password		senha		f	密码	mìmǎ		contraseña		f	mot de passe		m	Passwort		n	पासवर्ड		pāsvarḍ	كلمة المرور	كلمة السر	kalimat al-murūr	пароль		parol'	סיסמה		sisma	
+website	tech	B1	noun	website		site	página	m	网站	wǎngzhàn		página web	sitio web	f	site web	site internet	m	Webseite	Website	f	वेबसाइट		vebsāiṭ	موقع إلكتروني	موقع	mawqiʿ iliktrūnī	сайт		sayt	אתר	אתר אינטרנט	atar	
+download	tech	B1	verb	to download	download	baixar	fazer download		下载	xiàzài		descargar			télécharger			herunterladen			डाउनलोड करना		ḍāunloḍ karnā	يحمّل	نزّل	yuḥammil	скачать	скачивать	skachat'	להוריד		lehorid	
+screen	tech	B1	noun	screen		tela	ecrã	f	屏幕	píngmù		pantalla		f	écran		m	Bildschirm		m	स्क्रीन		skrīn	شاشة		shāsha	экран		ekran	מסך		masakh	
+message	tech	B1	noun	message		mensagem		f	信息	xìnxī	消息|短信	mensaje		m	message		m	Nachricht		f	संदेश	मैसेज	sandeś	رسالة		risāla	сообщение		soobshchenie	הודעה		hoda'a	
+app	tech	B1	noun	app	application	aplicativo	app|aplicação	m	应用	yìngyòng	软件	aplicación	app	f	application	appli	f	App	Anwendung	f	ऐप	एप्लिकेशन	aip	تطبيق		taṭbīq	приложение		prilozhenie	אפליקציה		aplikatsya	
+data	tech	B1	noun	data		dados		mp	数据	shùjù		datos		mp	données		fp	Daten		np	डेटा	आँकड़े	ḍeṭā	بيانات		bayānāt	данные		dannye	נתונים	מידע	netunim	
+battery	tech	B1	noun	battery		bateria		f	电池	diànchí		batería		f	batterie		f	Akku	Batterie	m	बैटरी		baiṭrī	بطارية		baṭṭāriyya	батарея	аккумулятор	batareya	סוללה		solela	
+charge	tech	B1	verb	to charge	charge	carregar			充电	chōngdiàn		cargar			recharger	charger		aufladen	laden		चार्ज करना		cārj karnā	يشحن	شحن	yashḥan	заряжать		zaryazhat'	להטעין		lehat'in	
+video	tech	B1	noun	video		vídeo		m	视频	shìpín		vídeo	video	m	vidéo		f	Video		n	वीडियो		vīḍiyo	فيديو		fīdiyū	видео		video	סרטון	וידאו	sirton	
+keyboard	tech	B1	noun	keyboard		teclado		m	键盘	jiànpán		teclado		m	clavier		m	Tastatur		f	कीबोर्ड		kībôrḍ	لوحة المفاتيح	كيبورد	lawḥat al-mafātīḥ	клавиатура		klaviatura	מקלדת		mikledet	
+search	tech	B1	verb	to search	search	pesquisar	buscar|procurar		搜索	sōusuǒ	查|搜	buscar			chercher	rechercher		suchen			खोजना	ढूँढना	khojnā	يبحث	بحث	yabḥath	искать		iskat'	לחפש		lekhapes	
+idea	ideas	B1	noun	idea		ideia		f	主意	zhǔyi	想法|点子	idea		f	idée		f	Idee		f	विचार	आइडिया	vicār	فكرة		fikra	идея		ideya	רעיון		ra'ayon	
+reason	ideas	B1	noun	reason		motivo	razão	m	原因	yuányīn	理由	razón	motivo	f	raison		f	Grund		m	कारण	वजह	kāraṇ	سبب		sabab	причина		prichina	סיבה		siba	
+result	ideas	B1	noun	result		resultado		m	结果	jiéguǒ		resultado		m	résultat		m	Ergebnis		n	नतीजा	परिणाम	natījā	نتيجة		natīja	результат		rezul'tat	תוצאה		totsa'a	
+experience	ideas	B1	noun	experience		experiência		f	经验	jīngyàn	经历	experiencia		f	expérience		f	Erfahrung		f	अनुभव		anubhav	خبرة	تجربة	khibra	опыт		opyt	ניסיון	חוויה	nisayon	
+chance	ideas	B1	noun	chance	opportunity	oportunidade	chance	f	机会	jīhuì		oportunidad		f	occasion	chance	f	Chance	Gelegenheit	f	मौक़ा	अवसर	mauqā	فرصة		furṣa	возможность	шанс	vozmozhnost'	הזדמנות		hizdamnut	
+because	ideas	B1	conj	because		porque			因为	yīnwèi		porque			parce que	car		weil	denn		क्योंकि		kyõki	لأن		li-anna	потому что		potomu chto	כי	בגלל ש	ki	
+however	ideas	B1	conj	however		no entanto	porém|contudo|mas		但是	dànshì	可是|不过|然而	sin embargo			cependant	pourtant		jedoch	aber		फिर भी	हालाँकि	phir bhī	لكن	ومع ذلك	lākin	однако		odnako	אולם	אבל	ulam	
+although	ideas	B1	conj	although	even though	embora	apesar de		虽然	suīrán	尽管	aunque			bien que	même si		obwohl			हालाँकि	यद्यपि	hālā̃ki	رغم أن	مع أن	raghma anna	хотя		khotya	למרות ש	אף על פי ש	lamrot she-	
+therefore	ideas	B1	conj	therefore	so	portanto	por isso|então		所以	suǒyǐ	因此	por lo tanto	así que|por eso		donc	par conséquent		deshalb	also|daher		इसलिए		islie	لذلك	لهذا	li-dhālik	поэтому		poetomu	לכן		lakhen	
+maybe	ideas	B1	adv	maybe	perhaps	talvez			也许	yěxǔ	或许|可能	quizás	tal vez|a lo mejor		peut-être			vielleicht			शायद		śāyad	ربما	يمكن	rubbamā	может быть	возможно	mozhet byt'	אולי		ulay	
+important	ideas	B1	adj	important		importante			重要	zhòngyào		importante			important	importante		wichtig			ज़रूरी	महत्वपूर्ण	zarūrī	مهم	مهمة	muhimm	важный		vazhnyy	חשוב	חשובה	khashuv	
+possible	ideas	B1	adj	possible		possível			可能	kěnéng		posible			possible			möglich			संभव	मुमकिन	sambhav	ممكن		mumkin	возможный		vozmozhnyy	אפשרי	אפשר	efshari	
+difficult	ideas	B1	adj	difficult	hard	difícil			难	nán	困难	difícil			difficile	dur		schwierig	schwer		मुश्किल	कठिन	muśkil	صعب	صعبة	ṣaʿb	трудный	сложный	trudnyy	קשה		kashe	
+easy	ideas	B1	adj	easy		fácil			容易	róngyì	简单	fácil			facile			leicht	einfach		आसान	सरल	āsān	سهل	سهلة	sahl	лёгкий	простой	lyogkiy	קל	קלה	kal	
+believe	ideas	B1	verb	to believe	believe	acreditar			相信	xiāngxìn		creer			croire			glauben			विश्वास करना	मानना	viśvās karnā	يصدق	يعتقد	yuṣaddiq	верить		verit'	להאמין		leha'amin	
+decide	ideas	B1	verb	to decide	decide	decidir			决定	juédìng		decidir			décider			entscheiden			तय करना	फ़ैसला करना	tay karnā	يقرر	قرر	yuqarrir	решать	решить	reshat'	להחליט		lehakhlit	
+help	m_survival	A1	noun	help		ajuda		f	帮助	bāngzhù	帮忙	ayuda		f	aide		f	Hilfe		f	मदद	सहायता	madad	مساعدة	نجدة	musāʿada	помощь		pomoshch'	עזרה		ezra	
+pharmacy	m_survival	A1	noun	pharmacy	drugstore|chemist	farmácia	drogaria	f	药店	yàodiàn	药房	farmacia		f	pharmacie		f	Apotheke		f	दवाख़ाना	केमिस्ट	davākhānā	صيدلية		ṣaydaliyya	аптека		apteka	בית מרקחת		beit merkakhat	
+police	m_survival	A1	noun	police		polícia		f	警察	jǐngchá		policía		f	police		f	Polizei		f	पुलिस		pulis	شرطة	بوليس	shurṭa	полиция		politsiya	משטרה		mishtara	
+bathroom	m_survival	A1	noun	bathroom	toilet|restroom	banheiro		m	洗手间	xǐshǒujiān	厕所|卫生间	baño	servicio|aseo	m	toilettes	salle de bains	fp	Toilette	Bad|WC	f	शौचालय	बाथरूम|टॉयलेट	śaucālay	حمام	دورة المياه|مرحاض	ḥammām	туалет	ванная	tualet	שירותים	אמבטיה	sherutim	
+emergency	m_survival	A1	noun	emergency		emergência		f	紧急情况	jǐnjí qíngkuàng	急事	emergencia	urgencia	f	urgence		f	Notfall		m	आपातकाल	इमरजेंसी	āpātkāl	طوارئ	حالة طارئة	ṭawāriʾ	чрезвычайная ситуация	экстренный случай	chrezvychaynaya situatsiya	מקרה חירום	חירום	mikre kherum	
+understand	m_survival	A1	verb	to understand	understand	entender	compreender		懂	dǒng	明白	entender	comprender		comprendre			verstehen			समझना		samajhnā	يفهم	فهم	yafham	понимать		ponimat'	להבין		lehavin	
+slowly	m_survival	A1	adv	slowly		devagar			慢	màn	慢慢	despacio	lentamente		lentement			langsam			धीरे-धीरे	धीरे	dhīre-dhīre	ببطء	على مهل	bi-buṭʾ	медленно		medlenno	לאט		le'at	
+lost	m_survival	A1	adj	lost		perdido	perdida		迷路	mílù		perdido	perdida		perdu	perdue		verloren	verlaufen		खोया हुआ	भटका हुआ	khoyā huā	ضائع	تائه	ḍāʾiʿ	потерянный	потерялся	poteryannyy	אבוד	הלכתי לאיבוד	avud	
+passport	m_travel	A1	noun	passport		passaporte		m	护照	hùzhào		pasaporte		m	passeport		m	Reisepass	Pass	m	पासपोर्ट		pāsporṭ	جواز سفر	جواز	jawāz safar	паспорт		pasport	דרכון		darkon	
+luggage	m_travel	A1	noun	luggage	baggage|suitcase	bagagem	mala	f	行李	xíngli		equipaje	maleta	m	bagages	valise	mp	Gepäck	Koffer	n	सामान	सूटकेस	sāmān	أمتعة	حقائب|شنطة	amtiʿa	багаж	чемодан	bagazh	מזוודה	כבודה	mizvada	
+reservation	m_travel	A1	noun	reservation	booking	reserva		f	预订	yùdìng	预约	reserva		f	réservation		f	Reservierung	Buchung	f	आरक्षण	बुकिंग	ārakṣaṇ	حجز		ḥajz	бронь	бронирование	bron'	הזמנה		hazmana	
+flight	m_travel	A1	noun	flight		voo		m	航班	hángbān		vuelo		m	vol		m	Flug		m	उड़ान	फ़्लाइट	uṛān	رحلة جوية	طيران	riḥla jawwiyya	рейс	полёт	reys	טיסה		tisa	
+museum	m_travel	A1	noun	museum		museu		m	博物馆	bówùguǎn		museo		m	musée		m	Museum		n	संग्रहालय	म्यूज़ियम	saṅgrahālay	متحف		matḥaf	музей		muzey	מוזיאון		muze'on	
+tourist	m_travel	A1	noun	tourist		turista		m	游客	yóukè	旅客	turista		m	touriste		m	Tourist	Touristin	m	पर्यटक	टूरिस्ट	paryaṭak	سائح	سائحة	sāʾiḥ	турист		turist	תייר	תיירת	tayar	
+far	m_travel	A1	adj	far		longe			远	yuǎn		lejos	lejano		loin	lointain		weit	weit weg		दूर		dūr	بعيد	بعيدة	baʿīd	далеко	далёкий	daleko	רחוק	רחוקה	rakhok	
+near	m_travel	A1	adj	near	close	perto			近	jìn		cerca	cercano		près	proche		nah	in der Nähe		पास	नज़दीक	pās	قريب	قريبة	qarīb	близко	рядом	blizko	קרוב	קרובה	karov	
+date	m_flirt	A2	noun	date		encontro		m	约会	yuēhuì		cita		f	rendez-vous		m	Date	Verabredung	n	डेट	मुलाक़ात	ḍeṭ	موعد غرامي	موعد	mawʿid gharāmī	свидание		svidanie	דייט	פגישה רומנטית	deyt	
+smile	m_flirt	A2	noun	smile		sorriso		m	笑容	xiàoróng	微笑	sonrisa		f	sourire		m	Lächeln		n	मुस्कान		muskān	ابتسامة		ibtisāma	улыбка		ulybka	חיוך		khiyukh	
+cute	m_flirt	A2	adj	cute		fofo	fofa		可爱	kě'ài		mono	guapo|lindo		mignon	mignonne		süß	niedlich		प्यारा		pyārā	لطيف (شكلا)	حلو|ظريف	laṭīf	милый		milyy	חמוד	חמודה	khamud	
+single	m_flirt	A2	adj	single		solteiro	solteira		单身	dānshēn		soltero	soltera		célibataire			Single	ledig		अविवाहित	सिंगल	avivāhit	أعزب	عزباء	aʿzab	одинокий	не женат|не замужем	odinokiy	רווק	רווקה	ravak	
+kiss	m_flirt	A2	noun	kiss		beijo		m	吻	wěn	亲吻	beso		m	bisou	baiser	m	Kuss		m	चुंबन	किस	cumban	قبلة	بوسة	qubla	поцелуй		potseluy	נשיקה		neshika	
+a_drink	m_flirt	A2	noun	a drink	drink	bebida	drinque	f	饮料	yǐnliào	酒	una copa	un trago	f	un verre		m	ein Drink	ein Getränk	m	एक ड्रिंक	ड्रिंक	ek ḍriṅk	مشروب	كأس	mashrūb	напиток	выпить	napitok	משקה	דרינק	mashke	
+charming	m_flirt	A2	adj	charming		charmoso	charmosa		迷人	mírén		encantador	encantadora		charmant	charmante		charmant			आकर्षक		ākarṣak	ساحر	جذاب	sāḥir	обаятельный		obayatel'nyy	מקסים	מקסימה	maksim	
+meet	m_flirt	A2	verb	to meet	meet|to get to know	conhecer			认识	rènshi		conocer			rencontrer	faire la connaissance		kennenlernen	treffen		मिलना	जान-पहचान करना	milnā	يتعرف على	يلتقي	yataʿarraf ʿalā	знакомиться	встречать	znakomit'sya	להכיר	לפגוש	lehakir	
+report	m_work	A2	noun	report		relatório		m	报告	bàogào		informe		m	rapport		m	Bericht		m	रिपोर्ट		riporṭ	تقرير		taqrīr	отчёт	доклад	otchyot	דוח		du'akh	
+deadline	m_work	A2	noun	deadline		prazo		m	截止日期	jiézhǐ rìqī	期限	plazo	fecha límite	m	date limite	échéance	f	Frist	Deadline	f	समय-सीमा	डेडलाइन	samay-sīmā	موعد نهائي		mawʿid nihāʾī	срок	дедлайн	srok	מועד אחרון	דדליין	mo'ed akharon	
+project	m_work	A2	noun	project		projeto		m	项目	xiàngmù		proyecto		m	projet		m	Projekt		n	परियोजना	प्रोजेक्ट	pariyojanā	مشروع		mashrūʿ	проект		proekt	פרויקט		proyekt	
+team	m_work	A2	noun	team		equipe	time	f	团队	tuánduì		equipo		m	équipe		f	Team		n	टीम	दल	ṭīm	فريق		farīq	команда		komanda	צוות		tsevet	
+schedule	m_work	A2	noun	schedule	agenda	agenda	cronograma	f	日程	rìchéng	日程表	agenda	horario	f	emploi du temps	agenda|planning	m	Terminplan	Zeitplan|Kalender	m	कार्यक्रम	शेड्यूल	kāryakram	جدول	برنامج|جدول مواعيد	jadwal	расписание	график	raspisanie	לוח זמנים	יומן	lu'akh zmanim	
+client	m_work	A2	noun	client	customer	cliente		m	客户	kèhù		cliente		m	client	cliente	m	Kunde	Kundin	m	ग्राहक	क्लाइंट	grāhak	عميل	زبون	ʿamīl	клиент		klient	לקוח	לקוחה	lako'akh	
+presentation	m_work	A2	noun	presentation		apresentação		f	演示	yǎnshì	展示	presentación		f	présentation		f	Präsentation	Vortrag	f	प्रस्तुति	प्रेज़ेंटेशन	prastuti	عرض تقديمي	عرض	ʿarḍ taqdīmī	презентация		prezentatsiya	מצגת		matsget	
+task	m_work	A2	noun	task		tarefa		f	任务	rènwu		tarea		f	tâche		f	Aufgabe		f	काम	कार्य	kām	مهمة		mahamma	задача	задание	zadacha	משימה		mesima	
+scene	m_movies	A2	noun	scene		cena		f	场景	chǎngjǐng	镜头	escena		f	scène		f	Szene		f	दृश्य	सीन	dṛśya	مشهد		mashhad	сцена		stsena	סצנה		stsena	
+actor	m_movies	A2	noun	actor		ator		m	演员	yǎnyuán		actor	actriz	m	acteur	actrice	m	Schauspieler	Schauspielerin	m	अभिनेता	अभिनेत्री	abhinetā	ممثل	ممثلة	mumaththil	актёр	актриса	aktyor	שחקן	שחקנית	sakhkan	
+subtitles	m_movies	A2	noun	subtitles		legenda	legendas	f	字幕	zìmù		subtítulos		mp	sous-titres		mp	Untertitel		mp	उपशीर्षक	सबटाइटल	upśīrṣak	ترجمة	الترجمة المصاحبة	tarjama	субтитры		subtitry	כתוביות		ktuviyot	
+series	m_movies	A2	noun	series	TV series|show	série		f	电视剧	diànshìjù		serie		f	série		f	Serie		f	सीरीज़	धारावाहिक	sīrīz	مسلسل		musalsal	сериал		serial	סדרה		sidra	
+character	m_movies	A2	noun	character		personagem		m	角色	juésè	人物	personaje		m	personnage		m	Figur	Charakter	f	किरदार	पात्र	kirdār	شخصية		shakhṣiyya	персонаж		personazh	דמות		dmut	
+ending	m_movies	A2	noun	ending	end	final	fim	m	结局	jiéjú		final		m	fin		f	Ende	Schluss	n	अंत		ant	نهاية		nihāya	конец	финал	konets	סוף	סיום	sof	
+joke	m_movies	A2	verb	to joke	to kid|joke	brincar			开玩笑	kāi wánxiào		bromear			plaisanter	rigoler		scherzen	Spaß machen		मज़ाक करना		mazāk karnā	يمزح	مزح	yamzaḥ	шутить		shutit'	להתבדח	לצחוק	lehitbade'akh	
+seriously	m_movies	A2	adv	seriously	really	sério	de verdade		真的	zhēnde		en serio			sérieusement	vraiment		im Ernst	ernsthaft		सच में	गंभीरता से	sac mẽ	بجد	بجدية|حقا	bi-jadd	серьёзно	правда	ser'yozno	ברצינות	באמת	birtsinut	
+comic	m_comics	A2	noun	comic	comic book	gibi	quadrinhos|história em quadrinhos	m	漫画	mànhuà		cómic	historieta	m	bande dessinée	BD	f	Comic		m	कॉमिक	कॉमिक्स	kômik	قصة مصورة	كوميكس	qiṣṣa muṣawwara	комикс		komiks	קומיקס		komiks	
+bubble	m_comics	A2	noun	speech bubble	balloon	balão		m	对话框	duìhuàkuàng		bocadillo	globo	m	bulle		f	Sprechblase		f	संवाद-बुलबुला	बुलबुला	sanvād-bulbulā	فقاعة كلام	بالون	fuqāʿat kalām	облачко (в комиксе)	пузырь	oblachko (v komikse)	בועת דיבור	בועה	bu'at dibur	
+hero	m_comics	A2	noun	hero		herói		m	英雄	yīngxióng		héroe	heroína	m	héros	héroïne	m	Held	Heldin	m	नायक	हीरो	nāyak	بطل	بطلة	baṭal	герой	героиня	geroy	גיבור	גיבורה	gibor	
+villain	m_comics	A2	noun	villain	bad guy	vilão		m	坏蛋	huàidàn	反派	villano	malo	m	méchant	méchante	m	Bösewicht		m	खलनायक	विलेन	khalnāyak	شرير		sharrīr	злодей		zlodey	נבל	רשע	naval	
+wow	m_comics	A2	phrase	wow		nossa	uau		哇	wā		¡guau!	¡vaya!		waouh	oh là là		wow	krass		वाह	अरे वाह	vāh	واو	يا سلام	wāw	ого	вау	ogo	וואו	ואו	wow	
+ouch	m_comics	A2	phrase	ouch	ow	ai			哎哟	āiyō		¡ay!			aïe			au	aua		उफ़	आह	uf	آه	آي	āh	ой	ай	oy	איי	אאוץ'	ay	
+boom	m_comics	A2	phrase	boom	bang	bum	pum		砰	pēng		¡bum!	¡pum!		boum	bang		bumm	peng		धड़ाम	बूम	dhaṛām	بوم	طاخ	būm	бум	бах	bum	בום		bum	
+haha	m_comics	A2	phrase	ha ha	haha|lol	kkk	haha|rsrs		哈哈	hāhā		¡jaja!	jaja		haha	mdr		haha			हाहा		hāhā	هههه	هاها	hahaha	ха-ха		kha-kha	חחח	הא הא	khakhakha	
+article	m_news	B1	noun	article		artigo		m	文章	wénzhāng		artículo		m	article		m	Artikel		m	लेख		lekh	مقال	مقالة	maqāl	статья		stat'ya	כתבה	מאמר	katava	
+headline	m_news	B1	noun	headline		manchete		f	标题	biāotí		titular		m	gros titre	titre	m	Schlagzeile		f	सुर्ख़ी	शीर्षक	surkhī	عنوان رئيسي	مانشيت	ʿunwān raʾīsī	заголовок		zagolovok	כותרת		koteret	
+research	m_news	B1	noun	research	study	pesquisa	estudo	f	研究	yánjiū		investigación	estudio	f	recherche	étude	f	Forschung	Studie	f	शोध	अनुसंधान	śodh	بحث علمي	دراسة|بحث	baḥth ʿilmī	исследование		issledovanie	מחקר		mekhkar	
+increase	m_news	B1	noun	increase	rise	aumento		m	增加	zēngjiā	增长	aumento	subida	m	hausse	augmentation	f	Anstieg	Erhöhung	m	बढ़ोतरी	वृद्धि	baṛhotrī	زيادة	ارتفاع	ziyāda	рост	увеличение	rost	עלייה	גידול	aliya	
+decrease	m_news	B1	noun	decrease	fall|drop	queda	redução	f	下降	xiàjiàng	减少	descenso	bajada	m	baisse	diminution	f	Rückgang	Senkung	m	गिरावट	कमी	girāvaṭ	انخفاض	نقص	inkhifāḍ	снижение	падение	snizhenie	ירידה		yerida	
+crisis	m_news	B1	noun	crisis		crise		f	危机	wēijī		crisis		f	crise		f	Krise		f	संकट		saṅkaṭ	أزمة		azma	кризис		krizis	משבר		mashber	
+expert	m_news	B1	noun	expert	specialist	especialista		m	专家	zhuānjiā		experto	especialista	m	expert	spécialiste	m	Experte	Expertin|Fachmann	m	विशेषज्ञ	माहिर	viśeṣajña	خبير	خبيرة|متخصص	khabīr	эксперт	специалист	ekspert	מומחה	מומחית	mumkhe	
+according	m_news	B1	phrase	according to		segundo	de acordo com		根据	gēnjù	按照	según			selon	d'après		laut	nach		के अनुसार		ke anusār	وفقا لـ	حسب	wifqan li-	по словам	согласно	po slovam	לפי	על פי	lefi	
+you	greetings	A1	pron	you		você	tu		你	nǐ		tú	usted|vos		tu	vous|toi		du	Sie|dich		तुम	आप|तू	tum	أنت	أنتِ	anta	ты	вы|тебя	ty	אתה	את	ata	
+i_me	greetings	A1	pron	I	me	eu			我	wǒ		yo	me|mí		je	moi|me		ich	mich|mir		मैं	मुझे	ma͠i	أنا	ني	anā	я	меня|мне	ya	אני	אותי	ani	
+and	greetings	A1	conj	and	with	e	com		和	hé		y	e		et			und			और		aur	و		wa	и	а	i	ו	וגם	ve-	
+also	greetings	A1	adv	also	too	também			也	yě		también			aussi			auch			भी		bhī	أيضا	كذلك	ayḍan	тоже	также	tozhe	גם		gam	
+be_called	greetings	A1	verb	to be called	be called|to call|call	chamar-se	se chamar|chamar		叫	jiào		llamarse	llamar		s'appeler	appeler		heißen	nennen		कहलाना	नाम होना	kahlānā	يسمى	اسمه	yusammā	называться	звать|зовут	nazyvat'sya	להיקרא	שמו	lehikare	
+surname	greetings	A1	noun	surname	family name|last name	sobrenome	apelido	m	姓	xìng		apellido		m	nom de famille		m	Nachname	Familienname	m	उपनाम	सरनेम	upnām	اسم العائلة	لقب	ism al-ʿāʾila	фамилия		familiya	שם משפחה		shem mishpakha	
+never_mind	greetings	A1	phrase	it doesn't matter	never mind|no problem|it does not matter	não tem problema	tudo bem|não faz mal		没关系	méi guānxi	没事	no importa	no pasa nada		ce n'est pas grave	pas de problème		macht nichts	kein Problem		कोई बात नहीं (चिंता मत करो)	कोई बात नहीं|चलता है	koī bāt nahī̃	لا يهم	مش مشكلة|معلش	lā yuhimm	ничего страшного	неважно	nichego strashnogo	לא נורא	לא משנה|אין בעיה	lo nora	
+hello_phone	greetings	A1	phrase	hello? (on the phone)	hello?|hello	alô	alô?		喂	wèi		¿dígame?	¿sí?|¿aló?|¿bueno?		allô ?	allô		hallo?	ja, bitte?		हैलो?	जी?	hailo?	ألو؟	ألو	alū?	алло?	алло	allo?	הלו?	הלו	halo?	
+welcome_in	greetings	A1	phrase	welcome!	welcome	bem-vindo!	bem-vindo|bem-vinda|bem-vindos		欢迎	huānyíng		¡bienvenido!	bienvenida|bienvenidos		bienvenue !	bienvenue		willkommen!	herzlich willkommen		स्वागत है!	स्वागत	svāgat hai!	أهلا وسهلا!	مرحبا بك	ahlan wa-sahlan!	добро пожаловать!	добро пожаловать	dobro pozhalovat'!	ברוכים הבאים!	ברוך הבא	brukhim haba'im!	
+introduce	greetings	A1	verb	to introduce	introduce	apresentar			介绍	jièshào		presentar			présenter			vorstellen			परिचय कराना		paricay karānā	يقدّم	يعرّف	yuqaddim	представлять	познакомить	predstavlyat'	להציג	להכיר	lehatsig	
+mister	family	A1	noun	Mr.	sir|mister|Mr	senhor	Sr.	m	先生	xiānsheng		señor	Sr.	m	monsieur	M.	m	Herr		m	श्रीमान	जनाब	śrīmān	السيد	أستاذ	as-sayyid	господин		gospodin	אדון	מר	adon	
+miss	family	A1	noun	Miss	young lady|Ms.	senhorita	moça	f	小姐	xiǎojiě		señorita	Srta.	f	mademoiselle	madame|Mlle	f	Frau (Anrede)	Fräulein	f	सुश्री	मिस	suśrī	الآنسة	السيدة	al-ānisa	девушка	госпожа	devushka	גברת	גברתי	geveret	
+he	family	A1	pron	he	him	ele			他	tā		él			il	lui		er	ihn		वह	वो	vah	هو		huwa	он	его	on	הוא		hu	
+she	family	A1	pron	she	her	ela			她	tā		ella			elle			sie			वह (स्त्री)	वो	vah	هي		hiya	она	её	ona	היא		hi	
+we	family	A1	pron	we	us	nós	a gente		我们	wǒmen	咱们	nosotros	nosotras		nous	on		wir	uns		हम		ham	نحن		naḥnu	мы	нас	my	אנחנו		anakhnu	
+you_polite	family	A2	pron	you (polite)	you	o senhor / a senhora	o senhor|a senhora		您	nín		usted			vous			Sie			आप		āp	حضرتك	أنتم	ḥaḍratak	вы		vy	אתה (בנימוס)	אתם	ata	zh
+it	family	A2	pron	it (animal or thing)	it	ele / ela (animal ou coisa)	ele|ela		它	tā		ello (animal o cosa)	lo|la		il (animal ou chose)	le|la		es (Tier oder Sache)	es		यह (जानवर या चीज़)	वह	yah	هو/هي (حيوان أو شيء)	هو|هي	huwa/hiya	оно (животное или вещь)	оно|это	ono (zhivotnoe ili veshch')	זה (חיה או דבר)	זה	ze	zh
+younger_brother	family	A1	noun	younger brother	little brother	irmão mais novo	irmão caçula	m	弟弟	dìdi		hermano menor	hermanito	m	petit frère		m	jüngerer Bruder	kleiner Bruder	m	छोटा भाई		choṭā bhāī	الأخ الأصغر	أخ صغير	al-akh al-aṣghar	младший брат		mladshiy brat	אח קטן	אח צעיר	akh katan	
+younger_sister	family	A1	noun	younger sister	little sister	irmã mais nova	irmã caçula	f	妹妹	mèimei		hermana menor	hermanita	f	petite sœur		f	jüngere Schwester	kleine Schwester	f	छोटी बहन		choṭī bahan	الأخت الصغرى	أخت صغيرة	al-ukht aṣ-ṣughrā	младшая сестра		mladshaya sestra	אחות קטנה	אחות צעירה	akhot ktana	
+classmate	family	A1	noun	classmate	schoolmate	colega de turma	colega		同学	tóngxué		compañero de clase	compañera de clase	m	camarade de classe		m	Mitschüler	Klassenkamerad	m	सहपाठी		sahpāṭhī	زميل الدراسة	زميل	zamīl ad-dirāsa	одноклассник	однокурсник	odnoklassnik	חבר לכיתה	חברה לכיתה	khaver lakita	
+everyone	family	A2	pron	everyone	everybody	todo mundo	todos|pessoal		大家	dàjiā		todos	todo el mundo		tout le monde	tous		alle	jeder		सब लोग	सब|सभी	sab log	الجميع	كل الناس|كلنا	al-jamīʿ	все	каждый	vse	כולם		kulam	
+de_particle	family	A1	particle	's (particle: my, your...)	of	de (partícula de posse)	de		的	de		(partícula: de, mi, tu...)	de		(particule : de, mon, ton...)	de		(Partikel: von, mein, dein...)	von		(निपात: का, मेरा, तुम्हारा...)	का	kā	(أداة: الملكية، «لي»، «لك»...)	لـ	(adāt)	(частица: принадлежность, «мой», «твой»...)		(chastitsa: prinadlezhnost', «moy», «tvoy»...)	(מילית: של, שלי, שלך...)	של	(milit)	zh
+how_many_small	questions	A1	pron	how many? (small numbers)	how many	quantos? (poucos)	quantos|quantas		几	jǐ		¿cuántos? (números pequeños)	cuántos		combien ? (petits nombres)	combien		wie viele? (kleine Zahlen)	wie viele		कितने? (छोटी संख्याएँ)	कितने	kitne	كم؟ (أعداد صغيرة)	كم	kam?	сколько? (небольшие числа)	сколько	skol'ko? (nebol'shie chisla)	כמה? (מספרים קטנים)	כמה	kama?	
+how_much	questions	A1	pron	how much?	how many|how much	quanto?	quanto|quantos		多少	duōshao		¿cuánto?	cuánto|cuántos		combien ?	combien		wie viel?	wie viel|wie viele		कितना?	कितना|कितने	kitnā	كم؟ (ثمنا أو كمية)	بكم|كم	kam?	сколько?	сколько	skol'ko?	כמה? (מחיר או כמות)	כמה	kama?	
+what	questions	A1	pron	what		o quê	que|o que		什么	shénme		qué			quoi	que|qu'est-ce que		was			क्या		kyā	ماذا	ما|إيش	mādhā	что		chto	מה		ma	
+who	questions	A1	pron	who	whom	quem			谁	shéi		quién			qui			wer			कौन		kaun	من		man	кто		kto	מי		mi	
+where	questions	A1	adv	where		onde	aonde		哪儿	nǎr	哪里	dónde			où			wo			कहाँ		kahā̃	أين	وين	ayna	где	куда	gde	איפה	לאן	eyfo	
+which	questions	A1	pron	which		qual	quais		哪	nǎ	哪个	cuál			quel	lequel|quelle		welcher	welche|welches		कौन-सा	कौन-सी	kaun-sā	أي		ayy	какой	который	kakoy	איזה	איזו	eyze	
+how	questions	A1	adv	how		como			怎么	zěnme		cómo			comment			wie			कैसे		kaise	كيف		kayfa	как		kak	איך		eykh	
+how_is	questions	A1	phrase	how is it?	how about|how is	como está?	que tal|como é		怎么样	zěnmeyàng		¿qué tal?	¿cómo es?		comment est-ce ?	comment ça ?		wie ist es?	wie wäre es		कैसा है?	कैसा	kaisā hai?	كيف هو؟	ما رأيك	kayfa huwa?	как?	как насчёт	kak?	איך זה?	מה דעתך	eykh ze?	
+why	questions	A2	adv	why		por quê	por que		为什么	wèishénme		por qué			pourquoi			warum	wieso		क्यों		kyõ	لماذا	ليش	limādhā	почему	зачем	pochemu	למה		lama	
+this	questions	A1	pron	this		este	esta|isto|esse|essa		这	zhè	这个	esto	este|esta		ceci	ce|cet|cette		das hier	dieser|diese|dieses		यह	ये	yah	هذا	هذه	hādhā	это	этот|эта	eto	זה	זאת	ze	
+that	questions	A1	pron	that		aquele	aquela|aquilo		那	nà	那个	eso	ese|esa|aquello		cela	ça|ce		das	jener		वह	वो	vah	ذلك	تلك	dhālika	то	тот|та	to	ההוא	ההיא	hahu	
+here	questions	A1	adv	here		aqui	cá		这儿	zhèr	这里	aquí	acá		ici			hier			यहाँ		yahā̃	هنا		hunā	здесь	тут	zdes'	כאן	פה	kan	
+there	questions	A1	adv	there		lá	ali|aí		那儿	nàr	那里	allí	ahí|allá		là	là-bas|y		dort	da		वहाँ		vahā̃	هناك		hunāk	там		tam	שם		sham	
+ma_q	questions	A1	particle	(yes/no question particle)		(partícula de pergunta sim/não)			吗	ma		(partícula de pregunta sí/no)			(particule de question oui/non)			(Fragepartikel ja/nein)			(हाँ/नहीं प्रश्न का निपात)		(praśn nipāt)	(أداة سؤال نعم/لا)	هل	(adāt suʾāl)	(частица вопроса «да/нет»)		(chastitsa voprosa «da/net»)	(מילית שאלה כן/לא)	האם	(milit she'ela)	zh
+ne_q	questions	A1	particle	(particle: "and you?", "what about...?")		(partícula: "e você?", "e ...?")			呢	ne		(partícula: «¿y tú?», «¿y...?»)			(particule : « et toi ? », « et... ? »)			(Partikel: „und du?“, „und...?“)			(निपात: "और तुम?", "और...?")		(nipāt)	(أداة: «وأنت؟»، «و...؟»)		(adāt)	(частица: «а ты?», «а...?»)		(chastitsa: «a ty?», «a...?»)	(מילית: "ואתה?", "ו...?")		(milit)	zh
+ba_particle	questions	A2	particle	(particle: "let's...", "...right?")		(partícula: "vamos...", "...né?")			吧	ba		(partícula: «vamos a...», «...¿verdad?»)			(particule : « allons... », « ..., non ? »)			(Partikel: „lass uns...“, „..., oder?“)			(निपात: "चलो...", "..., है न?")		(nipāt)	(أداة: «هيا...»، «...، صح؟»)		(adāt)	(частица: «давай...», «..., да?»)		(chastitsa: «davay...», «..., da?»)	(מילית: "בוא נ...", "..., נכון?")		(milit)	zh
+ge	numbers	A1	measure	(measure word: general)		(classificador geral)			个	gè		(clasificador: general)			(classificateur : général)			(Zählwort: allgemein)			(गणना शब्द: सामान्य)		(gaṇnā śabd)	(كلمة عدّ: عامة)		(kalimat ʿadd)	(счётное слово: общее)		(schyotnoe slovo: obshchee)	(מילת מנייה: כללית)		(milat mnaya)	zh
+years_old	numbers	A1	noun	years old	year of age	anos (de idade)	anos		岁	suì		años (de edad)	años		ans (d'âge)	ans		Jahre alt	Jahre		साल का (उम्र)	साल	sāl kā	سنة من العمر	سنوات|سنة	sana min al-ʿumr	лет (возраст)	года|год	let (vozrast)	בן/בת ... שנים (גיל)	שנים	ben ... shanim	
+thousand	numbers	A2	num	thousand	a thousand|one thousand	mil			千	qiān	一千	mil			mille			tausend	eintausend		हज़ार	एक हज़ार	hazār	ألف		alf	тысяча		tysyacha	אלף		elef	
+first	numbers	A2	adj	first	the first	primeiro	primeira		第一	dì-yī		primero	primera		premier	première		erste	erster|zuerst		पहला		pahlā	أول	الأول|أولى	awwal	первый		pervyy	ראשון	ראשונה	rishon	
+times	numbers	A2	noun	time (how many times)	times|once	vez	vezes	f	次	cì		vez	veces	f	fois		f	Mal		n	बार	दफ़ा	bār	مرة	مرات	marra	раз		raz	פעם	פעמים	pa'am	
+many	numbers	A1	adj	many	much|a lot	muitos	muito|muitas		多	duō		mucho	muchos|muchas		beaucoup	beaucoup de		viele	viel		बहुत	कई	bahut	كثير	كثيرون|كثيرة	kathīr	много	многие	mnogo	הרבה	רבים	harbe	
+few	numbers	A1	adj	few	little	poucos	pouco|poucas		少	shǎo		poco	pocos|pocas		peu	peu de		wenige	wenig		कम	थोड़े	kam	قليل	قليلون|قليلة	qalīl	мало	немного	malo	מעט	קצת|מעטים	me'at	
+some	numbers	A1	pron	some	a few	alguns	algumas|uns		些	xiē	一些	algunos	unos|algunas		quelques	certains|des		einige	manche|ein paar		कुछ		kuch	بعض		baʿḍ	несколько	некоторые	neskol'ko	כמה (כמה דברים)	כמה|חלק	kama	
+every	numbers	A2	pron	every	each	cada	todo|toda		每	měi		cada	todos los		chaque	tous les		jeder	jede|jedes		हर	प्रत्येक	har	كل		kull	каждый		kazhdyy	כל		kol	
+all	numbers	A1	adv	all	both	todos	todas|tudo		都	dōu		todo	todos|ambos		tout	tous|les deux		alle	alles|beide		सब	सभी|दोनों	sab	جميع	كل|كلاهما	jamīʿ	все	всё|оба	vse	כולם (הכול)	הכול|שניהם	kulam	
+dish	food	A1	noun	dish	food|vegetables	prato	comida	m	菜	cài		plato	comida	m	plat	cuisine	m	Gericht	Essen	n	व्यंजन	खाना	vyañjan	طبق	أكلة	ṭabaq	блюдо	еда	blyudo	מנה	אוכל	mana	
+cup	food	A1	noun	cup	glass|mug	copo	xícara|caneca	m	杯子	bēizi	杯	taza	vaso	f	tasse	verre	f	Tasse	Glas	f	कप	प्याला|गिलास	kap	فنجان	كوب|كأس	finjān	чашка	стакан	chashka	כוס	ספל	kos	
+tasty	food	A2	adj	tasty	delicious|good	gostoso	delicioso|gostosa|saboroso		好吃	hǎochī		rico	delicioso|sabroso		délicieux	bon		lecker	köstlich		स्वादिष्ट	मज़ेदार	svādiṣṭ	لذيذ	لذيذة	ladhīdh	вкусный		vkusnyy	טעים	טעימה	ta'im	
+watermelon	food	A2	noun	watermelon		melancia		f	西瓜	xīguā		sandía		f	pastèque		f	Wassermelone		f	तरबूज़		tarbūz	بطيخ	بطيخة	baṭṭīkh	арбуз		arbuz	אבטיח		avati'akh	
+lamb	food	A2	noun	lamb	mutton	carne de cordeiro	cordeiro|carneiro	f	羊肉	yángròu		cordero		m	agneau	mouton	m	Lamm	Hammel	n	मेमना	भेड़ का मांस	memnā	لحم ضأن	خروف	laḥm ḍaʾn	баранина	ягнёнок	baranina	טלה	כבש	tale	
+waiter	food	A2	noun	waiter	waitress|server	garçom	garçonete|empregado de mesa	m	服务员	fúwùyuán		camarero	camarera|mesero	m	serveur	serveuse	m	Kellner	Kellnerin	m	वेटर	बैरा	veṭar	نادل	جرسون	nādil	официант	официантка	ofitsiant	מלצר	מלצרית	meltsar	
+thing	home	A1	noun	thing	stuff|things	coisa	coisas	f	东西	dōngxi		cosa		f	chose	truc	f	Ding	Sache	n	चीज़	वस्तु	cīz	شيء		shayʾ	вещь		veshch'	דבר		davar	
+tv	home	A1	noun	TV	television	televisão	TV	f	电视	diànshì	电视机	televisión	tele	f	télévision	télé	f	Fernseher	Fernsehen	m	टीवी	टेलीविज़न	ṭīvī	تلفاز	تلفزيون	tilfāz	телевизор	телевидение	televizor	טלוויזיה		televizya	
+watch	home	A2	noun	watch	wristwatch	relógio de pulso	relógio	m	手表	shǒubiǎo		reloj de pulsera	reloj	m	montre		f	Armbanduhr	Uhr	f	कलाई घड़ी	घड़ी	kalāī ghaṛī	ساعة يد	ساعة	sāʿat yad	наручные часы	часы	naruchnye chasy	שעון יד	שעון	sha'on yad	
+wash	home	A2	verb	to wash	wash	lavar			洗	xǐ		lavar			laver			waschen			धोना		dhonā	يغسل	غسل	yaghsil	мыть	стирать	myt'	לשטוף	לכבס	lishtof	
+open	home	A1	verb	to open	open|to turn on|to drive	abrir	ligar		开	kāi		abrir	encender		ouvrir	allumer		öffnen	aufmachen|einschalten		खोलना	चालू करना	kholnā	يفتح	يشغّل	yaftaḥ	открывать	включать	otkryvat'	לפתוח	להדליק	liftoakh	
+make_call	home	A1	verb	to make a phone call	to call|call|to phone	telefonar	ligar|fazer uma ligação		打电话	dǎ diànhuà		llamar por teléfono	llamar		téléphoner	appeler		telefonieren	anrufen		फ़ोन करना		fon karnā	يتصل	اتصل	yattaṣil	звонить	позвонить	zvonit'	להתקשר	לטלפן	lehitkasher	
+ben	home	A1	measure	(measure word: books)		(classificador: livros)			本	běn		(clasificador: libros)			(classificateur : livres)			(Zählwort: Bücher)			(गणना शब्द: किताबें)		(gaṇnā śabd)	(كلمة عدّ: الكتب)		(kalimat ʿadd)	(счётное слово: книги)		(schyotnoe slovo: knigi)	(מילת מנייה: ספרים)		(milat mnaya)	zh
+zhang	home	A2	measure	(measure word: flat things)		(classificador: coisas planas)			张	zhāng		(clasificador: cosas planas)			(classificateur : objets plats)			(Zählwort: flache Dinge)			(गणना शब्द: चपटी चीज़ें)		(gaṇnā śabd)	(كلمة عدّ: الأشياء المسطحة)		(kalimat ʿadd)	(счётное слово: плоские предметы)		(schyotnoe slovo: ploskie predmety)	(מילת מנייה: דברים שטוחים)		(milat mnaya)	zh
+morning_am	time	A1	noun	morning	in the morning|a.m.	manhã	de manhã	f	上午	shàngwǔ	早上	la mañana (de día)	mañana|por la mañana	f	matin	le matin	m	Morgen	morgens|Vormittag	m	सुबह	प्रातः	subah	صباح	في الصباح	ṣabāḥ	утро	утром	utro	בוקר	בבוקר	boker	
+noon	time	A1	noun	noon	midday|lunchtime	meio-dia		m	中午	zhōngwǔ		mediodía		m	midi		m	Mittag		m	दोपहर (बारह बजे)	दोपहर	dopahar	ظهر	الظهيرة	ẓuhr	полдень		polden'	צהריים (שתים עשרה)	צהריים	tsohorayim	
+time_when	time	A1	noun	when (the time when)	when|moment	quando (o momento)	quando|momento		时候	shíhou		cuando (el momento)	momento	m	quand (le moment)	moment	m	wenn (der Zeitpunkt)	Zeitpunkt	m	जब (समय)	समय	jab	عندما (الوقت)	حين	ʿindamā	когда (момент)	момент	kogda (moment)	כאשר (הזמן)	כש	ka'asher	
+time	time	A2	noun	time		tempo		m	时间	shíjiān		tiempo		m	temps		m	Zeit		f	समय	वक़्त	samay	وقت	زمن	waqt	время		vremya	זמן		zman	
+oclock	time	A1	noun	o'clock	o clock	horas (no relógio)	horas|hora		点	diǎn	点钟	en punto	las ... en punto		heures (à l'heure pile)	heure		Uhr (volle Stunde)	Uhr		बजे		baje	الساعة (تماما)	تماما	as-sāʿa	часов (ровно)	час	chasov (rovno)	בדיוק (השעה)	בשעה	bediyuk	
+last_year	time	A2	noun	last year		ano passado	o ano passado	m	去年	qùnián		el año pasado			l'année dernière	l'an dernier		letztes Jahr	voriges Jahr		पिछले साल	पिछला साल	pichle sāl	العام الماضي	السنة الماضية	al-ʿām al-māḍī	в прошлом году	прошлый год	v proshlom godu	בשנה שעברה	שנה שעברה	bashana she'avra	
+date_day	time	A2	noun	date (day of the month)	number	dia (do mês)	número		号	hào		fecha (día del mes)	día	f	date (jour du mois)	le	f	Datum (Tag des Monats)	der	n	तारीख़	दिनांक	tārīkh	تاريخ (اليوم من الشهر)	تاريخ	tārīkh	число (день месяца)	число	chislo (den' mesyatsa)	תאריך (יום בחודש)	תאריך	ta'arikh	zh
+already	time	A2	adv	already		já			已经	yǐjīng		ya			déjà			schon	bereits		पहले ही	पहले से	pahle hī	بالفعل	قد	bi-l-fiʿl	уже		uzhe	כבר		kvar	
+still	time	A2	adv	still	also|yet	ainda			还	hái		todavía	aún		encore	toujours		noch	immer noch		अभी भी	अब भी	abhī bhī	ما زال	لا يزال	mā zāla	ещё	всё ещё	eshchyo	עדיין	עוד	adayin	
+again	time	A2	adv	again	once more	de novo	outra vez|novamente		再	zài		otra vez	de nuevo		encore une fois	de nouveau		wieder	noch einmal		फिर से	दोबारा	phir se	مرة أخرى	من جديد	marra ukhrā	снова	опять|ещё раз	snova	שוב	עוד פעם	shuv	
+then_jiu	time	A2	adv	then, right away (就)	then|right away|just	logo, já (就)	logo|já		就	jiù		entonces, enseguida	enseguida|ya		alors, tout de suite	tout de suite|déjà		dann, sofort	sofort|gleich		तो, तुरंत	तुरंत	to	إذن، فورا	فورا	idhan	тогда, сразу	сразу|уже	togda, srazu	אז, מיד	מיד	az	zh
+doing_now	time	A2	adv	(be) in the middle of (doing)	-ing	estar fazendo (agora)			正在	zhèngzài		estar + -ando (en pleno)	estar haciendo		être en train de	en train de		gerade (dabei sein)	gerade		(कर) रहा होना	रहा है	rahā honā	في أثناء (فعل)	الآن	fī athnāʾ	как раз (делать)	сейчас	kak raz (delat')	באמצע (לעשות)	עכשיו	be'emtsa	zh
+le_particle	time	A1	particle	(particle: done, or a change)		(partícula: ação concluída ou mudança)			了	le		(partícula: acción terminada o cambio)			(particule : action faite ou changement)			(Partikel: erledigt oder Veränderung)			(निपात: पूरा हुआ या बदलाव)		(nipāt)	(أداة: تم الفعل أو تغير)		(adāt)	(частица: сделано или изменение)		(chastitsa: sdelano ili izmenenie)	(מילית: פעולה שהסתיימה או שינוי)		(milit)	zh
+guo_particle	time	A2	particle	(particle: have done before)		(partícula: já fez alguma vez)			过	guo		(partícula: haber hecho alguna vez)			(particule : avoir déjà fait)			(Partikel: schon einmal getan)			(निपात: पहले कभी किया है)		(nipāt)	(أداة: سبق أن فعل)		(adāt)	(частица: уже делал когда-то)		(chastitsa: uzhe delal kogda-to)	(מילית: כבר עשה פעם)		(milit)	zh
+zhe_particle	time	A2	particle	(particle: an ongoing state)		(partícula: estado contínuo)			着	zhe		(partícula: estado que continúa)			(particule : état qui dure)			(Partikel: andauernder Zustand)			(निपात: जारी स्थिति)		(nipāt)	(أداة: حالة مستمرة)		(adāt)	(частица: длящееся состояние)		(chastitsa: dlyashcheesya sostoyanie)	(מילית: מצב נמשך)		(milit)	zh
+very	describe	A1	adv	very		muito			很	hěn		muy			très			sehr			बहुत		bahut	جدا		jiddan	очень		ochen'	מאוד		me'od	
+too	describe	A1	adv	too	too much	demais	muito		太	tài		demasiado			trop			zu	zu viel		बहुत ज़्यादा	ज़रूरत से ज़्यादा	bahut zyādā	أكثر من اللازم	جدا	akthar min al-lāzim	слишком		slishkom	יותר מדי		yoter miday	
+really	describe	A2	adv	really	truly|so	realmente	de verdade|mesmo		真	zhēn		realmente	de verdad|tan		vraiment	tellement		wirklich	echt|so		सचमुच	वाक़ई	sacmuc	حقا	فعلا	ḥaqqan	действительно	правда|так	deystvitel'no	באמת	ממש	be'emet	
+most	describe	A2	adv	the most	most	o mais	mais		最	zuì		el más	lo más		le plus	la plus		am meisten	der|die|das beste		सबसे	सबसे ज़्यादा	sabse	الأكثر	أكثر	al-akthar	самый	больше всего	samyy	הכי	ביותר	hakhi	
+extremely	describe	A2	adv	extremely	very|really	extremamente	muitíssimo		非常	fēicháng		extremadamente	muchísimo		extrêmement	très		äußerst	extrem		बेहद	अत्यंत	behad	للغاية	جدا جدا	li-l-ghāya	чрезвычайно	очень	chrezvychayno	מאוד מאוד	ביותר	me'od me'od	
+tall	describe	A2	adj	tall	high	alto	alta		高	gāo		alto	alta		grand (de taille)	haut|grande		groß (Körpergröße)	hoch		लंबा	ऊँचा	lambā	طويل	طويلة	ṭawīl	высокий		vysokiy	גבוה	גבוהה	gavoha	
+long	describe	A2	adj	long		comprido	longo|comprida|longa		长	cháng		largo	larga		long	longue		lang			लंबा (चीज़)	लंबा	lambā	طويل (شيء)	طويل	ṭawīl	длинный	долгий	dlinnyy	ארוך	ארוכה	arokh	
+fast	describe	A2	adj	fast	quick|quickly	rápido	rápida|depressa		快	kuài		rápido	rápida		rapide	vite		schnell			तेज़	जल्दी	tez	سريع	بسرعة	sarīʿ	быстрый	быстро	bystryy	מהיר	מהר	mahir	
+wrong	describe	A2	adj	wrong	incorrect	errado	errada		错	cuò	不对	incorrecto	equivocado|mal		faux	incorrect		falsch			ग़लत		ġalat	خطأ	غلط	khaṭaʾ	неправильный	неверный	nepravil'nyy	לא נכון	שגוי	lo nakhon	
+correct	describe	A2	adj	right	correct	certo	correto|certa		对	duì		correcto	bien		juste	correct		richtig	korrekt		सही	ठीक	sahī	صحيح	صح	ṣaḥīḥ	правильный	верный	pravil'nyy	נכון	צודק	nakhon	
+colour	describe	A2	noun	colour	color	cor		f	颜色	yánsè		color		m	couleur		f	Farbe		f	रंग		raṅg	لون		lawn	цвет		tsvet	צבע		tseva	
+than	describe	A2	prep	than (compared with)	than|compared with	do que (comparação)	do que|que		比	bǐ		que (en comparaciones)	que		que (comparaison)	que		als (beim Vergleich)	als		से (तुलना में)	से	se	من (في المقارنة)	من	min	чем (при сравнении)	чем	chem (pri sravnenii)	מאשר (בהשוואה)	מ-	me'asher	
+de_complement	describe	A2	particle	(particle: how something is done)		(partícula: como algo é feito)			得	de		(partícula: cómo se hace algo)			(particule : la manière de faire)			(Partikel: wie etwas getan wird)			(निपात: कोई काम कैसे होता है)		(nipāt)	(أداة: كيف يُفعل الشيء)		(adāt)	(частица: как что-то делается)		(chastitsa: kak chto-to delaetsya)	(מילית: איך עושים משהו)		(milit)	zh
+listen	actions	A1	verb	to listen	listen|to hear|hear	ouvir	escutar		听	tīng		escuchar	oír		écouter	entendre		zuhören	hören		सुनना		sunnā	يستمع	يسمع	yastamiʿ	слушать	слышать	slushat'	להקשיב	לשמוע	lehakshiv	
+can_know	actions	A1	verb	can (know how to)	can|know how to	saber (fazer)	saber		会	huì		saber (hacer)	saber		savoir (faire)	savoir		können (wissen wie)	können		आना (कौशल)	सकना	ānā	يعرف (كيف)	يعرف	yaʿrif	уметь		umet'	לדעת (איך)	יודע	lada'at	
+can_able	actions	A1	verb	can (be able to)	can|be able to	poder	conseguir		能	néng		poder			pouvoir			können (in der Lage sein)	können		सकना	पाना	saknā	يستطيع	يقدر	yastaṭīʿ	мочь		moch'	יכול	להצליח	yakhol	
+may	actions	A2	verb	may	can|to be allowed to	ter permissão	poder|pode		可以	kěyǐ		poder (permiso)	se puede		pouvoir (permission)	avoir le droit de		dürfen	können		सकना (अनुमति)	इजाज़त होना	saknā	يمكن (إذن)	مسموح	yumkin	можно	мочь	mozhno	מותר	אפשר	mutar	
+give	actions	A2	verb	to give	give|for	dar			给	gěi		dar			donner			geben			देना		denā	يعطي	أعطى	yuʿṭī	давать	дать	davat'	לתת		latet	
+give_gift	actions	A2	verb	to give (as a present)	to send|to deliver|to see off	dar de presente	presentear|levar|entregar		送	sòng		regalar	mandar|despedir		offrir	envoyer|raccompagner		schenken	schicken|begleiten		तोहफ़ा देना	भेजना|छोड़ने जाना	tohfā denā	يهدي	يرسل|يودّع	yuhdī	дарить	отправлять|провожать	darit'	לתת מתנה	לשלוח|ללוות	latet matana	
+let	actions	A2	verb	to let	let|to make|to ask	deixar			让	ràng		dejar	hacer que		laisser	faire		lassen			देना (अनुमति)	करने देना	denā	يدع	خلي	yadaʿ	позволять	пусть	pozvolyat'	לתת (להרשות)	להרשות	latet	
+need_will	actions	A1	verb	to need	need|to want|want|will	precisar	querer|ir		要	yào		necesitar	ir a		avoir besoin	falloir|aller		brauchen	wollen|werden		ज़रूरत होना	चाहिए	zarūrat honā	يحتاج	لازم|سوف	yaḥtāj	нужно	надо|будет	nuzhno	צריך	להזדקק|יהיה	tsarikh	
+not	actions	A1	adv	not	don't|no	não (negação)	não		不	bù		no			ne... pas	pas|non		nicht	kein		नहीं	न	nahī̃	لا	ليس|ما	lā	не	нет	ne	לא	אין	lo	
+not_have	actions	A1	verb	not to have	don't have|haven't|didn't	não ter	não tem		没	méi	没有	no tener	no hay		ne pas avoir	il n'y a pas		nicht haben	kein ... haben		न होना	नहीं है	na honā	ليس عنده	لا يوجد	laysa ʿindahu	не иметь	нет	ne imet'	אין לי	אין	eyn li	
+dont	actions	A2	adv	don't!	do not	não (faça)!	não		别	bié		¡no!	no lo hagas		ne... pas !	ne fais pas		nicht!	lass das		मत!	मत करो	mat!	لا!	لا تفعل	lā!	не надо!	не	ne nado!	אל!	אל תעשה	al!	
+get_up	actions	A2	verb	to get up	get up	levantar-se	levantar|se levantar|acordar		起床	qǐchuáng		levantarse			se lever			aufstehen			उठना		uṭhnā	يستيقظ ويقوم	يقوم	yaqūm	вставать		vstavat'	לקום		lakum	
+at	city	A1	verb	to be at (a place)	at|in|to be in	estar (em)	em|ficar		在	zài		estar en	en		être à	à|dans		sein in (Ort)	in|bei		में होना	में|पर	mẽ honā	يوجد في	في	yūjad fī	находиться в	в|на	nakhodit'sya v	להיות ב-	ב-	lihyot be-	
+china	city	A1	noun	China		China		f	中国	Zhōngguó		China		f	Chine		f	China		n	चीन		cīn	الصين		aṣ-ṣīn	Китай		Kitay	סין		sin	
+beijing	city	A1	noun	Beijing	Peking	Pequim			北京	Běijīng		Pekín	Beijing		Pékin	Beijing		Peking	Beijing		बीजिंग		bījiṅg	بكين	بيجينغ	bikīn	Пекин		Pekin	בייג'ינג		beyjing	
+inside	city	A1	noun	inside	in	dentro			里	lǐ	里面|里边	dentro	en		dedans	dans|à l'intérieur		drinnen	in|innen		अंदर	भीतर	andar	داخل	في	dākhil	внутри	в	vnutri	בפנים	בתוך	bifnim	
+on_top	city	A1	noun	on	above|up|on top	em cima	sobre|acima		上	shàng	上面|上边	encima	sobre|arriba		dessus	sur|en haut		oben	auf|über		ऊपर	पर	ūpar	فوق	على	fawqa	сверху	на|над	sverkhu	למעלה	על	lemala	
+under	city	A1	noun	under	below|down	embaixo	debaixo|abaixo		下	xià	下面|下边	debajo	bajo|abajo		dessous	sous|en bas		unten	unter		नीचे		nīce	تحت		taḥta	внизу	под	vnizu	מתחת	למטה	mitakhat	
+front	city	A1	noun	in front	front|ahead	na frente	frente|em frente		前面	qiánmiàn	前边	delante	enfrente		devant			vorne	vor		सामने	आगे	sāmne	أمام	قدام	amāma	впереди	перед	vperedi	מקדימה	לפני	mikadima	
+behind	city	A1	noun	behind	back	atrás	trás		后面	hòumiàn	后边	detrás	atrás		derrière			hinten	hinter		पीछे		pīche	خلف	وراء	khalfa	сзади	за	szadi	מאחורי	מאחור	me'akhorei	
+beside	city	A2	noun	next to	beside|side	ao lado	do lado		旁边	pángbiān		al lado	junto a		à côté	à côté de		neben	daneben		बगल में	के पास	bagal mẽ	بجانب	جنب	bi-jānib	рядом	около	ryadom	ליד	בצד	leyad	
+outside	city	A2	noun	outside	out	fora	lá fora		外	wài	外面|外边	fuera	afuera		dehors	à l'extérieur		draußen	außen		बाहर		bāhar	خارج	برة	khārij	снаружи	на улице	snaruzhi	בחוץ	מחוץ	bakhuts	
+arrive	moves	A2	verb	to arrive	arrive|to reach|to	chegar			到	dào		llegar			arriver			ankommen			पहुँचना		pahũcnā	يصل	وصل	yaṣil	приезжать	приходить|прибывать	priezzhat'	להגיע		lehagi'a	
+enter	moves	A2	verb	to enter	enter|to come in|come in	entrar			进	jìn	进来	entrar			entrer			hereinkommen	betreten		अंदर आना	प्रवेश करना	andar ānā	يدخل	دخل	yadkhul	входить		vkhodit'	להיכנס		lehikanes	
+go_out	moves	A2	verb	to go out	go out|to come out	sair			出	chū	出去	salir			sortir			hinausgehen	ausgehen		बाहर जाना	निकलना	bāhar jānā	يخرج	خرج	yakhruj	выходить		vykhodit'	לצאת		latset	
+walk	moves	A2	verb	to walk	walk|to leave|to go	andar	caminhar|ir embora		走	zǒu		caminar	andar|irse		marcher	partir		gehen (zu Fuß)	laufen|weggehen		चलना	पैदल जाना	calnā	يمشي	مشى	yamshī	идти пешком	ходить|уходить	idti peshkom	ללכת ברגל	לצעוד	lalekhet baregel	
+return	moves	A1	verb	to go back	to return|return|go back	voltar	regressar		回	huí		volver	regresar		rentrer	retourner|revenir		zurückgehen	zurückkommen		वापस जाना	लौटना	vāpas jānā	يعود	رجع	yaʿūd	возвращаться		vozvrashchat'sya	לחזור		lakhzor	
+wait	moves	A2	verb	to wait	wait	esperar	aguardar		等	děng		esperar			attendre			warten			इंतज़ार करना		intazār karnā	ينتظر	انتظر	yantaẓir	ждать		zhdat'	לחכות		lekhakot	
+look_for	moves	A2	verb	to look for	look for|to find|find	procurar	buscar|achar		找	zhǎo		buscar (algo)	encontrar		chercher (quelque chose)	trouver		suchen (etwas)	finden		ढूँढना	खोजना	ḍhū̃ḍhnā	يبحث عن	يلاقي	yabḥath ʿan	искать (что-то)	найти	iskat' (chto-to)	לחפש (משהו)	למצוא	lekhapes	
+sit	moves	A1	verb	to sit	sit|to take (a bus)|to ride	sentar	sentar-se|pegar		坐	zuò		sentarse	tomar (el autobús)		s'asseoir	prendre (le bus)		sitzen	(Bus) nehmen		बैठना	(बस) पकड़ना	baiṭhnā	يجلس	يركب	yajlis	сидеть	ехать на	sidet'	לשבת	לנסוע ב-	lashevet	
+from	moves	A2	prep	from		de (origem)	de|desde		从	cóng		de	desde		de	depuis		aus	von		से		se	من		min	из	от|с	iz	מ-	מן	mi-	
+towards	moves	A2	prep	towards	to|toward	em direção a	para		向	xiàng		hacia	a		vers			nach	zu|in Richtung		की ओर	की तरफ़	kī or	نحو	إلى	naḥwa	к	в сторону	k	לכיוון	אל	lekivun	
+away_from	moves	A2	prep	away from (distance)	from|distant from	longe de / a partir de	de|distante de		离	lí		lejos de (distancia)	de		loin de (distance)	de		entfernt von	von		से दूर (दूरी)	से	se dūr	بعيد عن (مسافة)	عن	baʿīd ʿan	от (расстояние)	далеко от	ot (rasstoyanie)	רחוק מ- (מרחק)	מ-	rakhok mi-	
+together	moves	A2	adv	together		juntos	juntas|junto		一起	yìqǐ		juntos	juntas		ensemble			zusammen	gemeinsam		साथ	एक साथ	sāth	معا	سويا	maʿan	вместе		vmeste	ביחד	יחד	beyakhad	
+taxi	moves	A1	noun	taxi	cab	táxi		m	出租车	chūzūchē		taxi		m	taxi		m	Taxi		n	टैक्सी		ṭaiksī	سيارة أجرة	تاكسي	sayyārat ujra	такси		taksi	מונית		monit	
+plane	moves	A1	noun	plane	airplane|aeroplane	avião		m	飞机	fēijī		avión		m	avion		m	Flugzeug		n	हवाई जहाज़	विमान	havāī jahāz	طائرة		ṭāʾira	самолёт		samolyot	מטוס		matos	
+bicycle	moves	A2	noun	bicycle	bike	bicicleta		f	自行车	zìxíngchē		bicicleta	bici	f	vélo	bicyclette	m	Fahrrad	Rad	n	साइकिल		sāikil	دراجة	بسكليت	darrāja	велосипед		velosiped	אופניים		ofanayim	
+train_station	moves	A1	noun	train station	railway station	estação de trem	estação ferroviária	f	火车站	huǒchēzhàn		estación de tren		f	gare		f	Bahnhof		m	रेलवे स्टेशन		relve sṭeśan	محطة القطار		maḥaṭṭat al-qiṭār	вокзал	железнодорожный вокзал	vokzal	תחנת רכבת		takhanat rakevet	
+body_health	body	A2	noun	body (health)	body|health	corpo (saúde)	corpo|saúde	m	身体	shēntǐ		cuerpo (salud)	salud	m	corps (santé)	santé	m	Körper (Gesundheit)	Gesundheit	m	शरीर (सेहत)	सेहत	śarīr	جسم (صحة)	صحة	jism	тело (здоровье)	здоровье	telo (zdorov'e)	גוף (בריאות)	בריאות	guf	
+rest	body	A2	verb	to rest	rest|to have a break	descansar			休息	xiūxi		descansar			se reposer			sich ausruhen	Pause machen		आराम करना		ārām karnā	يرتاح	استراح	yartāḥ	отдыхать		otdykhat'	לנוח		lanu'akh	
+to_rain	weather	A1	verb	to rain	rain|it's raining	chover	está chovendo		下雨	xiàyǔ		llover	está lloviendo		pleuvoir	il pleut		regnen	es regnet		बारिश होना	बारिश हो रही है	bāriś honā	تمطر	إنها تمطر	tumṭir	идёт дождь	дождь идёт	idyot dozhd'	יורד גשם	לרדת גשם	yored geshem	
+sunny	weather	A2	adj	sunny	clear	ensolarado	céu limpo		晴	qíng	晴天	soleado	despejado		ensoleillé			sonnig	heiter		धूप वाला	साफ़	dhūp vālā	مشمس		mushmis	солнечный	ясный	solnechnyy	שמשי	בהיר	shimshi	
+cloudy	weather	A2	adj	cloudy	overcast	nublado			阴	yīn	阴天	nublado			nuageux	couvert		bewölkt			बादलों वाला	बादल छाए	bādlõ vālā	غائم		ghāʾim	облачный	пасмурный	oblachnyy	מעונן		me'unan	
+chinese_lang	office	A1	noun	Chinese (language)	Chinese|Mandarin	chinês	mandarim	m	汉语	Hànyǔ	中文	chino (idioma)	chino	m	chinois (langue)	chinois	m	Chinesisch (Sprache)	Chinesisch	n	चीनी भाषा	चीनी	cīnī bhāṣā	اللغة الصينية	صيني	al-lugha aṣ-ṣīniyya	китайский язык	китайский	kitayskiy yazyk	סינית (השפה)	סינית	sinit	
+character_zi	office	A1	noun	character (written)	character|word	caractere	letra|caracter	m	字	zì		carácter (escrito)	letra	m	caractère (écrit)	caractère	m	Schriftzeichen	Zeichen	n	अक्षर (चीनी)	अक्षर	akṣar	حرف (صيني)	رمز	ḥarf	иероглиф	знак	ieroglif	סימן סיני	אות	siman sini	
+classroom	office	A2	noun	classroom		sala de aula	sala	f	教室	jiàoshì		aula	salón de clase	f	salle de classe		f	Klassenzimmer		n	कक्षा (कमरा)	क्लासरूम	kakṣā	فصل دراسي	قاعة الدرس	faṣl dirāsī	класс	аудитория	klass	כיתה (חדר)		kita	
+problem_ti	office	A2	noun	question (in an exercise)	exercise|problem	questão	exercício	f	题	tí		ejercicio (pregunta)	problema	m	exercice (question)	problème	m	Aufgabe (in einer Übung)	Übung	f	सवाल (अभ्यास में)	प्रश्न	savāl	سؤال (في تمرين)	تمرين	suʾāl	задание (в упражнении)	задача	zadanie (v uprazhnenii)	שאלה (בתרגיל)	תרגיל	she'ela	
+newspaper	office	A2	noun	newspaper	paper	jornal		m	报纸	bàozhǐ		periódico	diario	m	journal		m	Zeitung		f	अख़बार	समाचार पत्र	akhbār	جريدة	صحيفة	jarīda	газета		gazeta	עיתון		iton	
+go_to_work	office	A2	verb	to go to work	go to work|to start work	ir trabalhar	entrar no trabalho		上班	shàngbān		ir a trabajar	empezar a trabajar		aller travailler	aller au travail		zur Arbeit gehen			काम पर जाना	दफ़्तर जाना	kām par jānā	يذهب إلى العمل		yadhhab ilā l-ʿamal	идти на работу		idti na rabotu	ללכת לעבודה		lalekhet la'avoda	
+matter	office	A2	noun	matter	thing|business|affair	assunto	coisa|questão	m	事情	shìqing	事	asunto	cosa	m	affaire	chose	f	Angelegenheit	Sache	f	मामला	बात	māmlā	أمر	شيء|موضوع	amr	дело		delo	עניין	דבר	inyan	
+meaning	office	A2	noun	meaning		significado	sentido	m	意思	yìsi		significado		m	sens	signification	m	Bedeutung		f	मतलब	अर्थ	matlab	معنى		maʿnā	значение	смысл	znachenie	משמעות	פירוש	mashma'ut	
+busy	office	A2	adj	busy		ocupado	ocupada		忙	máng		ocupado	ocupada		occupé	occupée		beschäftigt	viel zu tun		व्यस्त		vyast	مشغول	مشغولة	mashghūl	занятой	занят	zanyatoy	עסוק	עסוקה	asuk	
+ask	office	A2	verb	to ask	ask	perguntar			问	wèn		preguntar	pedir		demander	poser une question		fragen			पूछना		pūchnā	يسأل	سأل	yasʾal	спрашивать		sprashivat'	לשאול		lish'ol	
+to_answer	office	A2	verb	to answer	answer|to reply	responder			回答	huídá		responder	contestar		répondre			antworten			जवाब देना	उत्तर देना	javāb denā	يجيب	رد	yujīb	отвечать		otvechat'	לענות		la'anot	
+tell	office	A2	verb	to tell	tell	contar	dizer		告诉	gàosu		decir	contar		dire	raconter		sagen	erzählen		बताना	कहना	batānā	يقول	يخبر	yaqūl	говорить	рассказывать	govorit'	לספר	להגיד	lesaper	
+know	office	A2	verb	to know	know	saber	conhecer		知道	zhīdào		saber	conocer		savoir	connaître		wissen	kennen		जानना		jānnā	يعرف	يعلم	yaʿrif	знать		znat'	לדעת	להכיר	lada'at	
+begin	office	A2	verb	to begin	to start|begin|start	começar	iniciar		开始	kāishǐ		empezar	comenzar		commencer			anfangen	beginnen		शुरू करना		śurū karnā	يبدأ	بدأ	yabdaʾ	начинать		nachinat'	להתחיל		lehatkhil	
+finish	office	A2	verb	to finish	finish|to be over	terminar	acabar		完	wán		terminar	acabar		finir	terminer		beenden	fertig sein		ख़त्म करना	समाप्त करना	khatm karnā	ينهي	انتهى	yunhī	заканчивать	кончать	zakanchivat'	לסיים	לגמור	lesayem	
+prepare	office	A2	verb	to prepare	prepare|to get ready|to plan	preparar	preparar-se		准备	zhǔnbèi		preparar	prepararse		préparer			vorbereiten			तैयार करना	तैयारी करना	taiyār karnā	يحضّر	يستعد	yuḥaḍḍir	готовить	готовиться	gotovit'	להכין	להתכונן	lehakhin	
+wear	shopping	A2	verb	to wear	wear|to put on	vestir	usar|pôr		穿	chuān		llevar	ponerse		porter	mettre		tragen	anziehen		पहनना		pahannā	يلبس	لبس	yalbas	носить	надевать	nosit'	ללבוש		lilbosh	
+kilogram	shopping	A2	noun	kilogram	kilo|kg	quilo	quilograma	m	公斤	gōngjīn		kilo	kilogramo	m	kilo	kilogramme	m	Kilo	Kilogramm	n	किलो	किलोग्राम	kilo	كيلو	كيلوغرام	kīlū	килограмм	кило	kilogramm	קילו	קילוגרם	kilo	
+kuai	shopping	A1	measure	kuai (yuan, spoken)	yuan	kuai (iuane, na fala)	iuane		块	kuài		kuai (yuan, coloquial)	yuan		kuai (yuan, à l'oral)	yuan		Kuai (Yuan, umgangssprachlich)	Yuan		कुआई (युआन, बोलचाल)	युआन	kuāī	كواي (يوان، عامية)	يوان	kuwāy	куай (юань, разг.)	юань	kuay (yuan', razg.)	קוואי (יואן, בדיבור)	יואן	kuay	zh
+yuan	shopping	A2	measure	yuan (written)	yuan	iuane (escrito)	iuane		元	yuán		yuan (escrito)			yuan (à l'écrit)			Yuan (geschrieben)			युआन (लिखित)		yuān	يوان (كتابة)		yuwān	юань (письменно)		yuan' (pis'menno)	יואן (בכתב)		yu'an	zh
+jian	shopping	A2	measure	(measure word: clothes, matters)		(classificador: roupas, assuntos)			件	jiàn		(clasificador: ropa, asuntos)			(classificateur : vêtements, affaires)			(Zählwort: Kleidung, Angelegenheiten)			(गणना शब्द: कपड़े, मामले)		(gaṇnā śabd)	(كلمة عدّ: الملابس، الأمور)		(kalimat ʿadd)	(счётное слово: одежда, дела)		(schyotnoe slovo: odezhda, dela)	(מילת מנייה: בגדים, עניינים)		(milat mnaya)	zh
+basketball	leisure	A2	verb	to play basketball	play basketball	jogar basquete	jogar basquetebol		打篮球	dǎ lánqiú		jugar al baloncesto	jugar al básquet		jouer au basket			Basketball spielen			बास्केटबॉल खेलना		bāskeṭbôl khelnā	يلعب كرة السلة		yalʿab kurat as-salla	играть в баскетбол		igrat' v basketbol	לשחק כדורסל		lesakhek kadursal	
+football_play	leisure	A2	verb	to play football	play soccer|to play soccer|play football	jogar futebol			踢足球	tī zúqiú		jugar al fútbol			jouer au foot	jouer au football		Fußball spielen			फ़ुटबॉल खेलना		fuṭbôl khelnā	يلعب كرة القدم		yalʿab kurat al-qadam	играть в футбол		igrat' v futbol	לשחק כדורגל		lesakhek kaduregel	
+run	leisure	A2	verb	to run	run|to jog|jogging	correr			跑步	pǎobù		correr			courir			laufen	rennen|joggen		दौड़ना		dauṛnā	يركض	يجري	yarkuḍ	бегать	бежать	begat'	לרוץ		laruts	
+play	leisure	A2	verb	to play	play|to have fun	brincar	jogar|se divertir		玩	wán		jugar	divertirse		jouer	s'amuser		spielen	Spaß haben		खेलना	मज़े करना	khelnā	يلعب	لعب	yalʿab	играть		igrat'	לשחק	ליהנות	lesakhek	
+birthday	leisure	A2	noun	birthday		aniversário		m	生日	shēngrì		cumpleaños		m	anniversaire		m	Geburtstag		m	जन्मदिन	सालगिरह	janmadin	عيد ميلاد		ʿīd mīlād	день рождения		den' rozhdeniya	יום הולדת		yom huledet	
+hope	feelings	A2	verb	to hope	hope|to wish	esperar (que)	ter esperança|desejar		希望	xīwàng		esperar	desear		espérer	souhaiter		hoffen	wünschen		उम्मीद करना	आशा करना	ummīd karnā	يأمل	يتمنى	yaʾmal	надеяться		nadeyat'sya	לקוות		lekavot	
+feel_think	feelings	A2	verb	to feel	to think|think|feel	achar	sentir		觉得	juéde		sentir	creer|pensar		sentir	penser|trouver		fühlen	finden|denken		महसूस करना	सोचना|लगना	mahsūs karnā	يشعر	يظن|يفكر	yashʿur	чувствовать	думать|считать	chuvstvovat'	להרגיש	לחשוב	lehargish	
+think_miss	feelings	A2	verb	to miss	to think|to think of|would like	sentir falta	pensar em|ter saudade		想	xiǎng		echar de menos	extrañar		manquer (à quelqu'un)	penser à		vermissen	denken an		याद करना	याद आना	yād karnā	يشتاق	يفتقد	yashtāq	скучать	думать о	skuchat'	להתגעגע	לחשוב על	lehitga'age'a	
+laugh	feelings	A2	verb	to laugh	laugh|to smile	rir	sorrir		笑	xiào		reír	reírse|sonreír		rire	sourire		lachen	lächeln		हँसना	मुस्कुराना	hãsnā	يضحك	يبتسم	yaḍḥak	смеяться	улыбаться	smeyat'sya	לצחוק	לחייך	litskhok	
+dress	clothes	A1	noun	dress		vestido		m	连衣裙	liányīqún	裙子	vestido		m	robe		f	Kleid		n	पोशाक	फ़्रॉक	pośāk	فستان		fustān	платье		plat'e	שמלה		simla	
+skirt	clothes	A1	noun	skirt		saia		f	裙子	qúnzi		falda		f	jupe		f	Rock		m	स्कर्ट	घाघरा	skarṭ	تنورة		tannūra	юбка		yubka	חצאית		khatsa'it	
+trousers	clothes	A1	noun	trousers	pants	calça	calças	f	裤子	kùzi		pantalones	pantalón	mp	pantalon		m	Hose		f	पतलून	पैंट	patlūn	بنطلون	سروال	banṭalūn	брюки	штаны	bryuki	מכנסיים		mikhnasayim	
+jeans	clothes	A1	noun	jeans		calça jeans	jeans	f	牛仔裤	niúzǎikù		vaqueros	jeans	mp	jean		m	Jeans		f	जींस		jīns	جينز		jīnz	джинсы		dzhinsy	ג'ינס		jins	
+jacket	clothes	A1	noun	jacket		jaqueta		f	夹克	jiákè		chaqueta	chamarra	f	veste	blouson	f	Jacke		f	जैकेट		jaikeṭ	سترة	جاكيت	sutra	куртка	пиджак	kurtka	ז'קט	מעיל קל	zhaket	
+coat	clothes	A1	noun	coat	overcoat	casaco		m	大衣	dàyī	外套	abrigo		m	manteau		m	Mantel		m	कोट		koṭ	معطف	بالطو	miʿṭaf	пальто		pal'to	מעיל		me'il	
+sweater	clothes	A1	noun	sweater	jumper|pullover	suéter	blusa de frio	m	毛衣	máoyī		jersey	suéter	m	pull	pull-over	m	Pullover	Pulli	m	स्वेटर		sveṭar	كنزة	بلوفر	kanza	свитер		sviter	סוודר		sveder	
+tshirt	clothes	A1	noun	T-shirt	tee	camiseta		f	短袖	duǎnxiù	T恤	camiseta		f	tee-shirt	t-shirt	m	T-Shirt		n	टी-शर्ट		ṭī-śarṭ	قميص قصير	تي شيرت	qamīṣ qaṣīr	футболка		futbolka	טי-שירט	חולצת טי	ti-shert	
+hat	clothes	A1	noun	hat		chapéu		m	帽子	màozi		sombrero		m	chapeau		m	Hut		m	टोपी	हैट	ṭopī	قبعة		qubbaʿa	шляпа		shlyapa	כובע		kova	
+cap	clothes	A1	noun	cap	baseball cap	boné		m	棒球帽	bàngqiúmào		gorra		f	casquette		f	Mütze	Kappe	f	कैप	टोपी	kaip	كاب	قبعة رياضية	kāb	кепка	бейсболка	kepka	כובע מצחייה	קסקט	kova mitskhiya	
+socks	clothes	A1	noun	socks		meias		fp	袜子	wàzi		calcetines		mp	chaussettes		fp	Socken		fp	मोज़े		moze	جوارب	شرابات	jawārib	носки		noski	גרביים		garbayim	
+boots	clothes	A1	noun	boots		botas		fp	靴子	xuēzi		botas		fp	bottes		fp	Stiefel		mp	बूट		būṭ	حذاء طويل	بوت	ḥidhāʾ ṭawīl	сапоги	ботинки	sapogi	מגפיים		magafayim	
+sneakers	clothes	A1	noun	trainers	sneakers	tênis		m	运动鞋	yùndòngxié		zapatillas	tenis	fp	baskets		fp	Turnschuhe	Sneaker	mp	स्नीकर्स	खेल के जूते	snīkars	حذاء رياضي	كوتشي	ḥidhāʾ riyāḍī	кроссовки		krossovki	נעלי ספורט		na'alei sport	
+scarf	clothes	A1	noun	scarf		cachecol		m	围巾	wéijīn		bufanda		f	écharpe		f	Schal		m	दुपट्टा	स्कार्फ़	dupaṭṭā	وشاح	كوفية|شال	wishāḥ	шарф		sharf	צעיף		tsa'if	
+gloves	clothes	A1	noun	gloves		luvas		fp	手套	shǒutào		guantes		mp	gants		mp	Handschuhe		mp	दस्ताने		dastāne	قفازات	جوانتي	quffāzāt	перчатки		perchatki	כפפות		kfafot	
+belt	clothes	A1	noun	belt		cinto		m	皮带	pídài	腰带	cinturón		m	ceinture		f	Gürtel		m	बेल्ट	पेटी	belṭ	حزام		ḥizām	ремень	пояс	remen'	חגורה		khagora	
+tie	clothes	A1	noun	tie	necktie	gravata		f	领带	lǐngdài		corbata		f	cravate		f	Krawatte		f	टाई		ṭāī	ربطة عنق	كرافتة	rabṭat ʿunuq	галстук		galstuk	עניבה		aniva	
+suit	clothes	A1	noun	suit		terno		m	西装	xīzhuāng		traje		m	costume		m	Anzug		m	सूट		sūṭ	بدلة		badla	костюм		kostyum	חליפה		khalifa	
+glasses	clothes	A1	noun	glasses	spectacles	óculos		mp	眼镜	yǎnjìng		gafas	lentes	fp	lunettes		fp	Brille		f	चश्मा		caśmā	نظارة		naẓẓāra	очки		ochki	משקפיים		mishkafayim	
+try_on	clothes	A1	verb	to try on	try on	experimentar	provar		试穿	shìchuān	试	probarse			essayer			anprobieren			पहनकर देखना		pahankar dekhnā	يجرّب (ملابس)	يقيس	yujarrib	примерять		primeryat'	למדוד (בגד)	למדוד	limdod	
+take_off	clothes	A1	verb	to take off	take off	tirar			脱	tuō		quitarse			enlever	retirer		ausziehen	abnehmen		उतारना		utārnā	يخلع	خلع	yakhlaʿ	снимать		snimat'	להוריד (בגד)	לפשוט	lehorid	
+put_on_acc	clothes	A1	verb	to put on (a hat, glasses)	put on|wear	colocar	pôr		戴	dài		ponerse (sombrero, gafas)	ponerse		mettre (un chapeau, des lunettes)	mettre		aufsetzen (Hut, Brille)	aufsetzen		लगाना (टोपी, चश्मा)	पहनना	lagānā	يضع (قبعة، نظارة)	يلبس	yaḍaʿ	надевать (шляпу, очки)	надеть	nadevat' (shlyapu, ochki)	לשים (כובע, משקפיים)	לחבוש	lasim	
+tight	clothes	A1	adj	tight		apertado			紧	jǐn		apretado	ajustado		serré	serrée		eng			तंग	कसा हुआ	taṅg	ضيق		ḍayyiq	тесный	узкий	tesnyy	צמוד	צר	tsamud	
+loose	clothes	A1	adj	loose	baggy	largo	folgado		宽松	kuānsōng	松	suelto	holgado		ample	large		weit	locker		ढीला		ḍhīlā	واسع		wāsiʿ	свободный	широкий	svobodnyy	רחב	רפוי	rakhav	
+fashionable	clothes	A1	adj	fashionable	trendy	na moda	moderno		时髦	shímáo	时尚	de moda	moderno		à la mode	tendance		modisch	in		फ़ैशनेबल	स्टाइलिश	faiśnebal	عصري	على الموضة	ʿaṣrī	модный		modnyy	אופנתי	באופנה	ofnati	
+wake_up	routine	A1	verb	to wake up	wake up	acordar			醒	xǐng	醒来	despertarse			se réveiller			aufwachen			जागना	उठना	jāgnā	يستيقظ	صحا	yastayqiẓ	просыпаться		prosypat'sya	להתעורר		lehit'orer	
+shower	routine	A1	verb	to take a shower	shower|have a shower	tomar banho			洗澡	xǐzǎo		ducharse			se doucher	prendre une douche		duschen			नहाना	शावर लेना	nahānā	يستحم	أخذ دشا	yastaḥimm	принимать душ		prinimat' dush	להתקלח		lehitkale'akh	
+brush_teeth	routine	A1	verb	to brush your teeth	brush teeth|brush my teeth	escovar os dentes			刷牙	shuāyá		cepillarse los dientes	lavarse los dientes		se brosser les dents			Zähne putzen			दाँत साफ़ करना	ब्रश करना	dā̃t sāf karnā	يفرش أسنانه	ينظف أسنانه	yufarrish asnānahu	чистить зубы		chistit' zuby	לצחצח שיניים		letsakhtse'akh shinayim	
+get_dressed	routine	A1	verb	to get dressed	get dressed|dress	vestir-se	se vestir		穿衣服	chuān yīfu		vestirse			s'habiller			sich anziehen			कपड़े पहनना	तैयार होना	kapṛe pahannā	يرتدي ملابسه	يلبس	yartadī malābisahu	одеваться		odevat'sya	להתלבש		lehitlabesh	
+have_breakfast	routine	A1	verb	to have breakfast	eat breakfast	tomar café da manhã	tomar o pequeno-almoço		吃早饭	chī zǎofàn		desayunar			prendre le petit-déjeuner			frühstücken			नाश्ता करना		nāśtā karnā	يفطر	يتناول الفطور	yafṭur	завтракать		zavtrakat'	לאכול ארוחת בוקר		le'ekhol arukhat boker	
+lunch	routine	A1	noun	lunch		almoço		m	午饭	wǔfàn	中饭	almuerzo	comida	m	déjeuner		m	Mittagessen		n	दोपहर का खाना	लंच	dopahar kā khānā	غداء		ghadāʾ	обед		obed	ארוחת צהריים		arukhat tsohorayim	
+dinner	routine	A1	noun	dinner	supper	jantar		m	晚饭	wǎnfàn	晚餐	cena		f	dîner		m	Abendessen		n	रात का खाना	डिनर	rāt kā khānā	عشاء		ʿashāʾ	ужин		uzhin	ארוחת ערב		arukhat erev	
+go_home	routine	A1	verb	to go home	go home	voltar para casa	ir para casa		回家	huíjiā		ir a casa	volver a casa		rentrer à la maison	rentrer		nach Hause gehen			घर जाना		ghar jānā	يعود إلى البيت	يروح البيت	yaʿūd ilā l-bayt	идти домой		idti domoy	ללכת הביתה	לחזור הביתה	lalekhet habayta	
+cook	routine	A1	verb	to cook	cook|make dinner	cozinhar	fazer comida		做饭	zuòfàn		cocinar			cuisiner	faire la cuisine		kochen			खाना बनाना	पकाना	khānā banānā	يطبخ	طبخ	yaṭbukh	готовить (еду)	готовить	gotovit' (edu)	לבשל		levashel	
+go_to_bed	routine	A1	verb	to go to bed	go to bed	deitar-se	ir para a cama|ir dormir		上床	shàngchuáng		acostarse	irse a la cama		se coucher	aller au lit		ins Bett gehen	schlafen gehen		सोने जाना		sone jānā	يذهب إلى السرير	ينام	yadhhab ilā s-sarīr	ложиться спать		lozhit'sya spat'	ללכת לישון		lalekhet lishon	
+alarm	routine	A1	noun	alarm clock	alarm	despertador		m	闹钟	nàozhōng		despertador	alarma	m	réveil	alarme	m	Wecker		m	अलार्म घड़ी	अलार्म	alārm ghaṛī	منبه		munabbih	будильник		budil'nik	שעון מעורר		sha'on me'orer	
+toothbrush	routine	A1	noun	toothbrush		escova de dentes		f	牙刷	yáshuā		cepillo de dientes		m	brosse à dents		f	Zahnbürste		f	टूथब्रश		ṭūthbraś	فرشاة أسنان		furshāt asnān	зубная щётка		zubnaya shchyotka	מברשת שיניים		mivreshet shinayim	
+towel	routine	A1	noun	towel		toalha		f	毛巾	máojīn		toalla		f	serviette		f	Handtuch		n	तौलिया		tauliyā	منشفة	فوطة	minshafa	полотенце		polotentse	מגבת		magevet	
+soap	routine	A1	noun	soap		sabonete	sabão	m	肥皂	féizào	香皂	jabón		m	savon		m	Seife		f	साबुन		sābun	صابون		ṣābūn	мыло		mylo	סבון		sabon	
+early	routine	A1	adv	early		cedo			早	zǎo		temprano	pronto		tôt			früh			जल्दी	सुबह-सुबह	jaldī	مبكرا	بدري	mubakkiran	рано		rano	מוקדם		mukdam	
+be_late	routine	A1	verb	to be late	be late|arrive late	atrasar-se	chegar atrasado		迟到	chídào		llegar tarde			être en retard			zu spät kommen	sich verspäten		देर से आना	देर होना	der se ānā	يتأخر	تأخر	yataʾakhkhar	опаздывать		opazdyvat'	לאחר	להגיע באיחור	le'akher	
+usually	routine	A1	adv	usually	normally	normalmente	geralmente		通常	tōngcháng	一般	normalmente	por lo general		d'habitude	en général		normalerweise	meistens		आम तौर पर	अक्सर	ām taur par	عادة	في العادة	ʿādatan	обычно		obychno	בדרך כלל		bederekh klal	
+always	routine	A1	adv	always		sempre			总是	zǒngshì		siempre			toujours			immer			हमेशा		hameśā	دائما		dāʾiman	всегда		vsegda	תמיד		tamid	
+sometimes	routine	A1	adv	sometimes		às vezes			有时候	yǒushíhou	有时	a veces			parfois	quelquefois		manchmal			कभी-कभी		kabhī-kabhī	أحيانا		aḥyānan	иногда		inogda	לפעמים		lifamim	
+never	routine	A1	adv	never		nunca			从来不	cónglái bù	从不	nunca	jamás		jamais			nie	niemals		कभी नहीं		kabhī nahī̃	أبدا	لا ... أبدا	abadan	никогда		nikogda	אף פעם	לעולם לא	af pa'am	
+often	routine	A1	adv	often		muitas vezes	com frequência|frequentemente		经常	jīngcháng	常常	a menudo	con frecuencia		souvent			oft			अक्सर	बार-बार	aksar	غالبا	كثيرا	ghāliban	часто		chasto	לעיתים קרובות	הרבה פעמים	le'itim krovot	
+every_day	routine	A1	adv	every day	daily	todos os dias	todo dia		每天	měitiān	天天	todos los días	cada día		tous les jours	chaque jour		jeden Tag	täglich		हर दिन	रोज़	har din	كل يوم	يوميا	kull yawm	каждый день		kazhdyy den'	כל יום	יומיומי	kol yom	
+then_ranhou	routine	A1	adv	then (after that)	afterwards|after that	depois	em seguida		然后	ránhòu		después	luego		ensuite	puis|après		dann	danach		फिर	उसके बाद	phir	ثم	بعد ذلك	thumma	потом	затем	potom	אחר כך	ואז	akhar kakh	
+nurse	jobs	A1	noun	nurse		enfermeiro	enfermeira	m	护士	hùshi		enfermero	enfermera	m	infirmier	infirmière	m	Krankenpfleger	Krankenschwester|Pflegekraft	m	नर्स		nars	ممرض	ممرضة	mumarriḍ	медсестра	медбрат	medsestra	אח	אחות (בבית חולים)	akh	
+chef	jobs	A1	noun	cook	chef	cozinheiro	cozinheira|chef	m	厨师	chúshī		cocinero	chef|cocinera	m	cuisinier	chef|cuisinière	m	Koch	Köchin	m	रसोइया	शेफ़	rasoiyā	طاهٍ	طباخ|شيف	ṭāhin	повар	шеф-повар	povar	טבח	שף	tabakh	
+driver	jobs	A1	noun	driver		motorista		m	司机	sījī		conductor	chófer	m	chauffeur	conducteur	m	Fahrer	Fahrerin	m	ड्राइवर	चालक	ḍrāivar	سائق		sāʾiq	водитель	шофёр	voditel'	נהג	נהגת	nahag	
+engineer	jobs	A1	noun	engineer		engenheiro	engenheira	m	工程师	gōngchéngshī		ingeniero	ingeniera	m	ingénieur	ingénieure	m	Ingenieur	Ingenieurin	m	इंजीनियर	अभियंता	iñjīniyar	مهندس	مهندسة	muhandis	инженер		inzhener	מהנדס	מהנדסת	mehandes	
+lawyer	jobs	A1	noun	lawyer		advogado	advogada	m	律师	lǜshī		abogado	abogada	m	avocat	avocate	m	Anwalt	Anwältin	m	वकील		vakīl	محامٍ	محامي|محامية	muḥāmin	адвокат	юрист	advokat	עורך דין	עורכת דין	orekh din	
+farmer	jobs	A1	noun	farmer		agricultor	agricultora|fazendeiro	m	农民	nóngmín		agricultor	granjero	m	agriculteur	fermier	m	Bauer	Landwirt	m	किसान		kisān	مزارع	فلاح	muzāriʿ	фермер	крестьянин	fermer	חקלאי		khakla'i	
+worker	jobs	A1	noun	worker		trabalhador	trabalhadora|operário	m	工人	gōngrén		trabajador	obrero	m	ouvrier	travailleur	m	Arbeiter	Arbeiterin	m	मज़दूर	कर्मचारी	mazdūr	عامل	عاملة	ʿāmil	рабочий	работник	rabochiy	פועל	עובד	po'el	
+salesperson	jobs	A1	noun	shop assistant	salesperson|seller	vendedor	vendedora	m	售货员	shòuhuòyuán	店员	dependiente	vendedor	m	vendeur	vendeuse	m	Verkäufer	Verkäuferin	m	विक्रेता	सेल्समैन	vikretā	بائع	بائعة	bāʾiʿ	продавец	продавщица	prodavets	מוכר	מוכרת	mokher	
+secretary	jobs	A1	noun	secretary		secretário	secretária	m	秘书	mìshū		secretario	secretaria	m	secrétaire		m	Sekretär	Sekretärin	m	सचिव	सेक्रेटरी	saciv	سكرتير	سكرتيرة	sikritīr	секретарь		sekretar'	מזכיר	מזכירה	mazkir	
+journalist	jobs	A1	noun	journalist	reporter	jornalista		m	记者	jìzhě		periodista		m	journaliste		m	Journalist	Journalistin	m	पत्रकार		patrakār	صحفي	صحفية	ṣaḥafī	журналист	журналистка	zhurnalist	עיתונאי	עיתונאית	itona'i	
+artist	jobs	A1	noun	artist		artista		m	艺术家	yìshùjiā		artista		m	artiste		m	Künstler	Künstlerin	m	कलाकार		kalākār	فنان	فنانة	fannān	художник	артист	khudozhnik	אמן	אמנית	oman	
+musician	jobs	A1	noun	musician		músico		m	音乐家	yīnyuèjiā		músico	música	m	musicien	musicienne	m	Musiker	Musikerin	m	संगीतकार		saṅgītkār	موسيقي	موسيقية	mūsīqī	музыкант		muzykant	מוזיקאי	נגן	muzika'i	
+pilot	jobs	A1	noun	pilot		piloto		m	飞行员	fēixíngyuán		piloto		m	pilote		m	Pilot	Pilotin	m	पायलट		pāyalaṭ	طيار		ṭayyār	пилот	лётчик	pilot	טייס	טייסת	tayas	
+programmer	jobs	A1	noun	programmer	developer	programador	programadora	m	程序员	chéngxùyuán		programador	desarrollador	m	programmeur	développeur	m	Programmierer	Entwickler	m	प्रोग्रामर		progrāmar	مبرمج	مبرمجة	mubarmij	программист	разработчик	programmist	מתכנת	מתכנתת	metakhnet	
+factory	jobs	A1	noun	factory		fábrica		f	工厂	gōngchǎng		fábrica		f	usine		f	Fabrik		f	कारख़ाना	फ़ैक्ट्री	kārkhānā	مصنع		maṣnaʿ	завод	фабрика	zavod	מפעל		mif'al	
+farm	jobs	A1	noun	farm		fazenda	sítio	f	农场	nóngchǎng		granja		f	ferme		f	Bauernhof		m	खेत	फ़ार्म	khet	مزرعة		mazraʿa	ферма		ferma	חווה		khava	
+profession	jobs	A1	noun	profession	job|occupation	profissão		f	职业	zhíyè		profesión	oficio|trabajo	f	métier	profession	m	Beruf		m	पेशा	व्यवसाय	peśā	مهنة	وظيفة	mihna	профессия	работа	professiya	מקצוע		miktso'a	
+earn	jobs	A1	verb	to earn	earn|make money	ganhar			挣	zhèng	赚	ganar	ganar dinero		gagner	gagner de l'argent		verdienen	Geld verdienen		कमाना		kamānā	يكسب	كسب	yaksib	зарабатывать		zarabatyvat'	להרוויח		leharvi'akh	
+retired	jobs	A1	adj	retired		aposentado			退休	tuìxiū		jubilado	jubilada		retraité	à la retraite		in Rente	pensioniert		सेवानिवृत्त	रिटायर	sevānivṛtt	متقاعد	متقاعدة	mutaqāʿid	на пенсии	пенсионер	na pensii	פנסיונר	בפנסיה	pensyoner	
+unemployed	jobs	A1	adj	unemployed	out of work	desempregado			失业	shīyè		en paro	desempleado|parado		au chômage	chômeur		arbeitslos			बेरोज़गार		berozgār	عاطل عن العمل	بلا عمل	ʿāṭil ʿan al-ʿamal	безработный		bezrabotnyy	מובטל	מובטלת	muvtal	
+uniform	jobs	A1	noun	uniform		uniforme		m	制服	zhìfú		uniforme		m	uniforme		m	Uniform		f	वर्दी	यूनिफ़ॉर्म	vardī	زي موحد	يونيفورم	ziyy muwaḥḥad	форма	униформа	forma	מדים		madim	
+hire	jobs	A1	verb	to hire	employ	contratar			雇	gù	招聘	contratar			embaucher	engager		einstellen			नौकरी पर रखना		naukrī par rakhnā	يوظف	وظف	yuwaẓẓif	нанимать		nanimat'	להעסיק	לגייס	leha'asik	
+holiday	trips	A2	noun	holiday	vacation|holidays	férias		fp	假期	jiàqī	度假	vacaciones		fp	vacances		fp	Urlaub	Ferien	m	छुट्टी	छुट्टियाँ	chuṭṭī	عطلة	إجازة	ʿuṭla	отпуск	каникулы	otpusk	חופשה	חופש	khufsha	
+backpack	trips	A2	noun	backpack	rucksack	mochila		f	背包	bēibāo		mochila		f	sac à dos		m	Rucksack		m	बस्ता	बैकपैक	bastā	حقيبة ظهر		ḥaqībat ẓahr	рюкзак		ryukzak	תרמיל	תיק גב	tarmil	
+tent	trips	A2	noun	tent		barraca	tenda	f	帐篷	zhàngpéng		tienda de campaña	carpa	f	tente		f	Zelt		n	तंबू		tambū	خيمة		khayma	палатка		palatka	אוהל		ohel	
+island	trips	A2	noun	island		ilha		f	岛	dǎo	海岛	isla		f	île		f	Insel		f	द्वीप	टापू	dvīp	جزيرة		jazīra	остров		ostrov	אי		i	
+lake	trips	A2	noun	lake		lago		m	湖	hú		lago		m	lac		m	See		m	झील		jhīl	بحيرة		buḥayra	озеро		ozero	אגם		agam	
+village	trips	A2	noun	village		aldeia	vila|povoado	f	村子	cūnzi	村庄	pueblo	aldea	m	village		m	Dorf		n	गाँव		gā̃v	قرية		qarya	деревня	село	derevnya	כפר		kfar	
+abroad	trips	A2	adv	abroad		no exterior	fora do país		国外	guówài		en el extranjero	al extranjero		à l'étranger			im Ausland	ins Ausland		विदेश में	विदेश	videś mẽ	في الخارج	إلى الخارج	fī l-khārij	за границей	за границу	za granitsey	בחו"ל	לחו"ל	bekhul	
+visa	trips	A2	noun	visa		visto		m	签证	qiānzhèng		visado	visa	m	visa		m	Visum		n	वीज़ा		vīzā	تأشيرة	فيزا	taʾshīra	виза		viza	ויזה	אשרה	viza	
+border	trips	A2	noun	border		fronteira		f	边境	biānjìng		frontera		f	frontière		f	Grenze		f	सीमा	सरहद	sīmā	حدود		ḥudūd	граница		granitsa	גבול		gvul	
+guide	trips	A2	noun	guide	tour guide	guia		m	导游	dǎoyóu		guía		m	guide		m	Reiseführer	Führer	m	गाइड	मार्गदर्शक	gāiḍ	مرشد سياحي	دليل	murshid siyāḥī	гид	экскурсовод	gid	מדריך	מדריך טיולים	madrikh	
+souvenir	trips	A2	noun	souvenir		lembrança	suvenir|lembrancinha	f	纪念品	jìniànpǐn		recuerdo	souvenir	m	souvenir		m	Souvenir	Andenken	n	स्मृति-चिह्न	सुवेनियर	smṛti-cihn	تذكار		tidhkār	сувенир		suvenir	מזכרת		mazkeret	
+sightsee	trips	A2	verb	to go sightseeing	sightsee	fazer turismo	passear		观光	guānguāng	游览	hacer turismo			faire du tourisme	visiter		Sehenswürdigkeiten besichtigen	besichtigen		घूमना-फिरना	सैर करना	ghūmnā-phirnā	يتجول في المعالم	يزور المعالم	yatajawwal fī l-maʿālim	осматривать достопримечательности		osmatrivat' dostoprimechatel'nosti	לטייל באתרים		letayel ba'atarim	
+book_trip	trips	A2	verb	to book	reserve|to reserve	reservar			订	dìng	预订	reservar			réserver			buchen	reservieren		बुक करना	आरक्षित करना	buk karnā	يحجز	حجز	yaḥjiz	бронировать	заказывать	bronirovat'	להזמין	לשריין	lehazmin	
+pack	trips	A2	verb	to pack	pack a bag	fazer a mala	arrumar a mala		收拾行李	shōushi xíngli		hacer la maleta			faire sa valise	faire ses bagages		packen	Koffer packen		सामान बाँधना	पैक करना	sāmān bā̃dhnā	يحزم الأمتعة	يجهز الشنطة	yaḥzim al-amtiʿa	собирать чемодан		sobirat' chemodan	לארוז		le'eroz	
+set_off	trips	A2	verb	to set off	leave|depart	partir	sair		出发	chūfā		salir	partir		partir			losfahren	aufbrechen		रवाना होना	निकलना	ravānā honā	ينطلق	يغادر	yanṭaliq	отправляться		otpravlyat'sya	לצאת לדרך		latset laderekh	
+round_trip	trips	A2	noun	return ticket	round-trip ticket	passagem de ida e volta	ida e volta	f	往返票	wǎngfǎn piào		billete de ida y vuelta		m	billet aller-retour	aller-retour	m	Rückfahrkarte	Hin- und Rückfahrkarte	f	आने-जाने का टिकट	राउंड ट्रिप	āne-jāne kā ṭikaṭ	تذكرة ذهاب وعودة		tadhkirat dhahāb wa-ʿawda	билет туда и обратно		bilet tuda i obratno	כרטיס הלוך ושוב		kartis halokh vashov	
+boat	trips	A2	noun	boat		barco		m	船	chuán		barco		m	bateau		m	Boot	Schiff	n	नाव		nāv	قارب	مركب	qārib	лодка	корабль	lodka	סירה		sira	
+harbour	trips	A2	noun	port	harbour|harbor	porto		m	港口	gǎngkǒu		puerto		m	port		m	Hafen		m	बंदरगाह		bandargāh	ميناء		mīnāʾ	порт	гавань	port	נמל		namal	
+view	trips	A2	noun	view		vista	paisagem	f	风景	fēngjǐng	景色	vista		f	vue		f	Aussicht	Blick	f	नज़ारा	दृश्य	nazārā	منظر	إطلالة	manẓar	вид		vid	נוף		nof	
+sunscreen	trips	A2	noun	sunscreen	sun cream	protetor solar		m	防晒霜	fángshàishuāng		protector solar	crema solar	m	crème solaire		f	Sonnencreme		f	सनस्क्रीन		sanskrīn	واقي شمس	كريم الشمس	wāqī shams	солнцезащитный крем		solntsezashchitnyy krem	קרם הגנה		krem hagana	
+camping	trips	A2	verb	to go camping	camp	acampar			露营	lùyíng		ir de camping	acampar		faire du camping	camper		campen	zelten		कैंपिंग करना		kaimpiṅg karnā	يخيّم	تخييم	yukhayyim	ходить в поход	жить в палатке	khodit' v pokhod	לצאת לקמפינג		latset lekemping	
+hostel	trips	A2	noun	hostel		albergue	hostel	m	青年旅舍	qīngnián lǚshè		albergue		m	auberge de jeunesse	auberge	f	Jugendherberge	Hostel	f	हॉस्टल	छात्रावास	hôsṭal	نُزُل	هوستل	nuzul	хостел		khostel	אכסניה	הוסטל	akhsanya	
+sunglasses	trips	A2	noun	sunglasses		óculos de sol		mp	太阳镜	tàiyángjìng	墨镜	gafas de sol		fp	lunettes de soleil		fp	Sonnenbrille		f	धूप का चश्मा		dhūp kā caśmā	نظارة شمسية		naẓẓāra shamsiyya	солнечные очки		solnechnye ochki	משקפי שמש		mishkafei shemesh	
+menu	dining	A2	noun	menu		cardápio	menu	m	菜单	càidān		carta	menú	f	carte	menu	f	Speisekarte	Karte	f	मेन्यू	व्यंजन-सूची	menyū	قائمة الطعام	منيو	qāʾimat aṭ-ṭaʿām	меню		menyu	תפריט		tafrit	
+bill	dining	A2	noun	bill	check	conta		f	账单	zhàngdān		cuenta		f	addition		f	Rechnung		f	बिल		bil	فاتورة	الحساب	fātūra	счёт		schyot	חשבון		kheshbon	
+tip	dining	A2	noun	tip		gorjeta		f	小费	xiǎofèi		propina		f	pourboire		m	Trinkgeld		n	टिप	बख़्शीश	ṭip	بقشيش	إكرامية	baqshīsh	чаевые		chaevye	טיפ		tip	
+order_food	dining	A2	verb	to order	order	pedir	fazer o pedido		点菜	diǎncài	点	pedir			commander			bestellen			ऑर्डर करना	मँगवाना	ôrḍar karnā	يطلب	طلب	yaṭlub	заказывать		zakazyvat'	להזמין (אוכל)	להזמין	lehazmin	
+fork	dining	A2	noun	fork		garfo		m	叉子	chāzi		tenedor		m	fourchette		f	Gabel		f	काँटा		kā̃ṭā	شوكة		shawka	вилка		vilka	מזלג		mazleg	
+knife	dining	A2	noun	knife		faca		f	刀	dāo	刀子	cuchillo		m	couteau		m	Messer		n	चाकू	छुरी	cākū	سكين		sikkīn	нож		nozh	סכין		sakin	
+spoon	dining	A2	noun	spoon		colher		f	勺子	sháozi	汤匙	cuchara		f	cuillère	cuiller	f	Löffel		m	चम्मच		cammac	ملعقة		milʿaqa	ложка		lozhka	כף		kaf	
+chopsticks	dining	A2	noun	chopsticks		pauzinhos	hashi	mp	筷子	kuàizi		palillos		mp	baguettes		fp	Stäbchen		np	चॉपस्टिक		côpsṭik	عيدان الأكل		ʿīdān al-akl	палочки		palochki	מקלות אכילה		maklot akhila	
+bottle	dining	A2	noun	bottle		garrafa		f	瓶子	píngzi		botella		f	bouteille		f	Flasche		f	बोतल		botal	زجاجة	قنينة	zujāja	бутылка		butylka	בקבוק		bakbuk	
+napkin	dining	A2	noun	napkin	serviette	guardanapo		m	餐巾纸	cānjīnzhǐ	餐巾	servilleta		f	serviette de table		f	Serviette		f	नैपकिन		naipkin	منديل		mandīl	салфетка		salfetka	מפית		mapit	
+dessert	dining	A2	noun	dessert		sobremesa		f	甜点	tiándiǎn	甜品	postre		m	dessert		m	Nachtisch	Dessert	m	मिठाई	मीठा	miṭhāī	حلوى	تحلية	ḥalwā	десерт		desert	קינוח		kinu'akh	
+salad	dining	A2	noun	salad		salada		f	沙拉	shālā		ensalada		f	salade		f	Salat		m	सलाद		salād	سلطة		salaṭa	салат		salat	סלט		salat	
+chicken	dining	A2	noun	chicken		frango		m	鸡肉	jīròu		pollo		m	poulet		m	Hähnchen	Huhn	n	मुर्ग़ा	चिकन	murġā	دجاج	فراخ	dajāj	курица		kuritsa	עוף		of	
+beef	dining	A2	noun	beef		carne de vaca	carne bovina	f	牛肉	niúròu		carne de res	ternera	f	bœuf		m	Rindfleisch		n	गोमांस	बीफ़	gomā̃s	لحم بقر		laḥm baqar	говядина		govyadina	בשר בקר		basar bakar	
+noodles	dining	A2	noun	noodles		macarrão	talharim|lámen	m	面条	miàntiáo	面	fideos		mp	nouilles		fp	Nudeln		fp	नूडल्स		nūḍals	نودلز	معكرونة	nūdilz	лапша		lapsha	אטריות	נודלס	itriyot	
+dumplings	dining	A2	noun	dumplings		guioza	pastel chinês	m	饺子	jiǎozi		empanadillas	dumplings	fp	raviolis		mp	Teigtaschen		fp	मोमो	पकौड़े	momo	زلابية	فطائر محشوة	zalābiya	пельмени		pel'meni	כיסונים		kisonim	
+spicy	dining	A2	adj	spicy	hot	apimentado	picante		辣	là		picante			épicé	piquant		scharf			तीखा	मसालेदार	tīkhā	حار (طعم)	حراق	ḥārr	острый		ostryy	חריף	חריפה	kharif	
+sweet	dining	A2	adj	sweet		doce			甜	tián		dulce			sucré	sucrée		süß			मीठा (स्वाद)	मीठा	mīṭhā	حلو	حلوة	ḥulw	сладкий		sladkiy	מתוק	מתוקה	matok	
+salty	dining	A2	adj	salty		salgado			咸	xián		salado	salada		salé	salée		salzig			नमकीन		namkīn	مالح		māliḥ	солёный		solyonyy	מלוח	מלוחה	malu'akh	
+vegetarian	dining	A2	noun	vegetarian		vegetariano	vegetariana	m	素食者	sùshízhě		vegetariano	vegetariana	m	végétarien	végétarienne	m	Vegetarier	Vegetarierin	m	शाकाहारी		śākāhārī	نباتي	نباتية	nabātī	вегетарианец	вегетарианка	vegetarianets	צמחוני	צמחונית	tsimkhoni	
+full	dining	A2	adj	full (after eating)	full	satisfeito	cheio		饱	bǎo		lleno	llena		rassasié	plein		satt			पेट भरा	भरा हुआ	peṭ bharā	شبعان	ممتلئ	shabʿān	сытый		sytyy	שבע	שבעה	save'a	
+hungry	dining	A2	adj	hungry		com fome	faminto		饿	è		tener hambre	hambriento		avoir faim	affamé		hungrig	Hunger haben		भूखा	भूख लगना	bhūkhā	جائع	جوعان	jāʾiʿ	голодный		golodnyy	רעב	רעבה	ra'ev	
+thirsty	dining	A2	adj	thirsty		com sede			渴	kě	口渴	tener sed	sediento		avoir soif	assoiffé		durstig	Durst haben		प्यासा	प्यास लगना	pyāsā	عطشان	ظمآن	ʿaṭshān	хочется пить	жажда	khochetsya pit'	צמא	צמאה	tsame	
+have_fever	wellbeing	A2	verb	to have a fever	have a temperature	ter febre	estar com febre		发烧	fāshāo		tener fiebre			avoir de la fièvre			Fieber haben			बुख़ार होना		bukhār honā	عنده حمى	حمى	ʿindahu ḥummā	температура	жар	temperatura	יש לי חום	חום	yesh li khom	
+a_cold	wellbeing	A2	noun	a cold	cold	resfriado	gripe	m	感冒	gǎnmào		resfriado	catarro	m	rhume		m	Erkältung		f	ज़ुकाम	सर्दी	zukām	زكام	برد	zukām	простуда		prostuda	הצטננות		hitstanenut	
+cough	wellbeing	A2	verb	to cough	cough	tossir			咳嗽	késou		toser			tousser			husten			खाँसना		khā̃snā	يسعل	كحة	yasʿul	кашлять		kashlyat'	להשתעל		lehishta'el	
+headache	wellbeing	A2	noun	headache		dor de cabeça		f	头疼	tóuténg	头痛	dolor de cabeza		m	mal de tête		m	Kopfschmerzen		mp	सिरदर्द		sirdard	صداع		ṣudāʿ	головная боль		golovnaya bol'	כאב ראש		ke'ev rosh	
+stomachache	wellbeing	A2	noun	stomachache	stomach ache	dor de barriga	dor de estômago	f	肚子疼	dùzi téng		dolor de estómago		m	mal de ventre	mal à l'estomac	m	Bauchschmerzen		mp	पेट दर्द		peṭ dard	ألم في المعدة	مغص	alam fī l-maʿida	боль в животе		bol' v zhivote	כאב בטן		ke'ev beten	
+sore_throat	wellbeing	A2	noun	sore throat		dor de garganta		f	嗓子疼	sǎngzi téng		dolor de garganta		m	mal de gorge		m	Halsschmerzen		mp	गले में दर्द	गला ख़राब	gale mẽ dard	التهاب الحلق	ألم الحلق	iltihāb al-ḥalq	боль в горле		bol' v gorle	כאב גרון		ke'ev garon	
+allergy	wellbeing	A2	noun	allergy		alergia		f	过敏	guòmǐn		alergia		f	allergie		f	Allergie		f	एलर्जी		elarjī	حساسية		ḥassāsiyya	аллергия		allergiya	אלרגיה		alergya	
+appointment	wellbeing	A2	noun	appointment		consulta	hora marcada	f	预约	yùyuē		cita		f	rendez-vous médical	rendez-vous	m	Termin		m	अपॉइंटमेंट	मिलने का समय	apôiṇṭmeṇṭ	موعد (طبي)	موعد	mawʿid	приём	запись	priyom	תור		tor	
+injection	wellbeing	A2	noun	injection	shot	injeção		f	打针	dǎzhēn		inyección		f	piqûre	injection	f	Spritze		f	इंजेक्शन	टीका	iñjekśan	حقنة	إبرة	ḥuqna	укол		ukol	זריקה		zrika	
+pill	wellbeing	A2	noun	pill	tablet	comprimido	pílula	m	药片	yàopiàn		pastilla		f	comprimé	cachet|pilule	m	Tablette		f	गोली		golī	حبة	قرص	ḥabba	таблетка		tabletka	כדור	גלולה	kadur	
+prescription	wellbeing	A2	noun	prescription		receita		f	药方	yàofāng	处方	receta		f	ordonnance		f	Rezept		n	पर्चा	नुस्ख़ा	parcā	وصفة طبية	روشتة	waṣfa ṭibbiyya	рецепт		retsept	מרשם		mirsham	
+healthy	wellbeing	A2	adj	healthy		saudável			健康	jiànkāng		sano	saludable		en bonne santé	sain		gesund			स्वस्थ	तंदुरुस्त	svasth	صحي	بصحة جيدة	ṣiḥḥī	здоровый		zdorovyy	בריא	בריאה	bari	
+diet	wellbeing	A2	noun	diet		dieta	alimentação	f	饮食	yǐnshí		dieta		f	régime	alimentation	m	Ernährung	Diät	f	खान-पान	डाइट	khān-pān	حمية	نظام غذائي	ḥimya	диета	питание	dieta	תזונה	דיאטה	tzuna	
+exercise	wellbeing	A2	verb	to exercise	work out	fazer exercício	malhar		锻炼	duànliàn		hacer ejercicio			faire du sport	faire de l'exercice		Sport treiben	trainieren		कसरत करना	व्यायाम करना	kasrat karnā	يمارس الرياضة	يتمرن	yumāris ar-riyāḍa	заниматься спортом		zanimat'sya sportom	להתאמן	לעשות ספורט	lehit'amen	
+stress	wellbeing	A2	noun	stress		estresse		m	压力	yālì		estrés		m	stress		m	Stress		m	तनाव		tanāv	ضغط نفسي	توتر	ḍaghṭ nafsī	стресс		stress	לחץ	סטרס	lakhats	
+weight	wellbeing	A2	noun	weight		peso		m	体重	tǐzhòng		peso		m	poids		m	Gewicht		n	वज़न		vazan	وزن		wazn	вес		ves	משקל		mishkal	
+dentist	wellbeing	A2	noun	dentist		dentista		m	牙医	yáyī		dentista		m	dentiste		m	Zahnarzt	Zahnärztin	m	दंत चिकित्सक	डेंटिस्ट	dant cikitsak	طبيب أسنان		ṭabīb asnān	стоматолог	зубной врач	stomatolog	רופא שיניים		rofe shinayim	
+tooth	wellbeing	A2	noun	tooth		dente		m	牙	yá	牙齿	diente		m	dent		f	Zahn		m	दाँत		dā̃t	سن	ضرس	sinn	зуб		zub	שן		shen	
+back_body	wellbeing	A2	noun	back (of the body)	back	costas		fp	后背	hòubèi	背	espalda		f	dos		m	Rücken		m	पीठ		pīṭh	ظهر		ẓahr	спина		spina	גב		gav	
+stomach	wellbeing	A2	noun	stomach	belly|tummy	barriga	estômago	f	肚子	dùzi		estómago	barriga	m	ventre	estomac	m	Bauch	Magen	m	पेट		peṭ	بطن	معدة	baṭn	живот	желудок	zhivot	בטן		beten	
+get_better	wellbeing	A2	verb	to get better	recover	melhorar	sarar		好起来	hǎo qilai	康复	mejorarse	recuperarse		guérir	aller mieux		gesund werden	sich erholen		ठीक होना		ṭhīk honā	يتعافى	يتحسن	yataʿāfā	выздоравливать		vyzdoravlivat'	להבריא	להחלים	lehavri	
+ambulance	wellbeing	A2	noun	ambulance		ambulância		f	救护车	jiùhùchē		ambulancia		f	ambulance		f	Krankenwagen		m	एम्बुलेंस		embuleṃs	سيارة إسعاف	إسعاف	sayyārat isʿāf	скорая помощь	скорая	skoraya pomoshch'	אמבולנס		ambulans	
+clean	chores	A2	verb	to clean	clean up	limpar			打扫	dǎsǎo	收拾	limpiar			nettoyer	ranger		putzen	aufräumen		साफ़ करना		sāf karnā	ينظف	نظف	yunaẓẓif	убирать	чистить	ubirat'	לנקות		lenakot	
+dirty	chores	A2	adj	dirty		sujo			脏	zāng		sucio	sucia		sale			schmutzig			गंदा		gandā	وسخ	متسخ	wasikh	грязный		gryaznyy	מלוכלך	מלוכלכת	melukhlakh	
+clean_adj	chores	A2	adj	clean		limpo			干净	gānjìng		limpio	limpia		propre			sauber			साफ़		sāf	نظيف	نظيفة	naẓīf	чистый		chistyy	נקי	נקייה	naki	
+vacuum	chores	A2	verb	to vacuum	hoover	passar o aspirador	aspirar		吸尘	xīchén		pasar la aspiradora			passer l'aspirateur			staubsaugen			वैक्यूम करना		vaikyūm karnā	يكنس بالمكنسة الكهربائية		yaknus bi-l-miknasa	пылесосить		pylesosit'	לשאוב אבק		lish'ov avak	
+iron_clothes	chores	A2	verb	to iron	do the ironing	passar roupa	passar a ferro		熨衣服	yùn yīfu		planchar			repasser			bügeln			इस्त्री करना		istrī karnā	يكوي	كوى	yakwī	гладить		gladit'	לגהץ		legahets	
+do_laundry	chores	A2	verb	to do the laundry	do the washing	lavar roupa			洗衣服	xǐ yīfu		lavar la ropa	hacer la colada		faire la lessive	laver le linge		Wäsche waschen			कपड़े धोना		kapṛe dhonā	يغسل الملابس		yaghsil al-malābis	стирать бельё		stirat' bel'yo	לכבס	לעשות כביסה	lekhabes	
+washing_machine	chores	A2	noun	washing machine		máquina de lavar		f	洗衣机	xǐyījī		lavadora		f	machine à laver	lave-linge	f	Waschmaschine		f	वॉशिंग मशीन		vôśiṅg maśīn	غسالة		ghassāla	стиральная машина		stiral'naya mashina	מכונת כביסה		mekhonat kvisa	
+dishes	chores	A2	noun	dishes		louça		f	碗筷	wǎnkuài		platos	los platos	mp	vaisselle		f	Geschirr		n	बर्तन		bartan	صحون	أطباق	ṣuḥūn	посуда		posuda	כלים		kelim	
+broom	chores	A2	noun	broom		vassoura		f	扫帚	sàozhou		escoba		f	balai		m	Besen		m	झाड़ू		jhāṛū	مكنسة		miknasa	метла	веник	metla	מטאטא		mat'ate	
+rubbish	chores	A2	noun	rubbish	trash|garbage	lixo		m	垃圾	lājī		basura		f	poubelle	ordures|déchets	f	Müll	Abfall	m	कूड़ा	कचरा	kūṛā	قمامة	زبالة	qumāma	мусор		musor	זבל	אשפה	zevel	
+take_out_trash	chores	A2	verb	to take out the rubbish	take out the trash	levar o lixo para fora	tirar o lixo		倒垃圾	dào lājī		sacar la basura			sortir la poubelle			den Müll rausbringen			कूड़ा बाहर फेंकना		kūṛā bāhar phẽknā	يخرج القمامة		yukhrij al-qumāma	выносить мусор		vynosit' musor	להוריד את הזבל		lehorid et hazevel	
+sink	chores	A2	noun	sink		pia		f	水池	shuǐchí	水槽	fregadero	lavabo	m	évier	lavabo	m	Spüle	Waschbecken	f	सिंक		siṅk	حوض	مغسلة	ḥawḍ	раковина	мойка	rakovina	כיור		kiyor	
+fridge	chores	A2	noun	fridge	refrigerator	geladeira	frigorífico	f	冰箱	bīngxiāng		nevera	frigorífico|refrigerador	f	frigo	réfrigérateur	m	Kühlschrank		m	फ़्रिज		frij	ثلاجة		thallāja	холодильник		kholodil'nik	מקרר		mekarer	
+oven	chores	A2	noun	oven		forno		m	烤箱	kǎoxiāng		horno		m	four		m	Ofen	Backofen	m	ओवन	तंदूर	ovan	فرن		furn	духовка		dukhovka	תנור		tanur	
+sofa	chores	A2	noun	sofa	couch	sofá		m	沙发	shāfā		sofá		m	canapé	sofa	m	Sofa	Couch	n	सोफ़ा		sofā	كنبة	أريكة	kanaba	диван		divan	ספה		sapa	
+floor	chores	A2	noun	floor		chão	piso	m	地板	dìbǎn		suelo	piso	m	sol	plancher	m	Boden		m	फ़र्श		farś	أرضية	أرض	arḍiyya	пол		pol	רצפה		ritspa	
+shelf	chores	A2	noun	shelf		prateleira	estante	f	架子	jiàzi	书架	estantería	estante	f	étagère		f	Regal		n	शेल्फ़	अलमारी	śelf	رف		raff	полка		polka	מדף		madaf	
+messy	chores	A2	adj	messy	untidy	bagunçado	desarrumado		乱	luàn		desordenado	desordenada		en désordre	désordonné		unordentlich			बिखरा हुआ	अस्त-व्यस्त	bikhrā huā	فوضوي	غير مرتب	fawḍawī	неубранный	в беспорядке	neubrannyy	מבולגן	מבולגנת	mevulgan	
+share_chores	chores	A2	verb	to share	split	dividir			分担	fēndān		repartir	compartir		partager	répartir		teilen	aufteilen		बाँटना		bā̃ṭnā	يتقاسم	يشارك	yataqāsam	делить		delit'	לחלק	להתחלק	lekhalek	
+neighbour	chores	A2	noun	neighbour	neighbor	vizinho	vizinha	m	邻居	línjū		vecino	vecina	m	voisin	voisine	m	Nachbar	Nachbarin	m	पड़ोसी		paṛosī	جار	جارة	jār	сосед	соседка	sosed	שכן	שכנה	shakhen	
+garden	chores	A2	noun	garden		jardim	quintal	m	花园	huāyuán	院子	jardín		m	jardin		m	Garten		m	बग़ीचा	बाग़	baġīcā	حديقة	جنينة	ḥadīqa	сад		sad	גינה		gina	
+plant	chores	A2	noun	plant		planta		f	植物	zhíwù		planta		f	plante		f	Pflanze		f	पौधा		paudhā	نبتة	نبات	nabta	растение		rastenie	צמח	עציץ	tsemakh	
+water_plants	chores	A2	verb	to water (the plants)	water	regar			浇水	jiāo shuǐ		regar			arroser			gießen			पानी देना (पौधों को)	सींचना	pānī denā	يسقي	سقى	yasqī	поливать		polivat'	להשקות		lehashkot	
+gym	sports	A2	noun	gym		academia	ginásio	f	健身房	jiànshēnfáng		gimnasio	gym	m	salle de sport	gym	f	Fitnessstudio		n	जिम	व्यायामशाला	jim	صالة رياضية	نادي رياضي|جيم	ṣāla riyāḍiyya	спортзал		sportzal	חדר כושר		khadar kosher	
+ball	sports	A2	noun	ball		bola		f	球	qiú		pelota	balón	f	ballon	balle	m	Ball		m	गेंद		gẽd	كرة		kura	мяч		myach	כדור (משחק)	כדור	kadur	
+match	sports	A2	noun	match	game	partida	jogo	f	比赛	bǐsài		partido		m	match		m	Spiel	Match	n	मैच	मुक़ाबला	maic	مباراة	ماتش	mubārāh	матч		match	משחק (תחרות)	תחרות	miskhak	
+win	sports	A2	verb	to win	win	vencer	ganhar		赢	yíng		ganar			gagner			gewinnen			जीतना		jītnā	يفوز	فاز	yafūz	выигрывать	побеждать	vyigryvat'	לנצח		lenatse'akh	
+lose_game	sports	A2	verb	to lose (a game)	lose	perder			输	shū		perder			perdre			verlieren			हारना		hārnā	يخسر	خسر	yakhsar	проигрывать		proigryvat'	להפסיד		lehafsid	
+score_goal	sports	A2	verb	to score	score a goal	marcar	fazer gol		进球	jìn qiú		marcar	meter un gol		marquer	marquer un but		ein Tor schießen	treffen		गोल करना		gol karnā	يسجل هدفا	يسجل	yusajjil hadafan	забивать гол		zabivat' gol	להבקיע	להבקיע גול	lehavki'a	
+goal	sports	A2	noun	goal (in football)	goal	gol		m	球门	qiúmén		gol		m	but		m	Tor		n	गोल		gol	هدف		hadaf	гол		gol	גול	שער	gol	
+player	sports	A2	noun	player		jogador	jogadora	m	球员	qiúyuán		jugador	jugadora	m	joueur	joueuse	m	Spieler	Spielerin	m	खिलाड़ी		khilāṛī	لاعب	لاعبة	lāʿib	игрок		igrok	שחקן (ספורט)	שחקנית	sakhkan	
+athlete	sports	A2	noun	athlete		atleta		m	运动员	yùndòngyuán		atleta	deportista	m	athlète	sportif	m	Sportler	Athlet	m	एथलीट	खिलाड़ी	ethlīṭ	رياضي	رياضية	riyāḍī	спортсмен	атлет	sportsmen	ספורטאי	ספורטאית	sporta'i	
+coach	sports	A2	noun	coach	trainer	treinador	treinadora	m	教练	jiàoliàn		entrenador	entrenadora	m	entraîneur	coach	m	Trainer	Trainerin	m	कोच	प्रशिक्षक	koc	مدرب	مدربة	mudarrib	тренер		trener	מאמן	מאמנת	me'amen	
+fan	sports	A2	noun	fan	supporter	torcedor	fã	m	球迷	qiúmí		aficionado	hincha|fan	m	supporter	fan	m	Fan		m	प्रशंसक	फ़ैन	praśansak	مشجع	مشجعة	mushajjiʿ	болельщик	фанат	bolel'shchik	אוהד	אוהדת	ohed	
+stadium	sports	A2	noun	stadium		estádio		m	体育场	tǐyùchǎng		estadio		m	stade		m	Stadion		n	स्टेडियम		sṭeḍiyam	ملعب	استاد	malʿab	стадион		stadion	אצטדיון		itstadyon	
+volleyball	sports	A2	noun	volleyball		vôlei	voleibol	m	排球	páiqiú		voleibol	vóley	m	volley	volley-ball	m	Volleyball		m	वॉलीबॉल		vôlībôl	كرة الطائرة		kurat aṭ-ṭāʾira	волейбол		voleybol	כדורעף		kadur'af	
+cycle	sports	A2	verb	to cycle	ride a bike	andar de bicicleta	pedalar		骑车	qí chē	骑 自行车	ir en bici	andar en bicicleta		faire du vélo			Rad fahren			साइकिल चलाना		sāikil calānā	يركب الدراجة		yarkab ad-darrāja	кататься на велосипеде		katat'sya na velosipede	לרכוב על אופניים		lirkov al ofanayim	
+climb	sports	A2	verb	to climb (a mountain)	climb|go climbing	escalar	subir		爬山	pá shān		escalar	subir		escalader	grimper		klettern	bergsteigen		चढ़ना	चढ़ाई करना	caṛhnā	يتسلق	تسلق	yatasallaq	подниматься (в гору)	лазить	podnimat'sya (v goru)	לטפס		letapes	
+yoga	sports	A2	noun	yoga		ioga	yoga	f	瑜伽	yújiā		yoga		m	yoga		m	Yoga		n	योग		yog	يوغا		yūghā	йога		yoga	יוגה		yoga	
+marathon	sports	A2	noun	marathon		maratona		f	马拉松	mǎlāsōng		maratón		m	marathon		m	Marathon		m	मैराथन		mairāthan	ماراثون		mārāthūn	марафон		marafon	מרתון		maraton	
+medal	sports	A2	noun	medal		medalha		f	奖牌	jiǎngpái		medalla		f	médaille		f	Medaille		f	पदक	मेडल	padak	ميدالية		mīdāliyya	медаль		medal'	מדליה		medalya	
+train_sport	sports	A2	verb	to train	practise|practice	treinar			训练	xùnliàn	练	entrenar			s'entraîner			trainieren	üben		अभ्यास करना	ट्रेनिंग करना	abhyās karnā	يتدرب	تدرب	yatadarrab	тренироваться		trenirovat'sya	להתאמן (ספורט)	להתאמן	lehit'amen	
+strong	sports	A2	adj	strong		forte			强壮	qiángzhuàng		fuerte			fort	forte		stark			मज़बूत	ताक़तवर	mazbūt	قوي	قوية	qawī	сильный		sil'nyy	חזק	חזקה	khazak	
+sweat	sports	A2	verb	to sweat		suar			出汗	chū hàn		sudar			transpirer	suer		schwitzen			पसीना आना		pasīnā ānā	يعرق	عرق	yaʿraq	потеть		potet'	להזיע		lehazi'a	
+race	sports	A2	noun	race		corrida		f	赛跑	sàipǎo		carrera		f	course		f	Rennen	Wettlauf	n	दौड़	रेस	dauṛ	سباق		sibāq	гонка	забег	gonka	מרוץ		merots	
+helmet	sports	A2	noun	helmet		capacete		m	头盔	tóukuī		casco		m	casque		m	Helm		m	हेलमेट		helmeṭ	خوذة		khūdha	шлем		shlem	קסדה		kasda	
+stretch	sports	A2	verb	to stretch		alongar	alongar-se		拉伸	lāshēn		estirar	estirarse		s'étirer			dehnen	sich dehnen		स्ट्रेच करना	शरीर खींचना	sṭrec karnā	يتمدد	يمدد عضلاته	yatamaddad	растягиваться		rastyagivat'sya	למתוח	להתמתח	limtoakh	
+childhood	memories	A2	noun	childhood		infância		f	童年	tóngnián	小时候	infancia	niñez	f	enfance		f	Kindheit		f	बचपन		bacpan	طفولة		ṭufūla	детство		detstvo	ילדות		yaldut	
+memory	memories	A2	noun	memory		recordação	lembrança|memória	f	回忆	huíyì	记忆	recuerdo	memoria	m	souvenir	mémoire	m	Erinnerung		f	याद	स्मृति	yād	ذكرى	ذاكرة	dhikrā	воспоминание	память	vospominanie	זיכרון		zikaron	
+remember	memories	A2	verb	to remember		lembrar	lembrar-se|recordar		记得	jìde		recordar	acordarse		se souvenir	se rappeler		sich erinnern			याद रखना	याद करना	yād rakhnā	يتذكر	تذكر	yatadhakkar	помнить	вспоминать	pomnit'	לזכור		lizkor	
+forget	memories	A2	verb	to forget		esquecer	esquecer-se		忘	wàng	忘记	olvidar	olvidarse		oublier			vergessen			भूलना		bhūlnā	ينسى	نسي	yansā	забывать		zabyvat'	לשכוח		lishko'akh	
+grow_up	memories	A2	verb	to grow up		crescer			长大	zhǎngdà		crecer			grandir			aufwachsen			बड़ा होना		baṛā honā	يكبر	كبر	yakbur	вырасти	расти	vyrasti	לגדול		ligdol	
+old_days	memories	A2	phrase	in the old days	back then|in the past	antigamente	naquela época		以前	yǐqián	过去	en los viejos tiempos	antes|en aquella época		autrefois	à l'époque|dans le temps		früher	damals		पुराने ज़माने में	पहले	purāne zamāne mẽ	في الأيام الخوالي	زمان|في الماضي	fī l-ayyām al-khawālī	в старые времена	раньше	v starye vremena	בימים ההם	פעם|בעבר	bayamim hahem	
+grandfather	memories	A2	noun	grandfather	grandpa	avô	vovô	m	爷爷	yéye	外公	abuelo		m	grand-père	papi	m	Großvater	Opa	m	दादा	नाना	dādā	جد	جدو	jadd	дедушка	дед	dedushka	סבא		saba	
+grandmother	memories	A2	noun	grandmother	grandma	avó	vovó	f	奶奶	nǎinai	外婆	abuela		f	grand-mère	mamie	f	Großmutter	Oma	f	दादी	नानी	dādī	جدة	تيتا	jadda	бабушка		babushka	סבתא		savta	
+toy	memories	A2	noun	toy		brinquedo		m	玩具	wánjù		juguete		m	jouet		m	Spielzeug		n	खिलौना		khilaunā	لعبة (أطفال)	دمية	luʿba	игрушка		igrushka	צעצוע		tsa'atsu'a	
+album	memories	A2	noun	photo album	album	álbum de fotos	álbum	m	相册	xiàngcè		álbum de fotos	álbum	m	album photo	album	m	Fotoalbum	Album	n	फ़ोटो एल्बम	एल्बम	foṭo elbam	ألبوم صور	ألبوم	albūm ṣuwar	фотоальбом	альбом	fotoal'bom	אלבום תמונות	אלבום	albom tmunot	
+letter	memories	A2	noun	letter		carta		f	信	xìn		carta		f	lettre		f	Brief		m	चिट्ठी	पत्र	ciṭṭhī	رسالة (ورقية)	خطاب	risāla	письмо		pis'mo	מכתב		mikhtav	
+diary	memories	A2	noun	diary	journal	diário		m	日记	rìjì		diario		m	journal intime	journal	m	Tagebuch		n	डायरी		ḍāyrī	مذكرات	يوميات	mudhakkirāt	дневник		dnevnik	יומן אישי	יומן	yoman ishi	
+primary_school	memories	A2	noun	primary school	elementary school	escola primária	ensino fundamental	f	小学	xiǎoxué		escuela primaria	primaria	f	école primaire		f	Grundschule		f	प्राथमिक विद्यालय	प्राइमरी स्कूल	prāthamik vidyālay	مدرسة ابتدائية	ابتدائي	madrasa ibtidāʾiyya	начальная школа		nachal'naya shkola	בית ספר יסודי	יסודי	beit sefer yesodi	
+neighbourhood	memories	A2	noun	neighbourhood	neighborhood	bairro		m	社区	shèqū		barrio		m	quartier		m	Viertel	Nachbarschaft	n	मोहल्ला	पड़ोस	mohallā	حي	حارة	ḥayy	район		rayon	שכונה		shkhuna	
+the_past	memories	A2	noun	the past	past	passado		m	过去	guòqù		el pasado	pasado	m	le passé	passé	m	Vergangenheit		f	अतीत	बीता हुआ समय	atīt	الماضي		al-māḍī	прошлое		proshloe	העבר		ha'avar	
+change	memories	A2	verb	to change		mudar			变	biàn	改变	cambiar			changer			ändern	sich ändern		बदलना		badalnā	يغيّر	يتغير	yughayyir	менять	меняться	menyat'	לשנות	להשתנות	leshanot	
+move_house	memories	A2	verb	to move (house)	move	mudar de casa	se mudar|mudar-se		搬家	bānjiā		mudarse			déménager			umziehen			घर बदलना	शिफ़्ट होना	ghar badalnā	ينتقل (إلى بيت جديد)	ينتقل	yantaqil	переезжать		pereezzhat'	לעבור דירה		la'avor dira	
+be_born	memories	A2	verb	to be born	born	nascer			出生	chūshēng		nacer			naître			geboren werden	geboren		पैदा होना	जन्म लेना	paidā honā	يولد	ولد	yūlad	родиться		rodit'sya	להיוולד	נולד	lehivaled	
+die	memories	A2	verb	to die	pass away	morrer	falecer		去世	qùshì	死	morir	fallecer		mourir	décéder		sterben			मरना	गुज़र जाना	marnā	يموت	توفي	yamūt	умирать		umirat'	למות	נפטר	lamut	
+wedding	memories	A2	noun	wedding		casamento		m	婚礼	hūnlǐ		boda		f	mariage		m	Hochzeit		f	शादी	विवाह	śādī	زفاف	عرس	zifāf	свадьба		svad'ba	חתונה		khatuna	
+young	memories	A2	adj	young		jovem	novo		年轻	niánqīng		joven			jeune			jung			जवान	युवा	javān	شاب	صغير السن	shābb	молодой		molodoy	צעיר	צעירה	tsa'ir	
+once_upon	memories	A2	phrase	once upon a time		era uma vez			从前	cóngqián		érase una vez	había una vez		il était une fois			es war einmal			एक बार की बात है	बहुत समय पहले	ek bār kī bāt hai	كان يا ما كان		kān yā mā kān	жили-были	однажды	zhili-byli	היה היה פעם		haya haya pa'am	
+tradition	memories	A2	noun	tradition		tradição		f	传统	chuántǒng		tradición		f	tradition		f	Tradition		f	परंपरा		paramparā	تقليد	عادة	taqlīd	традиция		traditsiya	מסורת		masoret	
+interview	career	B1	noun	job interview	interview	entrevista de emprego	entrevista	f	面试	miànshì		entrevista de trabajo	entrevista	f	entretien d'embauche	entretien	m	Vorstellungsgespräch		n	नौकरी का इंटरव्यू	इंटरव्यू|साक्षात्कार	naukrī kā iṇṭarvyū	مقابلة عمل	مقابلة	muqābalat ʿamal	собеседование		sobesedovanie	ראיון עבודה	ראיון	re'ayon avoda	
+cv	career	B1	noun	CV	résumé|resume	currículo		m	简历	jiǎnlì		currículum	CV	m	CV	curriculum vitae	m	Lebenslauf		m	बायोडाटा	सीवी	bāyoḍāṭā	سيرة ذاتية		sīra dhātiyya	резюме		rezyume	קורות חיים		korot khayim	
+apply	career	B1	verb	to apply (for a job)	apply	candidatar-se	se candidatar		申请	shēnqǐng	应聘	solicitar	presentarse		postuler	candidater		sich bewerben			आवेदन करना	अप्लाई करना	āvedan karnā	يتقدم (لوظيفة)	يقدم طلبا	yataqaddam	подавать заявление	откликаться	podavat' zayavlenie	להגיש מועמדות		lehagish mo'amadut	
+skill	career	B1	noun	skill		habilidade	competência	f	技能	jìnéng		habilidad	competencia	f	compétence		f	Fähigkeit	Kompetenz	f	कौशल	हुनर	kauśal	مهارة		mahāra	навык	умение	navyk	כישור	מיומנות	kishur	
+promotion	career	B1	noun	promotion		promoção		f	升职	shēngzhí	晋升	ascenso		m	promotion		f	Beförderung		f	पदोन्नति	प्रमोशन	padonnati	ترقية		tarqiya	повышение		povyshenie	קידום		kidum	
+resign	career	B1	verb	to resign	quit	pedir demissão	demitir-se		辞职	cízhí		dimitir	renunciar		démissionner			kündigen			इस्तीफ़ा देना		istīfā denā	يستقيل	استقال	yastaqīl	увольняться		uvol'nyat'sya	להתפטר		lehitpater	
+fire	career	B1	verb	to fire	dismiss|sack	demitir	mandar embora		解雇	jiěgù	开除	despedir			licencier	renvoyer		entlassen	feuern		नौकरी से निकालना		naukrī se nikālnā	يطرد	يفصل	yaṭrud	увольнять		uvol'nyat'	לפטר		lefater	
+contract	career	B1	noun	contract		contrato		m	合同	hétong		contrato		m	contrat		m	Vertrag		m	अनुबंध	कॉन्ट्रैक्ट	anubandh	عقد		ʿaqd	контракт	договор	kontrakt	חוזה		khoze	
+manager	career	B1	noun	manager		gerente		m	经理	jīnglǐ		gerente	director	m	directeur	manager|responsable	m	Manager	Leiter|Managerin	m	प्रबंधक	मैनेजर	prabandhak	مدير (قسم)	مسؤول	mudīr	менеджер	руководитель	menedzher	מנהל (מחלקה)	מנהלת	menahel	
+employee	career	B1	noun	employee		funcionário	funcionária|empregado	m	员工	yuángōng	职员	empleado	empleada	m	employé	salarié	m	Angestellter	Mitarbeiter	m	कर्मचारी		karmacārī	موظف	موظفة	muwaẓẓaf	сотрудник	работник	sotrudnik	עובד	עובדת	oved	
+department	career	B1	noun	department		departamento	setor	m	部门	bùmén		departamento		m	service	département	m	Abteilung		f	विभाग		vibhāg	قسم	إدارة	qism	отдел		otdel	מחלקה		makhlaka	
+work_overtime	career	B1	verb	to work overtime	do overtime	fazer hora extra			加班	jiābān		hacer horas extra			faire des heures supplémentaires			Überstunden machen			ओवरटाइम करना		ovarṭāim karnā	يعمل ساعات إضافية		yaʿmal sāʿāt iḍāfiyya	работать сверхурочно		rabotat' sverkhurochno	לעבוד שעות נוספות		la'avod sha'ot nosafot	
+full_time	career	B1	adj	full-time		em tempo integral			全职	quánzhí		a tiempo completo	jornada completa		à temps plein			Vollzeit			पूर्णकालिक	फ़ुल-टाइम	pūrṇkālik	دوام كامل		dawām kāmil	полный рабочий день	на полную ставку	polnyy rabochiy den'	משרה מלאה		misra mle'a	
+part_time	career	B1	adj	part-time		meio período	meio expediente		兼职	jiānzhí		a tiempo parcial	media jornada		à temps partiel			Teilzeit			अंशकालिक	पार्ट-टाइम	aṃśkālik	دوام جزئي		dawām juzʾī	неполный рабочий день	на полставки	nepolnyy rabochiy den'	משרה חלקית		misra khelkit	
+target	career	B1	noun	target	goal|objective	meta	objetivo	f	目标	mùbiāo		objetivo	meta	m	objectif	but	m	Ziel		n	लक्ष्य		lakṣya	هدف (عمل)	غاية	hadaf	цель		tsel'	יעד	מטרה	ya'ad	
+responsible	career	B1	adj	responsible	in charge	responsável			负责	fùzé		responsable	encargado		responsable			verantwortlich	zuständig		ज़िम्मेदार		zimmedār	مسؤول (عن)	مسؤولة	masʾūl	ответственный		otvetstvennyy	אחראי	אחראית	akhra'i	
+negotiate	career	B1	verb	to negotiate		negociar			谈判	tánpàn		negociar			négocier			verhandeln			बातचीत करना	मोलभाव करना	bātcīt karnā	يتفاوض		yatafāwaḍ	вести переговоры		vesti peregovory	לנהל משא ומתן		lenahel masa umatan	
+pay_rise	career	B1	noun	pay rise	raise	aumento de salário	aumento	m	加薪	jiāxīn		aumento de sueldo	subida de sueldo	m	augmentation de salaire	augmentation	f	Gehaltserhöhung		f	वेतन वृद्धि	इंक्रीमेंट	vetan vṛddhi	زيادة الراتب	علاوة	ziyādat ar-rātib	повышение зарплаты		povyshenie zarplaty	העלאה במשכורת	העלאה	ha'ala'a bamaskoret	
+career_path	career	B1	noun	career		carreira		f	事业	shìyè	职业生涯	carrera profesional	carrera	f	carrière		f	Karriere	Laufbahn	f	करियर		kariyar	مسيرة مهنية		masīra mihaniyya	карьера		kar'era	קריירה		karyera	
+leadership	career	B1	noun	leadership		liderança		f	领导力	lǐngdǎolì		liderazgo		m	leadership		m	Führung		f	नेतृत्व		netṛtva	قيادة		qiyāda	лидерство	руководство	liderstvo	מנהיגות		manhigut	
+remote_work	career	B1	verb	to work remotely	work from home	trabalhar remotamente	trabalhar de casa		远程办公	yuǎnchéng bàngōng		teletrabajar	trabajar desde casa		télétravailler	travailler à distance		im Homeoffice arbeiten	von zu Hause arbeiten		घर से काम करना		ghar se kām karnā	يعمل عن بعد	يعمل من البيت	yaʿmal ʿan buʿd	работать удалённо		rabotat' udalyonno	לעבוד מרחוק	לעבוד מהבית	la'avod merakhok	
+startup	career	B1	noun	start-up	startup	startup	empresa nova	f	创业公司	chuàngyè gōngsī		empresa emergente	startup	f	start-up	jeune pousse	f	Start-up		n	स्टार्टअप		sṭārṭap	شركة ناشئة		sharika nāshiʾa	стартап		startap	סטארט-אפ	הזנק	start-ap	
+university	education	B1	noun	university	college	universidade	faculdade	f	大学	dàxué		universidad		f	université	fac	f	Universität	Uni|Hochschule	f	विश्वविद्यालय	यूनिवर्सिटी	viśvavidyālay	جامعة		jāmiʿa	университет	вуз	universitet	אוניברסיטה		universita	
+degree	education	B1	noun	degree	diploma	diploma	graduação	m	学位	xuéwèi	文凭	título	carrera	m	diplôme		m	Abschluss	Diplom	m	डिग्री	उपाधि	ḍigrī	شهادة	درجة جامعية	shahāda	диплом	степень	diplom	תואר		to'ar	
+subject	education	B1	noun	subject		matéria	disciplina	f	科目	kēmù		asignatura	materia	f	matière		f	Fach		n	विषय		viṣay	مادة دراسية	مادة	mādda dirāsiyya	предмет		predmet	מקצוע (לימוד)	נושא	miktso'a	
+lecture	education	B1	noun	lecture	talk	palestra	aula expositiva	f	讲座	jiǎngzuò		clase magistral	conferencia	f	cours magistral	conférence	m	Vorlesung	Vortrag	f	व्याख्यान	लेक्चर	vyākhyān	محاضرة		muḥāḍara	лекция		lektsiya	הרצאה		hartsa'a	
+professor	education	B1	noun	professor	lecturer	professor universitário		m	教授	jiàoshòu		catedrático	profesor	m	professeur d'université	professeur	m	Professor	Professorin	m	प्रोफ़ेसर	प्राध्यापक	profesar	أستاذ جامعي	بروفيسور	ustādh jāmiʿī	профессор		professor	פרופסור		profesor	
+grade	education	B1	noun	grade	mark	nota		f	成绩	chéngjì	分数	nota	calificación	f	note		f	Note		f	अंक	ग्रेड	aṅk	علامة	درجة	ʿalāma	оценка		otsenka	ציון		tsiyun	
+pass_exam	education	B1	verb	to pass (an exam)	pass	passar	ser aprovado		通过	tōngguò	考 过	aprobar			réussir (un examen)	réussir		bestehen			पास होना	उत्तीर्ण होना	pās honā	ينجح (في امتحان)	ينجح	yanjaḥ	сдать (экзамен)	сдать	sdat' (ekzamen)	לעבור (מבחן)	לעבור	la'avor	
+fail_exam	education	B1	verb	to fail (an exam)	fail	reprovar	ser reprovado		不及格	bù jígé	没 考 过	suspender	reprobar		échouer (à un examen)	rater		durchfallen			फ़ेल होना	अनुत्तीर्ण होना	fel honā	يرسب	رسب	yarsub	провалить (экзамен)	не сдать	provalit' (ekzamen)	להיכשל		lehikashel	
+scholarship	education	B1	noun	scholarship		bolsa de estudos	bolsa	f	奖学金	jiǎngxuéjīn		beca		f	bourse		f	Stipendium		n	छात्रवृत्ति	वज़ीफ़ा	chātravṛtti	منحة دراسية	منحة	minḥa dirāsiyya	стипендия		stipendiya	מלגה		milga	
+library	education	B1	noun	library		biblioteca		f	图书馆	túshūguǎn		biblioteca		f	bibliothèque		f	Bibliothek		f	पुस्तकालय	लाइब्रेरी	pustakālay	مكتبة		maktaba	библиотека		biblioteka	ספרייה		sifriya	
+dictionary	education	B1	noun	dictionary		dicionário		m	词典	cídiǎn	字典	diccionario		m	dictionnaire		m	Wörterbuch		n	शब्दकोश		śabdkoś	قاموس	معجم	qāmūs	словарь		slovar'	מילון		milon	
+notebook	education	B1	noun	notebook		caderno		m	笔记本	bǐjìběn		cuaderno		m	cahier		m	Heft		n	कॉपी	नोटबुक	kôpī	دفتر		daftar	тетрадь		tetrad'	מחברת		makhberet	
+pen	education	B1	noun	pen		caneta		f	笔	bǐ	钢笔	bolígrafo	boli|pluma	m	stylo		m	Kugelschreiber	Stift|Kuli	m	पेन	क़लम	pen	قلم		qalam	ручка		ruchka	עט		et	
+maths	education	B1	noun	maths	mathematics|math	matemática		f	数学	shùxué		matemáticas	mates	fp	mathématiques	maths	fp	Mathematik	Mathe	f	गणित		gaṇit	رياضيات		riyāḍiyyāt	математика		matematika	מתמטיקה		matematika	
+knowledge	education	B1	noun	knowledge		conhecimento	saber	m	知识	zhīshí		conocimiento	conocimientos	m	connaissances	savoir	fp	Wissen	Kenntnisse	n	ज्ञान		jñān	معرفة	علم	maʿrifa	знания		znaniya	ידע		yeda	
+learn_by_heart	education	B1	verb	to learn by heart	memorise|memorize	decorar	memorizar		背	bèi	背诵	aprender de memoria	memorizar		apprendre par cœur	mémoriser		auswendig lernen			रटना	याद करना	raṭnā	يحفظ عن ظهر قلب	يحفظ	yaḥfaẓ ʿan ẓahr qalb	учить наизусть		uchit' naizust'	לשנן	ללמוד בעל פה	leshanen	
+graduate	education	B1	verb	to graduate		formar-se	se formar		毕业	bìyè		graduarse	licenciarse		obtenir son diplôme			den Abschluss machen			स्नातक होना	पढ़ाई पूरी करना	snātak honā	يتخرج	تخرج	yatakharraj	окончить		okonchit'	לסיים את הלימודים		lesayem et halimudim	
+enrol	education	B1	verb	to enrol	enroll|sign up	matricular-se	se matricular|se inscrever		报名	bàomíng	注册	matricularse	inscribirse		s'inscrire			sich einschreiben	sich anmelden		दाख़िला लेना	नाम लिखवाना	dākhilā lenā	يسجّل	يلتحق	yusajjil	записаться	поступить	zapisat'sya	להירשם		lehirashem	
+course	education	B1	noun	course		curso		m	课程	kèchéng		curso		m	cours	formation	m	Kurs		m	पाठ्यक्रम	कोर्स	pāṭhyakram	دورة	مقرر	dawra	курс		kurs	קורס		kurs	
+semester	education	B1	noun	semester	term	semestre		m	学期	xuéqī		semestre	cuatrimestre	m	semestre		m	Semester		n	सत्र	सेमेस्टर	satra	فصل دراسي (مدة)	ترم	faṣl dirāsī	семестр		semestr	סמסטר		semester	
+explain	education	B1	verb	to explain		explicar			解释	jiěshì	讲解	explicar			expliquer			erklären			समझाना		samjhānā	يشرح	شرح	yashraḥ	объяснять		obyasnyat'	להסביר		lehasbir	
+mistake	education	B1	noun	mistake	error	erro		m	错误	cuòwù		error	fallo	m	erreur	faute	f	Fehler		m	ग़लती	भूल	ġaltī	خطأ (غلطة)	غلطة	khaṭaʾ	ошибка		oshibka	טעות		ta'ut	
+channel	media	B1	noun	channel		canal		m	频道	píndào		canal		m	chaîne		f	Sender	Kanal	m	चैनल		cainal	قناة		qanāh	канал		kanal	ערוץ		aruts	
+programme	media	B1	noun	programme	program|show	programa		m	节目	jiémù		programa		m	émission	programme	f	Sendung	Programm	f	कार्यक्रम (टीवी)	प्रोग्राम	kāryakram	برنامج		barnāmaj	передача	программа	peredacha	תוכנית		tokhnit	
+advert	media	B1	noun	advert	advertisement|ad|commercial	anúncio	propaganda|comercial	m	广告	guǎnggào		anuncio		m	publicité	pub	f	Werbung	Anzeige	f	विज्ञापन		vijñāpan	إعلان		iʿlān	реклама		reklama	פרסומת		pirsomet	
+social_media	media	B1	noun	social media	social networks	redes sociais		fp	社交媒体	shèjiāo méitǐ		redes sociales		fp	réseaux sociaux		mp	soziale Medien		np	सोशल मीडिया		sośal mīḍiyā	وسائل التواصل الاجتماعي	السوشيال ميديا	wasāʾil at-tawāṣul al-ijtimāʿī	соцсети	социальные сети	sotsseti	רשתות חברתיות		reshatot khevratiyot	
+post_online	media	B1	verb	to post	share|publish	postar	publicar		发	fā	发布	publicar	compartir		publier	partager		posten	teilen		पोस्ट करना	साझा करना	posṭ karnā	ينشر	نشر	yanshur	публиковать	выкладывать	publikovat'	לפרסם	לשתף	lefarsem	
+follower	media	B1	noun	follower		seguidor	seguidora	m	粉丝	fěnsī		seguidor	seguidora	m	abonné	abonnée	m	Follower		m	फ़ॉलोअर	अनुयायी	fôloar	متابع	متابعة	mutābiʿ	подписчик		podpischik	עוקב	עוקבת	okev	
+podcast	media	B1	noun	podcast		podcast		m	播客	bōkè		pódcast	podcast	m	podcast		m	Podcast		m	पॉडकास्ट		pôḍkāsṭ	بودكاست		būdkāst	подкаст		podkast	פודקאסט		podkast	
+broadcast	media	B1	verb	to broadcast	air	transmitir			播出	bōchū	播放	emitir	transmitir		diffuser			senden	ausstrahlen		प्रसारित करना		prasārit karnā	يبث	بث	yabuthth	транслировать	показывать	translirovat'	לשדר		leshader	
+live_tv	media	B1	adv	live (on air)	live	ao vivo			直播	zhíbō		en directo	en vivo		en direct			live			सीधा प्रसारण	लाइव	sīdhā prasāraṇ	على الهواء مباشرة	مباشر	ʿalā l-hawāʾ mubāsharatan	в прямом эфире		v pryamom efire	בשידור חי	לייב	beshidur khay	
+fake_news	media	B1	noun	fake news	false news	notícia falsa	fake news	f	假新闻	jiǎ xīnwén		noticias falsas	bulos	fp	fausses informations	infox	fp	Falschmeldungen	Fake News	fp	झूठी ख़बरें	फ़ेक न्यूज़	jhūṭhī khabrẽ	أخبار كاذبة	أخبار مزيفة	akhbār kādhiba	фейковые новости	фейки	feykovye novosti	חדשות כזב	פייק ניוז	khadshot kazav	
+source	media	B1	noun	source		fonte		f	来源	láiyuán	出处	fuente		f	source		f	Quelle		f	स्रोत		srot	مصدر		maṣdar	источник		istochnik	מקור		makor	
+audience	media	B1	noun	audience	viewers	audiência	público|plateia	f	观众	guānzhòng		audiencia	público	f	public	audience	m	Publikum	Zuschauer	n	दर्शक		darśak	جمهور	مشاهدون	jumhūr	аудитория	зрители	auditoriya	קהל	צופים	kahal	
+celebrity	media	B1	noun	celebrity	star|famous person	celebridade	famoso	f	明星	míngxīng	名人	famoso	celebridad	m	célébrité	star	f	Promi	Star	m	मशहूर हस्ती	सेलिब्रिटी	maśhūr hastī	مشهور	نجم	mashhūr	знаменитость	звезда	znamenitost'	סלבריטי	מפורסם	selebriti	
+magazine	media	B1	noun	magazine		revista		f	杂志	zázhì		revista		f	magazine		m	Zeitschrift	Magazin	f	पत्रिका		patrikā	مجلة		majalla	журнал		zhurnal	מגזין	כתב עת	magazin	
+radio	media	B1	noun	radio		rádio		m	收音机	shōuyīnjī	广播	radio		f	radio		f	Radio		n	रेडियो		reḍiyo	راديو	إذاعة	rādiyū	радио		radio	רדיו		radyo	
+camera	media	B1	noun	camera		câmera		f	相机	xiàngjī	摄像机	cámara		f	appareil photo	caméra	m	Kamera		f	कैमरा		kaimrā	كاميرا		kāmīrā	фотоаппарат	камера	fotoapparat	מצלמה		matslema	
+episode	media	B1	noun	episode		episódio		m	集	jí		episodio	capítulo	m	épisode		m	Folge	Episode	f	एपिसोड	कड़ी	episoḍ	حلقة		ḥalqa	серия	эпизод	seriya	פרק		perek	
+trailer	media	B1	noun	trailer		trailer		m	预告片	yùgàopiàn		tráiler		m	bande-annonce		f	Trailer		m	ट्रेलर		ṭrelar	إعلان الفيلم	تريلر	iʿlān al-film	трейлер		treyler	טריילר		treyler	
+review	media	B1	noun	review		crítica	resenha	f	评论	pínglùn	影评	reseña	crítica	f	critique	avis	f	Kritik	Rezension	f	समीक्षा	रिव्यू	samīkṣā	مراجعة	نقد	murājaʿa	рецензия	отзыв	retsenziya	ביקורת		bikoret	
+comment	media	B1	verb	to comment	leave a comment	comentar			留言	liúyán		comentar			commenter			kommentieren			टिप्पणी करना	कमेंट करना	ṭippaṇī karnā	يعلّق	علق	yuʿalliq	комментировать		kommentirovat'	להגיב		lehagiv	
+subscribe	media	B1	verb	to subscribe	follow	se inscrever	assinar		订阅	dìngyuè	关注	suscribirse	seguir		s'abonner			abonnieren			सब्सक्राइब करना		sabskrāib karnā	يشترك	اشترك	yashtarik	подписываться		podpisyvat'sya	להירשם (לערוץ)	לעקוב	lehirashem	
+go_viral	media	B1	verb	to go viral		viralizar			走红	zǒuhóng	爆红	hacerse viral			devenir viral	faire le buzz		viral gehen			वायरल होना		vāyral honā	ينتشر بسرعة	ينتشر	yantashir bi-surʿa	стать вирусным		stat' virusnym	להפוך לוויראלי		lahafokh leviral	
+pollution	ecology	B1	noun	pollution		poluição		f	污染	wūrǎn		contaminación		f	pollution		f	Verschmutzung	Umweltverschmutzung	f	प्रदूषण		pradūṣaṇ	تلوث		talawwuth	загрязнение		zagryaznenie	זיהום		zihum	
+climate	ecology	B1	noun	climate		clima		m	气候	qìhòu		clima		m	climat		m	Klima		n	जलवायु		jalvāyu	مناخ		munākh	климат		klimat	אקלים		aklim	
+climate_change	ecology	B1	noun	climate change	global warming	mudança climática	aquecimento global	f	气候变化	qìhòu biànhuà		cambio climático		m	changement climatique	réchauffement climatique	m	Klimawandel		m	जलवायु परिवर्तन		jalvāyu parivartan	تغير المناخ	الاحتباس الحراري	taghayyur al-munākh	изменение климата	глобальное потепление	izmenenie klimata	שינוי אקלים	התחממות גלובלית	shinui aklim	
+recycle	ecology	B1	verb	to recycle		reciclar			回收	huíshōu		reciclar			recycler			recyceln			पुनर्चक्रण करना	रीसायकल करना	punarcakraṇ karnā	يعيد التدوير		yuʿīd at-tadwīr	перерабатывать		pererabatyvat'	למחזר		lemakhzer	
+plastic	ecology	B1	noun	plastic		plástico		m	塑料	sùliào		plástico		m	plastique		m	Plastik		n	प्लास्टिक		plāsṭik	بلاستيك		blāstīk	пластик		plastik	פלסטיק		plastik	
+waste	ecology	B1	verb	to waste		desperdiçar			浪费	làngfèi		desperdiciar	malgastar		gaspiller			verschwenden			बर्बाद करना		barbād karnā	يهدر	يضيع	yuhdir	тратить впустую		tratit' vpustuyu	לבזבז		levazbez	
+energy	ecology	B1	noun	energy		energia		f	能源	néngyuán		energía		f	énergie		f	Energie		f	ऊर्जा		ūrjā	طاقة		ṭāqa	энергия		energiya	אנרגיה		energya	
+solar_power	ecology	B1	noun	solar energy	solar power	energia solar		f	太阳能	tàiyángnéng		energía solar		f	énergie solaire		f	Solarenergie		f	सौर ऊर्जा		saur ūrjā	طاقة شمسية		ṭāqa shamsiyya	солнечная энергия		solnechnaya energiya	אנרגיה סולארית		energya solarit	
+wind_power	ecology	B1	noun	wind energy	wind power	energia eólica		f	风能	fēngnéng		energía eólica		f	énergie éolienne		f	Windenergie		f	पवन ऊर्जा		pavan ūrjā	طاقة الرياح		ṭāqat ar-riyāḥ	энергия ветра		energiya vetra	אנרגיית רוח		energyat ru'akh	
+resource	ecology	B1	noun	resource		recurso		m	资源	zīyuán		recurso		m	ressource		f	Ressource		f	संसाधन		sansādhan	مورد	موارد	mawrid	ресурс		resurs	משאב		mash'av	
+protect	ecology	B1	verb	to protect		proteger			保护	bǎohù		proteger			protéger			schützen			रक्षा करना	बचाना	rakṣā karnā	يحمي	حمى	yaḥmī	защищать		zashchishchat'	להגן		lehagen	
+species	ecology	B1	noun	species		espécie		f	物种	wùzhǒng		especie		f	espèce		f	Art		f	प्रजाति		prajāti	نوع	فصيلة	nawʿ	вид		vid	מין (בטבע)	מינים	min	
+extinct	ecology	B1	adj	extinct		extinto			灭绝	mièjué		extinto	extinguido		disparu	éteint		ausgestorben			विलुप्त		vilupt	منقرض		munqariḍ	вымерший		vymershiy	נכחד		nikhkhad	
+drought	ecology	B1	noun	drought		seca		f	干旱	gānhàn		sequía		f	sécheresse		f	Dürre		f	सूखा		sūkhā	جفاف		jafāf	засуха		zasukha	בצורת		batsoret	
+flood	ecology	B1	noun	flood		enchente	inundação	f	洪水	hóngshuǐ		inundación		f	inondation		f	Überschwemmung	Hochwasser	f	बाढ़		bāṛh	فيضان		fayaḍān	наводнение		navodnenie	שיטפון		shitafon	
+ocean	ecology	B1	noun	ocean		oceano		m	海洋	hǎiyáng		océano		m	océan		m	Ozean		m	महासागर		mahāsāgar	محيط		muḥīṭ	океан		okean	אוקיינוס		okyanos	
+carbon	ecology	B1	noun	carbon emissions	emissions	emissões de carbono	emissões	fp	碳排放	tàn páifàng		emisiones de carbono	emisiones	fp	émissions de carbone	émissions	fp	CO2-Emissionen	Emissionen	fp	कार्बन उत्सर्जन	उत्सर्जन	kārban utsarjan	انبعاثات الكربون	انبعاثات	inbiʿāthāt al-karbūn	выбросы углерода	выбросы	vybrosy ugleroda	פליטות פחמן	פליטות	plitot pakhman	
+sustainable	ecology	B1	adj	sustainable		sustentável			可持续	kěchíxù		sostenible			durable			nachhaltig			टिकाऊ	सतत	ṭikāū	مستدام		mustadām	устойчивый		ustoychivyy	בר-קיימא		bar-kayama	
+deforestation	ecology	B1	noun	deforestation		desmatamento		m	砍伐森林	kǎnfá sēnlín		deforestación		f	déforestation		f	Abholzung		f	वनों की कटाई		vanõ kī kaṭāī	إزالة الغابات		izālat al-ghābāt	вырубка лесов		vyrubka lesov	בירוא יערות		bi'ur ya'arot	
+public_transport	ecology	B1	noun	public transport	public transportation	transporte público		m	公共交通	gōnggòng jiāotōng		transporte público		m	transports en commun		mp	öffentliche Verkehrsmittel		np	सार्वजनिक परिवहन		sārvajanik parivahan	النقل العام	المواصلات العامة	an-naql al-ʿāmm	общественный транспорт		obshchestvennyy transport	תחבורה ציבורית		takhbura tsiburit	
+electric_car	ecology	B1	noun	electric car		carro elétrico		m	电动车	diàndòngchē		coche eléctrico		m	voiture électrique		f	Elektroauto		n	इलेक्ट्रिक कार		ilekṭrik kār	سيارة كهربائية		sayyāra kahrabāʾiyya	электромобиль		elektromobil'	מכונית חשמלית	רכב חשמלי	mekhonit khashmalit	
+save_energy	ecology	B1	verb	to save (energy, water)	save	economizar	poupar		节约	jiéyuē	节省	ahorrar (energía, agua)	ahorrar		économiser (énergie, eau)	économiser		sparen (Energie, Wasser)	sparen		बचाना (ऊर्जा, पानी)	बचत करना	bacānā	يوفّر (طاقة، ماء)	يوفر	yuwaffir	экономить (энергию, воду)	экономить	ekonomit' (energiyu, vodu)	לחסוך (אנרגיה, מים)	לחסוך	lakhsokh	
+boyfriend	relationships	B1	noun	boyfriend		namorado		m	男朋友	nánpéngyou		novio		m	petit ami	copain	m	Freund (Partner)	fester Freund	m	बॉयफ़्रेंड	प्रेमी	bôyfreṇḍ	صديق (حبيب)	حبيب	ḥabīb	парень		paren'	חבר (בן זוג)	בן זוג	khaver	
+girlfriend	relationships	B1	noun	girlfriend		namorada		f	女朋友	nǚpéngyou		novia		f	petite amie	copine	f	Freundin (Partnerin)	feste Freundin	f	गर्लफ़्रेंड	प्रेमिका	garlfreṇḍ	صديقة (حبيبة)	حبيبة	ḥabība	девушка (подруга)	девушка	devushka (podruga)	חברה (בת זוג)	בת זוג	khavera	
+partner	relationships	B1	noun	partner		parceiro	companheiro|parceira	m	伴侣	bànlǚ	对象	pareja		f	partenaire	conjoint	m	Partner	Partnerin	m	साथी	जीवनसाथी	sāthī	شريك	شريكة	sharīk	партнёр		partnyor	בן זוג	בת זוג	ben zug	
+get_married	relationships	B1	verb	to get married	marry	casar-se	casar		结婚	jiéhūn		casarse			se marier			heiraten			शादी करना		śādī karnā	يتزوج	تزوج	yatazawwaj	пожениться	жениться|выйти замуж	pozhenit'sya	להתחתן		lehitkhaten	
+divorce	relationships	B1	verb	to get divorced	divorce	divorciar-se	se divorciar		离婚	líhūn		divorciarse			divorcer			sich scheiden lassen			तलाक़ लेना		talāq lenā	يطلّق	طلق	yuṭalliq	разводиться		razvodit'sya	להתגרש		lehitgaresh	
+break_up	relationships	B1	verb	to break up	split up	separar-se	terminar|terminar o namoro		分手	fēnshǒu		romper	separarse		rompre	se séparer		Schluss machen	sich trennen		रिश्ता तोड़ना	अलग होना	riśtā toṛnā	ينفصل	انفصل	yanfaṣil	расстаться		rasstat'sya	להיפרד		lehipared	
+fall_in_love	relationships	B1	verb	to fall in love		apaixonar-se	se apaixonar		爱上	àishàng	恋爱	enamorarse			tomber amoureux			sich verlieben			प्यार हो जाना		pyār ho jānā	يقع في الحب		yaqaʿ fī l-ḥubb	влюбиться		vlyubit'sya	להתאהב		lehit'ahev	
+trust	relationships	B1	verb	to trust		confiar			信任	xìnrèn		confiar			faire confiance			vertrauen			भरोसा करना	विश्वास करना	bharosā karnā	يثق	وثق	yathiq	доверять		doveryat'	לסמוך	לבטוח	lismokh	
+argue	relationships	B1	verb	to argue	have an argument	discutir	brigar		吵架	chǎojià		discutir	pelearse		se disputer			streiten	sich streiten		झगड़ना	बहस करना	jhagaṛnā	يتشاجر	يتجادل	yatashājar	ссориться	спорить	ssorit'sya	לריב	להתווכח	lariv	
+apologise	relationships	B1	verb	to apologise	apologize|say sorry	pedir desculpas	desculpar-se		道歉	dàoqiàn		pedir perdón	disculparse		s'excuser	demander pardon		sich entschuldigen			माफ़ी माँगना		māfī mā̃gnā	يعتذر	اعتذر	yaʿtadhir	извиняться		izvinyat'sya	להתנצל		lehitnatsel	
+forgive	relationships	B1	verb	to forgive		perdoar			原谅	yuánliàng		perdonar			pardonner			verzeihen	vergeben		माफ़ करना		māf karnā	يسامح	سامح	yusāmiḥ	прощать		proshchat'	לסלוח		lislo'akh	
+jealous	relationships	B1	adj	jealous		ciumento	com ciúmes		嫉妒	jídù	吃醋	celoso	celosa		jaloux	jalouse		eifersüchtig			जलन वाला	ईर्ष्यालु	jalan vālā	غيور		ghayūr	ревнивый		revnivyy	קנאי	מקנא	kana'i	
+lonely	relationships	B1	adj	lonely		solitário	sozinho		孤独	gūdú	寂寞	solo	sola		seul	seule		einsam			अकेला		akelā	وحيد	وحيدة	waḥīd	одинокий		odinokiy	בודד	בודדה	boded	
+respect	relationships	B1	verb	to respect		respeitar			尊重	zūnzhòng		respetar			respecter			respektieren			इज़्ज़त करना	सम्मान करना	izzat karnā	يحترم	احترم	yaḥtarim	уважать		uvazhat'	לכבד		lekhabed	
+support	relationships	B1	verb	to support		apoiar			支持	zhīchí		apoyar			soutenir			unterstützen			साथ देना	समर्थन करना	sāth denā	يدعم	دعم	yadʿam	поддерживать		podderzhivat'	לתמוך		litmokh	
+relative	relationships	B1	noun	relative	relation	parente		m	亲戚	qīnqi		pariente	familiar	m	parent	proche	m	Verwandter	Verwandte	m	रिश्तेदार		riśtedār	قريب (من العائلة)	قريبة	qarīb	родственник		rodstvennik	קרוב משפחה	קרובת משפחה	karov mishpakha	
+best_friend	relationships	B1	noun	best friend		melhor amigo	melhor amiga	m	最好的朋友	zuì hǎo de péngyou	好朋友	mejor amigo	mejor amiga	m	meilleur ami	meilleure amie	m	bester Freund	beste Freundin	m	सबसे अच्छा दोस्त	पक्का दोस्त	sabse acchā dost	أعز صديق	أعز صديقة	aʿazz ṣadīq	лучший друг	лучшая подруга	luchshiy drug	חבר הכי טוב	חברה הכי טובה	khaver hakhi tov	
+honest	relationships	B1	adj	honest		honesto	sincero		诚实	chéngshí		honesto	sincero		honnête			ehrlich			ईमानदार		īmāndār	صادق	أمين	ṣādiq	честный		chestnyy	כן	ישר	ken	
+promise	relationships	B1	verb	to promise		prometer			答应	dāying	保证	prometer			promettre			versprechen			वादा करना		vādā karnā	يعد	وعد	yaʿid	обещать		obeshchat'	להבטיח		lehavti'akh	
+care_about	relationships	B1	verb	to care about	care for	importar-se com	se importar com		关心	guānxīn		preocuparse por	cuidar		tenir à	prendre soin de		sich kümmern um			परवाह करना	ख़याल रखना	parvāh karnā	يهتم بـ	يعتني	yahtamm bi-	заботиться		zabotit'sya	לדאוג ל-	אכפת	lid'og le-	
+engaged	relationships	B1	adj	engaged		noivo	noiva		订婚	dìnghūn		prometido	comprometido		fiancé	fiancée		verlobt			सगाई हुई	मँगनी हुई	sagāī huī	مخطوب	مخطوبة	makhṭūb	помолвлен	обручён	pomolvlen	מאורס	מאורסת	me'oras	
+anniversary	relationships	B1	noun	anniversary		aniversário de casamento		m	纪念日	jìniànrì		aniversario		m	anniversaire de mariage	anniversaire	m	Jahrestag		m	सालगिरह (शादी की)	वर्षगाँठ	sālgirah	ذكرى سنوية		dhikrā sanawiyya	годовщина		godovshchina	יום נישואין	יום שנה	yom nisu'in	
+save_money	finance	B1	verb	to save (money)	save	poupar	economizar|guardar dinheiro		存钱	cún qián	攒 钱	ahorrar (dinero)	ahorrar		économiser (de l'argent)	épargner		sparen (Geld)	Geld sparen		पैसे बचाना	बचत करना	paise bacānā	يدّخر	يوفر المال	yaddakhir	копить (деньги)	экономить	kopit' (den'gi)	לחסוך (כסף)	לחסוך כסף	lakhsokh	
+spend	finance	B1	verb	to spend (money)	spend	gastar			花钱	huāqián		gastar			dépenser			ausgeben			ख़र्च करना		kharc karnā	ينفق	يصرف	yunfiq	тратить		tratit'	להוציא (כסף)	לבזבז	lehotsi	
+loan	finance	B1	noun	loan		empréstimo		m	贷款	dàikuǎn		préstamo		m	prêt		m	Kredit	Darlehen	m	क़र्ज़	लोन	qarz	قرض		qarḍ	кредит	заём	kredit	הלוואה		halva'a	
+debt	finance	B1	noun	debt		dívida		f	债	zhài	欠款	deuda		f	dette		f	Schulden		fp	उधार	कर्ज़ा	udhār	دين		dayn	долг		dolg	חוב		khov	
+borrow	finance	B1	verb	to borrow		pegar emprestado			借	jiè		pedir prestado			emprunter			leihen	ausleihen		उधार लेना		udhār lenā	يستعير	يقترض	yastaʿīr	брать в долг	занимать	brat' v dolg	ללוות	לשאול	lilvot	
+lend	finance	B1	verb	to lend		emprestar			借给	jiègěi		prestar			prêter			verleihen	leihen		उधार देना		udhār denā	يقرض	يعير	yuqriḍ	одалживать	давать в долг	odalzhivat'	להלוות	להשאיל	lehalvot	
+budget	finance	B1	noun	budget		orçamento		m	预算	yùsuàn		presupuesto		m	budget		m	Budget		n	बजट		bajaṭ	ميزانية		mīzāniyya	бюджет		byudzhet	תקציב		taktsiv	
+account	finance	B1	noun	bank account	account	conta bancária		f	账户	zhànghù		cuenta bancaria	cuenta	f	compte bancaire	compte	m	Bankkonto	Konto	n	बैंक खाता	खाता	baiṅk khātā	حساب مصرفي	حساب	ḥisāb maṣrifī	банковский счёт	счёт	bankovskiy schyot	חשבון בנק	חשבון	kheshbon bank	
+interest_money	finance	B1	noun	interest (on money)	interest	juros		mp	利息	lìxī		interés (dinero)	intereses	m	intérêt (argent)	intérêts	m	Zinsen		mp	ब्याज		byāj	فائدة (مالية)	فوائد	fāʾida	проценты (деньги)	проценты	protsenty (den'gi)	ריבית		ribit	
+tax	finance	B1	noun	tax		imposto		m	税	shuì		impuesto		m	impôt	taxe	m	Steuer		f	कर	टैक्स	kar	ضريبة		ḍarība	налог		nalog	מס		mas	
+invest	finance	B1	verb	to invest		investir			投资	tóuzī		invertir			investir			investieren			निवेश करना		niveś karnā	يستثمر	استثمر	yastathmir	инвестировать	вкладывать	investirovat'	להשקיע		lehashki'a	
+coin	finance	B1	noun	coin		moeda		f	硬币	yìngbì		moneda		f	pièce		f	Münze		f	सिक्का		sikkā	عملة معدنية	قطعة نقدية	ʿumla maʿdiniyya	монета		moneta	מטבע		matbe'a	
+cash	finance	B1	noun	cash		dinheiro vivo	dinheiro em espécie	m	现金	xiànjīn		efectivo	dinero en efectivo	m	espèces	liquide	fp	Bargeld		n	नक़द	कैश	naqad	نقدا	كاش	naqdan	наличные		nalichnye	מזומן	כסף מזומן	mezuman	
+receipt	finance	B1	noun	receipt		recibo	nota fiscal	m	收据	shōujù	小票	recibo	ticket	m	reçu	ticket de caisse	m	Quittung	Kassenbon	f	रसीद		rasīd	إيصال		īṣāl	чек	квитанция	chek	קבלה		kabala	
+insurance	finance	B1	noun	insurance		seguro		m	保险	bǎoxiǎn		seguro		m	assurance		f	Versicherung		f	बीमा		bīmā	تأمين		taʾmīn	страховка	страхование	strakhovka	ביטוח		bitu'akh	
+rent	finance	B1	noun	rent		aluguel		m	房租	fángzū		alquiler		m	loyer		m	Miete		f	किराया		kirāyā	إيجار		ījār	аренда	квартплата	arenda	שכר דירה		skhar dira	
+afford	finance	B1	verb	to afford		ter dinheiro para	poder pagar		买得起	mǎi de qǐ		permitirse	poder pagar		avoir les moyens			sich leisten			ख़र्च उठा पाना		kharc uṭhā pānā	يقدر على دفع	يستطيع شراء	yaqdir ʿalā dafʿ	позволить себе		pozvolit' sebe	להרשות לעצמו	לעמוד בהוצאה	leharshot le'atsmo	
+income	finance	B1	noun	income		renda	rendimento	f	收入	shōurù		ingresos		mp	revenu	revenus	m	Einkommen		n	आमदनी	आय	āmdanī	دخل		dakhl	доход		dokhod	הכנסה		hakhnasa	
+rich	finance	B1	adj	rich	wealthy	rico			有钱	yǒuqián	富	rico	rica		riche			reich			अमीर	धनी	amīr	غني	غنية	ghanī	богатый		bogatyy	עשיר	עשירה	ashir	
+poor	finance	B1	adj	poor		pobre			穷	qióng		pobre			pauvre			arm			ग़रीब		ġarīb	فقير	فقيرة	faqīr	бедный		bednyy	עני	ענייה	ani	
+cost	finance	B1	verb	to cost		custar			花费	huāfèi		costar			coûter			kosten			दाम होना	क़ीमत होना	dām honā	يكلّف	كلف	yukallif	стоить		stoit'	לעלות (מחיר)	עולה	la'alot	
+atm	finance	B1	noun	cash machine	ATM	caixa eletrônico	multibanco	m	取款机	qǔkuǎnjī		cajero automático	cajero	m	distributeur	DAB	m	Geldautomat		m	एटीएम		eṭīem	صراف آلي		ṣarrāf ālī	банкомат		bankomat	כספומט		kaspomat	
+scientist	science	B2	noun	scientist	researcher	cientista	pesquisador	m	科学家	kēxuéjiā		científico	investigador	m	scientifique	chercheur	m	Wissenschaftler	Forscher	m	वैज्ञानिक		vaijñānik	عالم	باحث	ʿālim	учёный	исследователь	uchyonyy	מדען	מדענית	mada'an	
+laboratory	science	B2	noun	laboratory	lab	laboratório		m	实验室	shíyànshì		laboratorio		m	laboratoire	labo	m	Labor		n	प्रयोगशाला	लैब	prayogśālā	مختبر	معمل	mukhtabar	лаборатория		laboratoriya	מעבדה		ma'abada	
+experiment	science	B2	noun	experiment		experimento	experiência	m	实验	shíyàn		experimento		m	expérience scientifique	expérimentation	f	Experiment	Versuch	n	प्रयोग		prayog	تجربة علمية	تجربة	tajriba ʿilmiyya	эксперимент	опыт	eksperiment	ניסוי		nisui	
+discovery	science	B2	noun	discovery		descoberta		f	发现	fāxiàn		descubrimiento		m	découverte		f	Entdeckung		f	खोज		khoj	اكتشاف		iktishāf	открытие		otkrytie	תגלית		taglit	
+theory	science	B2	noun	theory		teoria		f	理论	lǐlùn		teoría		f	théorie		f	Theorie		f	सिद्धांत		siddhānt	نظرية		naẓariyya	теория		teoriya	תאוריה		te'orya	
+evidence	science	B2	noun	evidence	proof	evidência	prova	f	证据	zhèngjù		pruebas	evidencia	fp	preuve	preuves	f	Beweis	Beweise	m	सबूत	प्रमाण	sabūt	دليل	أدلة	dalīl	доказательство	доказательства	dokazatel'stvo	ראיה	הוכחה	re'aya	
+hypothesis	science	B2	noun	hypothesis		hipótese		f	假设	jiǎshè		hipótesis		f	hypothèse		f	Hypothese		f	परिकल्पना		parikalpanā	فرضية		farḍiyya	гипотеза		gipoteza	השערה		hash'ara	
+analyse	science	B2	verb	to analyse	analyze	analisar			分析	fēnxī		analizar			analyser			analysieren			विश्लेषण करना		viśleṣaṇ karnā	يحلل	حلل	yuḥallil	анализировать		analizirovat'	לנתח		lenate'akh	
+measure	science	B2	verb	to measure		medir			测量	cèliáng		medir			mesurer			messen			मापना		māpnā	يقيس	قاس	yaqīs	измерять		izmeryat'	למדוד (כמות)	למדוד	limdod	
+sample	science	B2	noun	sample		amostra		f	样本	yàngběn		muestra		f	échantillon		m	Probe		f	नमूना		namūnā	عينة		ʿayyina	образец	проба	obrazets	דגימה		dgima	
+vaccine	science	B2	noun	vaccine		vacina		f	疫苗	yìmiáo		vacuna		f	vaccin		m	Impfstoff		m	टीका	वैक्सीन	ṭīkā	لقاح		liqāḥ	вакцина		vaktsina	חיסון		khisun	
+virus	science	B2	noun	virus		vírus		m	病毒	bìngdú		virus		m	virus		m	Virus		n	वायरस	विषाणु	vāyras	فيروس		fayrūs	вирус		virus	נגיף	וירוס	nagif	
+gene	science	B2	noun	gene		gene		m	基因	jīyīn		gen		m	gène		m	Gen		n	जीन		jīn	جين	مورثة	jīn	ген		gen	גן (תורשה)	גן	gen	
+brain	science	B2	noun	brain		cérebro		m	大脑	dànǎo		cerebro		m	cerveau		m	Gehirn		n	दिमाग़	मस्तिष्क	dimāġ	دماغ	مخ	dimāgh	мозг		mozg	מוח		mo'akh	
+universe	science	B2	noun	universe		universo		m	宇宙	yǔzhòu		universo		m	univers		m	Universum	Weltall	n	ब्रह्मांड		brahmāṇḍ	كون		kawn	вселенная		vselennaya	יקום		yekum	
+planet	science	B2	noun	planet		planeta		m	行星	xíngxīng		planeta		m	planète		f	Planet		m	ग्रह		grah	كوكب		kawkab	планета		planeta	כוכב לכת		kokhav lekhet	
+telescope	science	B2	noun	telescope		telescópio		m	望远镜	wàngyuǎnjìng		telescopio		m	télescope		m	Teleskop		n	दूरबीन	टेलीस्कोप	dūrbīn	تلسكوب	مقراب	tiliskūb	телескоп		teleskop	טלסקופ		teleskop	
+ai	science	B2	noun	artificial intelligence	AI	inteligência artificial	IA	f	人工智能	réngōng zhìnéng		inteligencia artificial	IA	f	intelligence artificielle	IA	f	künstliche Intelligenz	KI	f	कृत्रिम बुद्धिमत्ता	एआई	kṛtrim buddhimattā	ذكاء اصطناعي		dhakāʾ iṣṭināʿī	искусственный интеллект	ИИ	iskusstvennyy intellekt	בינה מלאכותית		bina melakhutit	
+invention	science	B2	noun	invention		invenção	invento	f	发明	fāmíng		invento	invención	m	invention		f	Erfindung		f	आविष्कार		āviṣkār	اختراع		ikhtirāʿ	изобретение		izobretenie	המצאה		hamtsa'a	
+prove	science	B2	verb	to prove		provar	comprovar		证明	zhèngmíng		demostrar	probar		prouver	démontrer		beweisen			साबित करना		sābit karnā	يثبت	أثبت	yuthbit	доказывать		dokazyvat'	להוכיח		lehokhi'akh	
+accurate	science	B2	adj	accurate	precise	preciso	exato		准确	zhǔnquè		preciso	exacto		précis	exact		genau	präzise		सटीक		saṭīk	دقيق	دقيقة	daqīq	точный		tochnyy	מדויק	מדויקת	meduyak	
+publish	science	B2	verb	to publish		publicar			发表	fābiǎo		publicar (un estudio)	editar		publier (une étude)	éditer		veröffentlichen			प्रकाशित करना	छापना	prakāśit karnā	ينشر (بحثا)	نشر	yanshur	публиковать (исследование)	издавать	publikovat' (issledovanie)	לפרסם (מחקר)	להוציא לאור	lefarsem	
+democracy	politics	B2	noun	democracy		democracia		f	民主	mínzhǔ		democracia		f	démocratie		f	Demokratie		f	लोकतंत्र		loktantra	ديمقراطية		dīmuqrāṭiyya	демократия		demokratiya	דמוקרטיה		demokratya	
+vote	politics	B2	verb	to vote		votar			投票	tóupiào		votar			voter			wählen	abstimmen		वोट देना	मतदान करना	voṭ denā	يصوّت	صوت	yuṣawwit	голосовать		golosovat'	להצביע		lehatsbi'a	
+candidate	politics	B2	noun	candidate		candidato	candidata	m	候选人	hòuxuǎnrén		candidato	candidata	m	candidat	candidate	m	Kandidat	Kandidatin	m	उम्मीदवार		ummīdvār	مرشح	مرشحة	murashshaḥ	кандидат		kandidat	מועמד	מועמדת	mo'amad	
+president	politics	B2	noun	president		presidente		m	总统	zǒngtǒng	主席	presidente	presidenta	m	président	présidente	m	Präsident	Präsidentin	m	राष्ट्रपति	अध्यक्ष	rāṣṭrapati	رئيس (دولة)	رئيسة	raʾīs	президент		prezident	נשיא	נשיאה	nasi	
+minister	politics	B2	noun	minister		ministro	ministra	m	部长	bùzhǎng		ministro	ministra	m	ministre		m	Minister	Ministerin	m	मंत्री		mantrī	وزير	وزيرة	wazīr	министр		ministr	שר	שרה	sar	
+parliament	politics	B2	noun	parliament	congress	parlamento	congresso	m	议会	yìhuì	国会	parlamento	congreso	m	parlement		m	Parlament	Bundestag	n	संसद		sansad	برلمان	مجلس النواب	barlamān	парламент		parlament	פרלמנט	כנסת	parlament	
+political_party	politics	B2	noun	political party	party	partido	partido político	m	政党	zhèngdǎng		partido político	partido	m	parti politique	parti	m	Partei		f	राजनीतिक दल	पार्टी	rājnītik dal	حزب سياسي	حزب	ḥizb siyāsī	политическая партия	партия	politicheskaya partiya	מפלגה		miflaga	
+citizen	politics	B2	noun	citizen		cidadão	cidadã	m	公民	gōngmín		ciudadano	ciudadana	m	citoyen	citoyenne	m	Bürger	Bürgerin	m	नागरिक		nāgrik	مواطن	مواطنة	muwāṭin	гражданин	гражданка	grazhdanin	אזרח	אזרחית	ezrakh	
+right_civil	politics	B2	noun	right (to something)	rights	direito		m	权利	quánlì		derecho	derechos	m	droit	droits	m	Recht	Rechte	n	अधिकार	हक़	adhikār	حق	حقوق	ḥaqq	право	права	pravo	זכות	זכויות	zkhut	
+freedom	politics	B2	noun	freedom	liberty	liberdade		f	自由	zìyóu		libertad		f	liberté		f	Freiheit		f	आज़ादी	स्वतंत्रता	āzādī	حرية		ḥurriyya	свобода		svoboda	חופש	חירות	khofesh	
+policy	politics	B2	noun	policy		política		f	政策	zhèngcè		política		f	politique		f	Politik		f	नीति		nīti	سياسة		siyāsa	политика		politika	מדיניות		mediniyut	
+campaign	politics	B2	noun	campaign		campanha		f	竞选活动	jìngxuǎn huódòng		campaña		f	campagne		f	Kampagne	Wahlkampf	f	अभियान		abhiyān	حملة		ḥamla	кампания		kampaniya	קמפיין	מערכה	kampeyn	
+protest	politics	B2	noun	protest	demonstration	protesto	manifestação	m	抗议	kàngyì		protesta	manifestación	f	manifestation	protestation	f	Protest	Demonstration	m	विरोध प्रदर्शन	विरोध	virodh pradarśan	احتجاج	مظاهرة	iḥtijāj	протест	демонстрация	protest	הפגנה	מחאה	hafgana	
+reform	politics	B2	noun	reform		reforma		f	改革	gǎigé		reforma		f	réforme		f	Reform		f	सुधार		sudhār	إصلاح		iṣlāḥ	реформа		reforma	רפורמה		reforma	
+corruption	politics	B2	noun	corruption		corrupção		f	腐败	fǔbài		corrupción		f	corruption		f	Korruption		f	भ्रष्टाचार		bhraṣṭācār	فساد		fasād	коррупция		korruptsiya	שחיתות		skhitut	
+majority	politics	B2	noun	majority		maioria		f	大多数	dàduōshù	多数	mayoría		f	majorité		f	Mehrheit		f	बहुमत		bahumat	أغلبية	أكثرية	aghlabiyya	большинство		bol'shinstvo	רוב		rov	
+elect	politics	B2	verb	to elect		eleger			选	xuǎn	选出	elegir			élire			wählen (jemanden)	wählen		चुनना		cunnā	ينتخب	انتخب	yantakhib	избирать		izbirat'	לבחור (בבחירות)	לבחור	livkhor	
+represent	politics	B2	verb	to represent		representar			代表	dàibiǎo		representar			représenter			vertreten			प्रतिनिधित्व करना		pratinidhitva karnā	يمثّل	مثل	yumaththil	представлять		predstavlyat'	לייצג		leyatseg	
+public	politics	B2	adj	public		público			公共	gōnggòng		público	pública		public	publique		öffentlich			सार्वजनिक		sārvajanik	عام	عامة	ʿāmm	общественный	государственный	obshchestvennyy	ציבורי	ציבורית	tsibori	
+mayor	politics	B2	noun	mayor		prefeito	prefeita	m	市长	shìzhǎng		alcalde	alcaldesa	m	maire		m	Bürgermeister	Bürgermeisterin	m	महापौर	मेयर	mahāpaur	رئيس البلدية	عمدة	raʾīs al-baladiyya	мэр		mer	ראש עיר		rosh ir	
+constitution	politics	B2	noun	constitution		constituição		f	宪法	xiànfǎ		constitución		f	constitution		f	Verfassung		f	संविधान		sanvidhān	دستور		dustūr	конституция		konstitutsiya	חוקה		khuka	
+volunteer	politics	B2	noun	volunteer		voluntário	voluntária	m	志愿者	zhìyuànzhě		voluntario	voluntaria	m	bénévole	volontaire	m	Freiwilliger	Ehrenamtlicher	m	स्वयंसेवक		svayamsevak	متطوع	متطوعة	mutaṭawwiʿ	волонтёр	доброволец	volontyor	מתנדב	מתנדבת	mitnadev	
+business	business	B2	noun	business		negócio		m	生意	shēngyi	商业	negocio	empresa	m	affaires	entreprise	fp	Geschäft	Unternehmen	n	व्यापार	कारोबार	vyāpār	أعمال	تجارة|شغل	aʿmāl	бизнес	дело	biznes	עסק	עסקים	esek	
+entrepreneur	business	B2	noun	entrepreneur		empreendedor	empreendedora	m	企业家	qǐyèjiā		emprendedor	empresario	m	entrepreneur	entrepreneuse	m	Unternehmer	Unternehmerin	m	उद्यमी		udyamī	رائد أعمال		rāʾid aʿmāl	предприниматель		predprinimatel'	יזם	יזמית	yazam	
+profit	business	B2	noun	profit		lucro		m	利润	lìrùn		beneficio	ganancia	m	bénéfice	profit	m	Gewinn		m	मुनाफ़ा	लाभ	munāfā	ربح	أرباح	ribḥ	прибыль		pribyl'	רווח		revakh	
+loss	business	B2	noun	loss		prejuízo	perda	m	亏损	kuīsǔn		pérdida		f	perte		f	Verlust		m	घाटा	नुक़सान	ghāṭā	خسارة		khasāra	убыток	потеря	ubytok	הפסד		hefsed	
+competition	business	B2	noun	competition	competitors	concorrência	competição	f	竞争	jìngzhēng		competencia		f	concurrence		f	Konkurrenz	Wettbewerb	f	प्रतिस्पर्धा	मुक़ाबला	pratispardhā	منافسة		munāfasa	конкуренция		konkurentsiya	תחרות		takharut	
+product	business	B2	noun	product		produto		m	产品	chǎnpǐn		producto		m	produit		m	Produkt		n	उत्पाद		utpād	منتج		muntaj	продукт	товар	produkt	מוצר		mutsar	
+brand	business	B2	noun	brand		marca		f	品牌	pǐnpái		marca		f	marque		f	Marke		f	ब्रांड		brāṇḍ	علامة تجارية	ماركة	ʿalāma tijāriyya	бренд	марка	brend	מותג		mutag	
+supplier	business	B2	noun	supplier		fornecedor	fornecedora	m	供应商	gōngyìngshāng		proveedor		m	fournisseur		m	Lieferant		m	आपूर्तिकर्ता	सप्लायर	āpūrtikartā	مورّد		muwarrid	поставщик		postavshchik	ספק		sapak	
+growth	business	B2	noun	growth		crescimento		m	增长	zēngzhǎng		crecimiento		m	croissance		f	Wachstum		n	विकास	वृद्धि	vikās	نمو		numuww	рост		rost	צמיחה		tsmikha	
+strategy	business	B2	noun	strategy		estratégia		f	战略	zhànlüè	策略	estrategia		f	stratégie		f	Strategie		f	रणनीति		raṇnīti	استراتيجية		istirātījiyya	стратегия		strategiya	אסטרטגיה		estrategya	
+investor	business	B2	noun	investor		investidor	investidora	m	投资者	tóuzīzhě		inversor	inversionista	m	investisseur		m	Investor	Investorin	m	निवेशक		niveśak	مستثمر		mustathmir	инвестор		investor	משקיע	משקיעה	mashki'a	
+export	business	B2	verb	to export		exportar			出口	chūkǒu		exportar			exporter			exportieren	ausführen		निर्यात करना		niryāt karnā	يصدّر	صدر	yuṣaddir	экспортировать		eksportirovat'	לייצא		leyatse	
+import	business	B2	verb	to import		importar			进口	jìnkǒu		importar			importer			importieren	einführen		आयात करना		āyāt karnā	يستورد	استورد	yastawrid	импортировать		importirovat'	לייבא		leyabe	
+trade	business	B2	noun	trade		comércio		m	贸易	màoyì		comercio		m	commerce		m	Handel		m	व्यापार (देशों का)	व्यापार	vyāpār	تجارة		tijāra	торговля		torgovlya	מסחר		miskhar	
+deal	business	B2	noun	deal	agreement	acordo		m	协议	xiéyì	交易	acuerdo	trato	m	accord	contrat	m	Abmachung	Deal|Vereinbarung	f	सौदा	समझौता	saudā	صفقة	اتفاق	ṣafqa	сделка	соглашение	sdelka	עסקה	הסכם	iska	
+launch	business	B2	verb	to launch		lançar			推出	tuīchū		lanzar			lancer			einführen (auf den Markt)	starten		लॉन्च करना	शुरू करना	lôñc karnā	يطلق	أطلق	yuṭliq	запускать		zapuskat'	להשיק		lehashik	
+sales	business	B2	noun	sales		vendas		fp	销量	xiāoliàng	销售	ventas		fp	ventes		fp	Umsatz	Verkäufe	m	बिक्री		bikrī	مبيعات		mabīʿāt	продажи		prodazhi	מכירות		mekhirot	
+marketing	business	B2	noun	marketing		marketing		m	营销	yíngxiāo	市场营销	marketing	mercadotecnia	m	marketing		m	Marketing		n	मार्केटिंग	विपणन	mārkeṭiṅg	تسويق		taswīq	маркетинг		marketing	שיווק		shivuk	
+headquarters	business	B2	noun	headquarters	head office	sede	matriz	f	总部	zǒngbù		sede	oficina central	f	siège	siège social	m	Hauptsitz	Zentrale	m	मुख्यालय		mukhyālay	مقر رئيسي	مقر	maqarr raʾīsī	штаб-квартира	главный офис	shtab-kvartira	מטה	משרדים ראשיים	mate	
+risk	business	B2	noun	risk		risco		m	风险	fēngxiǎn		riesgo		m	risque		m	Risiko		n	जोखिम	ख़तरा	jokhim	خطر	مخاطرة	khaṭar	риск		risk	סיכון		sikun	
+bankrupt	business	B2	adj	bankrupt		falido			破产	pòchǎn		en quiebra	quebrado		en faillite			pleite	bankrott		दिवालिया		divāliyā	مفلس		muflis	банкрот	обанкротившийся	bankrot	פושט רגל		poshet regel	
+demand	business	B2	noun	demand		procura	demanda	f	需求	xūqiú		demanda		f	demande		f	Nachfrage		f	माँग		mā̃g	طلب (السوق)	طلب	ṭalab	спрос		spros	ביקוש		bikush	
+art	arts	B2	noun	art		arte		f	艺术	yìshù		arte		m	art		m	Kunst		f	कला		kalā	فن		fann	искусство		iskusstvo	אמנות		omanut	
+painting	arts	B2	noun	painting	picture	pintura	quadro	f	画	huà	绘画	cuadro	pintura	m	tableau	peinture	m	Gemälde	Bild	n	चित्र	पेंटिंग	citra	لوحة		lawḥa	картина		kartina	ציור		tsiyur	
+painter	arts	B2	noun	painter		pintor	pintora	m	画家	huàjiā		pintor	pintora	m	peintre		m	Maler	Malerin	m	चित्रकार		citrakār	رسام	رسامة	rassām	художник (живописец)	живописец	khudozhnik (zhivopisets)	צייר	ציירת	tsayar	
+sculpture	arts	B2	noun	sculpture		escultura		f	雕塑	diāosù		escultura		f	sculpture		f	Skulptur		f	मूर्ति	मूर्तिकला	mūrti	منحوتة	تمثال	manḥūta	скульптура		skul'ptura	פסל	פיסול	pesel	
+exhibition	arts	B2	noun	exhibition		exposição		f	展览	zhǎnlǎn		exposición		f	exposition	expo	f	Ausstellung		f	प्रदर्शनी		pradarśanī	معرض		maʿraḍ	выставка		vystavka	תערוכה		ta'arukha	
+gallery	arts	B2	noun	gallery	art gallery	galeria		f	画廊	huàláng		galería	galería de arte	f	galerie	galerie d'art	f	Galerie	Kunstgalerie	f	कला दीर्घा	गैलरी	kalā dīrghā	معرض فني	جاليري	maʿraḍ fannī	галерея		galereya	גלריה		galerya	
+theatre	arts	B2	noun	theatre	theater	teatro		m	剧院	jùyuàn		teatro		m	théâtre		m	Theater		n	रंगमंच	थिएटर	raṅgmañc	مسرح		masraḥ	театр		teatr	תיאטרון		te'atron	
+play_theatre	arts	B2	noun	play		peça	peça de teatro	f	话剧	huàjù		obra de teatro	obra	f	pièce de théâtre	pièce	f	Theaterstück	Stück	n	नाटक		nāṭak	مسرحية		masraḥiyya	пьеса	спектакль	p'esa	מחזה	הצגה	makhaze	
+novel	arts	B2	noun	novel		romance		m	小说	xiǎoshuō		novela		f	roman		m	Roman		m	उपन्यास		upanyās	رواية		riwāya	роман		roman	רומן		roman	
+poem	arts	B2	noun	poem		poema	poesia	m	诗	shī		poema		m	poème		m	Gedicht		n	कविता		kavitā	قصيدة		qaṣīda	стихотворение	поэма	stikhotvorenie	שיר (שירה)	שיר	shir	
+writer	arts	B2	noun	writer	author	escritor	escritora|autor	m	作家	zuòjiā		escritor	autor|escritora	m	écrivain	auteur|écrivaine	m	Schriftsteller	Autor|Schriftstellerin	m	लेखक	लेखिका	lekhak	كاتب	كاتبة	kātib	писатель	автор	pisatel'	סופר	סופרת	sofer	
+concert	arts	B2	noun	concert		show	concerto	m	音乐会	yīnyuèhuì	演唱会	concierto		m	concert		m	Konzert		n	संगीत समारोह	कॉन्सर्ट	saṅgīt samāroh	حفلة موسيقية	حفل	ḥafla mūsīqiyya	концерт		kontsert	קונצרט	הופעה	kontsert	
+orchestra	arts	B2	noun	orchestra		orquestra		f	乐团	yuètuán		orquesta		f	orchestre		m	Orchester		n	वाद्यवृंद	ऑर्केस्ट्रा	vādyavṛnd	أوركسترا		urkistrā	оркестр		orkestr	תזמורת		tizmoret	
+heritage	arts	B2	noun	heritage		patrimônio		m	遗产	yíchǎn		patrimonio		m	patrimoine		m	Erbe	Kulturerbe	n	विरासत	धरोहर	virāsat	تراث		turāth	наследие		nasledie	מורשת		moreshet	
+festival	arts	B2	noun	festival		festival		m	艺术节	yìshùjié	节日	festival		m	festival		m	Festival	Fest	n	त्योहार	उत्सव	tyohār	مهرجان		mahrajān	фестиваль		festival'	פסטיבל		festival	
+creative	arts	B2	adj	creative		criativo			有创意	yǒu chuàngyì		creativo	creativa		créatif	créative		kreativ			रचनात्मक		racnātmak	مبدع	مبدعة	mubdiʿ	творческий	креативный	tvorcheskiy	יצירתי	יצירתית	yetsirati	
+talent	arts	B2	noun	talent		talento		m	才华	cáihuá	天赋	talento		m	talent		m	Talent		n	प्रतिभा		pratibhā	موهبة		mawhiba	талант		talant	כישרון		kishron	
+masterpiece	arts	B2	noun	masterpiece		obra-prima		f	杰作	jiézuò		obra maestra		f	chef-d'œuvre		m	Meisterwerk		n	उत्कृष्ट कृति		utkṛṣṭ kṛti	تحفة فنية	رائعة	tuḥfa fanniyya	шедевр		shedevr	יצירת מופת		yetsirat mofet	
+inspire	arts	B2	verb	to inspire		inspirar			激励	jīlì	启发	inspirar			inspirer			inspirieren			प्रेरित करना		prerit karnā	يلهم	ألهم	yulhim	вдохновлять		vdokhnovlyat'	לעורר השראה		le'orer hashra'a	
+classical	arts	B2	adj	classical		clássico			古典	gǔdiǎn		clásico	clásica		classique			klassisch			शास्त्रीय		śāstrīya	كلاسيكي		klāsīkī	классический		klassicheskiy	קלאסי	קלאסית	klasi	
+performance	arts	B2	noun	performance	show	espetáculo	apresentação	m	演出	yǎnchū	表演	actuación	espectáculo	f	spectacle	représentation	m	Aufführung	Vorstellung	f	प्रदर्शन	प्रस्तुति	pradarśan	أداء	عرض	adāʾ	выступление	представление	vystuplenie	הופעה (על במה)	הצגה	hofa'a	
+applause	arts	B2	noun	applause		aplauso	aplausos	m	掌声	zhǎngshēng		aplausos		mp	applaudissements		mp	Applaus	Beifall	m	तालियाँ		tāliyā̃	تصفيق		taṣfīq	аплодисменты		aplodismenty	מחיאות כפיים		mekhi'ot kapayim	
+argument	debate	B2	noun	argument (in a debate)	argument	argumento		m	论据	lùnjù	论点	argumento		m	argument		m	Argument		n	तर्क	दलील	tark	حجة		ḥujja	аргумент	довод	argument	טיעון		ti'un	
+disagree	debate	B2	verb	to disagree		discordar			不同意	bù tóngyì	反对	no estar de acuerdo	discrepar		ne pas être d'accord			nicht zustimmen	anderer Meinung sein		असहमत होना		asahmat honā	لا يوافق	يختلف	lā yuwāfiq	не соглашаться		ne soglashat'sya	לא להסכים		lo lehaskim	
+convince	debate	B2	verb	to convince	persuade	convencer			说服	shuōfú		convencer	persuadir		convaincre	persuader		überzeugen			मनाना	राज़ी करना	manānā	يقنع	أقنع	yuqniʿ	убеждать		ubezhdat'	לשכנע		leshakhne'a	
+point_of_view	debate	B2	noun	point of view	viewpoint	ponto de vista		m	观点	guāndiǎn		punto de vista		m	point de vue		m	Standpunkt	Sichtweise	m	दृष्टिकोण	नज़रिया	dṛṣṭikoṇ	وجهة نظر		wijhat naẓar	точка зрения		tochka zreniya	נקודת מבט		nekudat mabat	
+advantage	debate	B2	noun	advantage		vantagem		f	优点	yōudiǎn	好处	ventaja		f	avantage		m	Vorteil		m	फ़ायदा	लाभ	fāydā	ميزة		mīza	преимущество	плюс	preimushchestvo	יתרון		yitron	
+disadvantage	debate	B2	noun	disadvantage	drawback	desvantagem		f	缺点	quēdiǎn	坏处	desventaja	inconveniente	f	inconvénient	désavantage	m	Nachteil		m	नुक़सान	कमी	nuqsān	عيب	سلبية	ʿayb	недостаток	минус	nedostatok	חיסרון		khisaron	
+on_the_other_hand	debate	B2	phrase	on the other hand		por outro lado			另一方面	lìng yì fāngmiàn		por otro lado	por otra parte		d'un autre côté	en revanche|par contre		andererseits			दूसरी ओर	दूसरी तरफ़	dūsrī or	من ناحية أخرى	من جهة أخرى	min nāḥiya ukhrā	с другой стороны		s drugoy storony	מצד שני	לעומת זאת	mitsad sheni	
+in_conclusion	debate	B2	phrase	in conclusion	to sum up	em conclusão	em resumo		总之	zǒngzhī	总而言之	en conclusión	para concluir		en conclusion	pour conclure		zusammenfassend	abschließend		निष्कर्ष में	आख़िर में	niṣkarṣ mẽ	في الختام	خلاصة القول	fī l-khitām	в заключение	подводя итог	v zaklyuchenie	לסיכום		lesikum	
+claim	debate	B2	verb	to claim		afirmar	alegar		声称	shēngchēng		afirmar	sostener		affirmer	prétendre		behaupten			दावा करना		dāvā karnā	يدّعي	ادعى	yaddaʿī	утверждать		utverzhdat'	לטעון		lit'on	
+debate_noun	debate	B2	noun	debate		debate		m	辩论	biànlùn		debate		m	débat		m	Debatte		f	बहस	वाद-विवाद	bahas	مناظرة	نقاش	munāẓara	дебаты	спор	debaty	ויכוח	דיון	vikuakh	
+fact	debate	B2	noun	fact		fato		m	事实	shìshí		hecho	dato	m	fait		m	Tatsache	Fakt	f	तथ्य		tathya	حقيقة		ḥaqīqa	факт		fakt	עובדה		uvda	
+compromise	debate	B2	noun	compromise		meio-termo	concessão	m	妥协	tuǒxié	折中	acuerdo mutuo	término medio	m	compromis		m	Kompromiss		m	समझौता (बीच का रास्ता)	बीच का रास्ता	samjhautā	حل وسط	تسوية	ḥall wasaṭ	компромисс		kompromiss	פשרה		pshara	
+admit	debate	B2	verb	to admit		admitir	reconhecer		承认	chéngrèn		admitir	reconocer		admettre	reconnaître		zugeben			मानना	स्वीकार करना	mānnā	يعترف	اعترف	yaʿtarif	признавать		priznavat'	להודות		lehodot	
+doubt	debate	B2	noun	doubt		dúvida		f	怀疑	huáiyí	疑问	duda		f	doute		m	Zweifel		m	शक	संदेह	śak	شك		shakk	сомнение		somnenie	ספק (היסוס)	ספק	safek	
+emphasise	debate	B2	verb	to emphasise	emphasize|stress	enfatizar	destacar		强调	qiángdiào		subrayar	destacar|enfatizar		souligner	insister sur		betonen	hervorheben		ज़ोर देना		zor denā	يؤكد	يشدد على	yuʾakkid	подчёркивать		podchyorkivat'	להדגיש		lehadgish	
+example	debate	B2	noun	example		exemplo		m	例子	lìzi		ejemplo		m	exemple		m	Beispiel		n	उदाहरण	मिसाल	udāharaṇ	مثال		mithāl	пример		primer	דוגמה		dugma	
+controversial	debate	B2	adj	controversial		polêmico	controverso		有争议	yǒu zhēngyì		polémico	controvertido		controversé	polémique		umstritten	kontrovers		विवादास्पद		vivādāspad	مثير للجدل		muthīr li-l-jadal	спорный		spornyy	שנוי במחלוקת		shanuy bemakhloket	
+valid	debate	B2	adj	valid		válido			有效	yǒuxiào		válido	válida		valable	valide		gültig	stichhaltig		मान्य	उचित	mānya	صالح	منطقي	ṣāliḥ	обоснованный	действительный	obosnovannyy	תקף	תקפה	takef	
+exaggerate	debate	B2	verb	to exaggerate		exagerar			夸张	kuāzhāng	夸大	exagerar			exagérer			übertreiben			बढ़ा-चढ़ाकर कहना		baṛhā-caṛhākar kahnā	يبالغ	بالغ	yubāligh	преувеличивать		preuvelichivat'	להגזים		lehagzim	
+neutral	debate	B2	adj	neutral	impartial	neutro	imparcial		中立	zhōnglì		neutral	imparcial		neutre	impartial		neutral	unparteiisch		तटस्थ	निष्पक्ष	taṭasth	محايد		muḥāyid	нейтральный	беспристрастный	neytral'nyy	ניטרלי	ניטרלית	neytrali	
+respond	debate	B2	verb	to respond (to an argument)	reply|respond	rebater	responder		回应	huíyìng		responder (a un argumento)	replicar		répondre (à un argument)	répliquer		erwidern	antworten		जवाब देना (तर्क का)	प्रत्युत्तर देना	javāb denā	يرد (على حجة)	يجيب	yarudd	возражать	отвечать	vozrazhat'	להשיב	לענות (לטיעון)	lehashiv	
+persuasive	debate	B2	adj	persuasive	convincing	persuasivo	convincente		有说服力	yǒu shuōfúlì		convincente	persuasivo		convaincant	persuasif		überzeugend			प्रभावशाली	असरदार	prabhāvśālī	مقنع		muqniʿ	убедительный		ubeditel'nyy	משכנע	משכנעת	meshakhne'a	
+court	justice	B2	noun	court		tribunal		m	法院	fǎyuàn	法庭	tribunal	juzgado	m	tribunal		m	Gericht		n	अदालत	न्यायालय	adālat	محكمة		maḥkama	суд		sud	בית משפט		beit mishpat	
+judge	justice	B2	noun	judge		juiz	juíza	m	法官	fǎguān		juez	jueza	m	juge		m	Richter	Richterin	m	न्यायाधीश	जज	nyāyādhīś	قاضٍ	قاضي	qāḍin	судья		sud'ya	שופט	שופטת	shofet	
+crime	justice	B2	noun	crime		crime		m	犯罪	fànzuì	罪	delito	crimen	m	crime	délit	m	Verbrechen	Straftat	n	अपराध	जुर्म	aparādh	جريمة		jarīma	преступление		prestuplenie	פשע		pesha	
+criminal	justice	B2	noun	criminal		criminoso	criminosa	m	罪犯	zuìfàn		delincuente	criminal	m	criminel	délinquant	m	Verbrecher	Krimineller	m	अपराधी	मुजरिम	aparādhī	مجرم		mujrim	преступник		prestupnik	פושע	עבריין	poshe'a	
+victim	justice	B2	noun	victim		vítima		f	受害者	shòuhàizhě		víctima		f	victime		f	Opfer		n	पीड़ित		pīṛit	ضحية		ḍaḥiyya	жертва	пострадавший	zhertva	קורבן		korban	
+witness	justice	B2	noun	witness		testemunha		f	证人	zhèngrén		testigo		m	témoin		m	Zeuge	Zeugin	m	गवाह		gavāh	شاهد		shāhid	свидетель		svidetel'	עד	עדה	ed	
+trial	justice	B2	noun	trial		julgamento		m	审判	shěnpàn		juicio		m	procès		m	Prozess		m	मुक़दमा		muqadmā	محاكمة		muḥākama	суд (процесс)	процесс	sud (protsess)	משפט		mishpat	
+guilty	justice	B2	adj	guilty		culpado			有罪	yǒuzuì		culpable			coupable			schuldig			दोषी		doṣī	مذنب		mudhnib	виновный	виноват	vinovnyy	אשם	אשמה	ashem	
+innocent	justice	B2	adj	innocent		inocente			无辜	wúgū	无罪	inocente			innocent	innocente		unschuldig			निर्दोष	बेक़सूर	nirdoṣ	بريء		barīʾ	невиновный		nevinovnyy	חף מפשע		khaf mipesha	
+prison	justice	B2	noun	prison	jail	prisão	cadeia	f	监狱	jiānyù		cárcel	prisión	f	prison		f	Gefängnis		n	जेल	कारागार	jel	سجن		sijn	тюрьма		tyur'ma	כלא	בית סוהר	kele	
+arrest	justice	B2	verb	to arrest		prender	deter		逮捕	dàibǔ		detener	arrestar		arrêter			verhaften	festnehmen		गिरफ़्तार करना		giraftār karnā	يعتقل	يقبض على	yaʿtaqil	арестовывать		arestovyvat'	לעצור		la'atsor	
+steal	justice	B2	verb	to steal		roubar			偷	tōu		robar			voler			stehlen	klauen		चुराना	चोरी करना	curānā	يسرق	سرق	yasriq	красть	воровать	krast'	לגנוב		lignov	
+thief	justice	B2	noun	thief		ladrão	ladra	m	小偷	xiǎotōu		ladrón	ladrona	m	voleur	voleuse	m	Dieb	Diebin	m	चोर		cor	لص	حرامي	liṣṣ	вор		vor	גנב	גנבת	ganav	
+fine_penalty	justice	B2	noun	fine	penalty	multa		f	罚款	fákuǎn		multa		f	amende		f	Geldstrafe	Bußgeld	f	जुर्माना		jurmānā	غرامة	مخالفة	gharāma	штраф		shtraf	קנס		knas	
+verdict	justice	B2	noun	sentence (in court)	verdict	sentença	pena	f	判决	pànjué		sentencia	veredicto	f	verdict	peine	m	Urteil		n	फ़ैसला	सज़ा	faislā	حكم		ḥukm	приговор	вердикт	prigovor	פסק דין	גזר דין	psak din	
+accuse	justice	B2	verb	to accuse		acusar			指控	zhǐkòng		acusar			accuser			beschuldigen	anklagen		आरोप लगाना		ārop lagānā	يتهم	اتهم	yattahim	обвинять		obvinyat'	להאשים		leha'ashim	
+defend	justice	B2	verb	to defend (in court)	defend	defender			辩护	biànhù		defender			défendre			verteidigen			बचाव करना		bacāv karnā	يدافع	دافع	yudāfiʿ	защищать (в суде)		zashchishchat' (v sude)	להגן (בבית משפט)	לייצג	lehagen	
+justice_word	justice	B2	noun	justice		justiça		f	正义	zhèngyì	公正	justicia		f	justice		f	Gerechtigkeit	Justiz	f	न्याय	इंसाफ़	nyāy	عدالة	عدل	ʿadāla	справедливость	правосудие	spravedlivost'	צדק		tsedek	
+rule	justice	B2	noun	rule		regra		f	规则	guīzé		regla	norma	f	règle		f	Regel		f	नियम		niyam	قاعدة		qāʿida	правило		pravilo	כלל	חוק	klal	
+illegal	justice	B2	adj	illegal		ilegal			违法	wéifǎ	非法	ilegal			illégal	illégale		illegal	verboten		ग़ैरक़ानूनी	अवैध	ġairqānūnī	غير قانوني	ممنوع	ghayr qānūnī	незаконный		nezakonnyy	לא חוקי		lo khuki	
+investigate	justice	B2	verb	to investigate		investigar			调查	diàochá		investigar			enquêter			ermitteln	untersuchen		जाँच करना		jā̃c karnā	يحقق	حقق	yuḥaqqiq	расследовать		rassledovat'	לחקור		lakhkor	
+cctv	justice	B2	noun	security camera	CCTV	câmera de segurança		f	监控摄像头	jiānkòng shèxiàngtóu		cámara de seguridad		f	caméra de surveillance		f	Überwachungskamera		f	सीसीटीवी कैमरा	सीसीटीवी	sīsīṭīvī kaimrā	كاميرا مراقبة		kāmīrā murāqaba	камера видеонаблюдения		kamera videonablyudeniya	מצלמת אבטחה		matslemat avtakha	
+essay	m_study	B1	noun	essay	composition	redação	ensaio	f	作文	zuòwén		ensayo	redacción	m	dissertation	rédaction	f	Aufsatz	Essay	m	निबंध		nibandh	مقال (دراسي)	إنشاء	maqāl	эссе	сочинение	esse	חיבור	מאמר	khibur	
+thesis	m_study	B1	noun	thesis	dissertation	tese	dissertação	f	毕业论文	bìyè lùnwén	论文	tesis		f	thèse	mémoire	f	Abschlussarbeit	Dissertation	f	शोध-प्रबंध	थीसिस	śodh-prabandh	أطروحة	رسالة جامعية	uṭrūḥa	диссертация	дипломная работа	dissertatsiya	עבודת גמר	תזה	avodat gmar	
+campus	m_study	B1	noun	campus		campus	cidade universitária	m	校园	xiàoyuán		campus		m	campus		m	Campus		m	परिसर	कैंपस	parisar	حرم جامعي		ḥaram jāmiʿī	кампус		kampus	קמפוס		kampus	
+seminar	m_study	B1	noun	seminar		seminário		m	研讨会	yántǎohuì		seminario		m	séminaire		m	Seminar		n	संगोष्ठी	सेमिनार	saṅgoṣṭhī	ندوة	حلقة دراسية	nadwa	семинар		seminar	סמינר		seminar	
+references	m_study	B1	noun	references	bibliography	referências	bibliografia	fp	参考文献	cānkǎo wénxiàn		bibliografía	referencias	f	bibliographie	références	f	Literaturverzeichnis	Quellen	n	संदर्भ सूची	संदर्भ	sandarbh sūcī	مراجع		marājiʿ	список литературы		spisok literatury	ביבליוגרפיה	מקורות	bibliografya	
+quote_source	m_study	B1	verb	to quote	cite	citar			引用	yǐnyòng		citar			citer			zitieren			उद्धृत करना	हवाला देना	uddhṛt karnā	يقتبس	يستشهد	yaqtabis	цитировать	ссылаться	tsitirovat'	לצטט		letsatet	
+summarise	m_study	B1	verb	to summarise	summarize	resumir			总结	zǒngjié	概括	resumir			résumer			zusammenfassen			सार लिखना	सारांश देना	sār likhnā	يلخّص	لخص	yulakhkhiṣ	кратко изложить	резюмировать	kratko izlozhit'	לסכם		lesakem	
+plagiarism	m_study	B1	noun	plagiarism		plágio		m	抄袭	chāoxí		plagio		m	plagiat		m	Plagiat		n	साहित्यिक चोरी		sāhityik corī	سرقة أدبية	انتحال	sariqa adabiyya	плагиат		plagiat	גניבה ספרותית		gneva sifrutit	
+tutor	m_study	B1	noun	tutor	supervisor	orientador	orientadora	m	导师	dǎoshī		tutor	director de tesis	m	directeur de thèse	tuteur	m	Betreuer	Tutor	m	निर्देशक (शोध)	ट्यूटर	nirdeśak	مشرف	مرشد	mushrif	научный руководитель	наставник	nauchnyy rukovoditel'	מנחה	מדריך	manche	
+certificate	m_study	B1	noun	certificate		certificado		m	证书	zhèngshū		certificado		m	certificat	attestation	m	Zeugnis	Zertifikat	n	प्रमाणपत्र	सर्टिफ़िकेट	pramāṇpatra	شهادة (مستند)	إفادة	shahāda	сертификат	свидетельство	sertifikat	תעודה		te'uda	
+arm	body	A1	noun	arm		braço		m	胳膊	gēbo	手臂	brazo		m	bras		m	Arm		m	बाँह	बाजू	bā̃h	ذراع		dhirāʿ	рука (вся)	рука	ruka (vsya)	זרוע		zro'a	
+leg	body	A1	noun	leg		perna		f	腿	tuǐ		pierna		f	jambe		f	Bein		n	टाँग		ṭā̃g	ساق	رجل	sāq	нога (вся)	нога	noga (vsya)	רגל		regel	
+shoulder	body	A1	noun	shoulder		ombro		m	肩膀	jiānbǎng		hombro		m	épaule		f	Schulter		f	कंधा		kandhā	كتف		katif	плечо		plecho	כתף		katef	
+finger	body	A1	noun	finger		dedo		m	手指	shǒuzhǐ		dedo		m	doigt		m	Finger		m	उँगली		uṅglī	إصبع	صبع	iṣbaʿ	палец		palets	אצבע		etsba	
+face	body	A1	noun	face		rosto	cara	m	脸	liǎn		cara	rostro	f	visage	figure	m	Gesicht		n	चेहरा		cehrā	وجه		wajh	лицо		litso	פנים		panim	
+hair	body	A1	noun	hair		cabelo		m	头发	tóufa		pelo	cabello	m	cheveux		mp	Haare	Haar	np	बाल		bāl	شعر		shaʿr	волосы		volosy	שיער		se'ar	
+storm	weather	A2	noun	storm		tempestade		f	暴风雨	bàofēngyǔ		tormenta		f	tempête	orage	f	Sturm	Gewitter	m	तूफ़ान	आँधी	tūfān	عاصفة		ʿāṣifa	буря	гроза	burya	סערה		se'ara	
+fog	weather	A2	noun	fog	mist	neblina	névoa	f	雾	wù		niebla		f	brouillard		m	Nebel		m	कोहरा		kohrā	ضباب		ḍabāb	туман		tuman	ערפל		arafel	
+warm	weather	A2	adj	warm		morno	quentinho|agradável		暖和	nuǎnhuo		cálido	templado		chaud	doux		warm			गुनगुना	गरम	gungunā	دافئ		dāfiʾ	тёплый		tyoplyy	חמים	חמימה	khamim	
+cool	weather	A2	adj	cool		fresco			凉快	liángkuai		fresco	fresca		frais	fraîche		kühl			ठंडक भरा	सुहाना	ṭhaṇḍak bharā	منعش	بارد قليلا	munʿish	прохладный		prokhladnyy	קריר	קרירה	karir	
+forecast	weather	A2	noun	weather forecast	forecast	previsão do tempo		f	天气预报	tiānqì yùbào		pronóstico del tiempo	pronóstico	m	prévisions météo	météo	fp	Wettervorhersage	Vorhersage	f	मौसम का पूर्वानुमान	पूर्वानुमान	mausam kā pūrvānumān	نشرة الطقس	توقعات الطقس	nashrat aṭ-ṭaqs	прогноз погоды	прогноз	prognoz pogody	תחזית מזג האוויר	תחזית	takhazit mezeg ha'avir	
+rabbit	nature	A2	noun	rabbit		coelho		m	兔子	tùzi		conejo		m	lapin		m	Kaninchen	Hase	n	ख़रगोश		kharagoś	أرنب		arnab	кролик	заяц	krolik	ארנב		arnav	
+lion	nature	A2	noun	lion		leão		m	狮子	shīzi		león		m	lion		m	Löwe		m	शेर	सिंह	śer	أسد		asad	лев		lev	אריה		arye	
+snake	nature	A2	noun	snake		cobra		f	蛇	shé		serpiente		f	serpent		m	Schlange		f	साँप		sā̃p	ثعبان	أفعى	thuʿbān	змея		zmeya	נחש		nakhash	
+insect	nature	A2	noun	insect		inseto		m	昆虫	kūnchóng		insecto		m	insecte		m	Insekt		n	कीड़ा	कीट	kīṛā	حشرة		ḥashara	насекомое		nasekomoe	חרק		kharak	
+grass	nature	A2	noun	grass		grama	capim	f	草	cǎo	草地	hierba	césped	f	herbe	gazon	f	Gras	Rasen	n	घास		ghās	عشب		ʿushb	трава		trava	דשא		deshe	
+stone	nature	A2	noun	stone	rock	pedra		f	石头	shítou		piedra	roca	f	pierre	caillou	f	Stein		m	पत्थर		patthar	حجر	صخرة	ḥajar	камень		kamen'	אבן	סלע	even	
+proud	feelings	A2	adj	proud		orgulhoso			骄傲	jiāo'ào	自豪	orgulloso	orgullosa		fier	fière		stolz			गर्वित	गर्व महसूस करना	garvit	فخور	فخورة	fakhūr	гордый		gordyy	גאה		ge'e	
+disappointed	feelings	A2	adj	disappointed		decepcionado	desapontado		失望	shīwàng		decepcionado	decepcionada		déçu	déçue		enttäuscht			निराश		nirāś	خائب الأمل	محبط	khāʾib al-amal	разочарованный		razocharovannyy	מאוכזב	מאוכזבת	me'ukhzav	
+anxious	feelings	A2	adj	anxious	stressed	ansioso	aflito		着急	zháojí	焦虑	ansioso	estresado		anxieux	stressé		gestresst	unruhig		बेचैन	चिंतित	becain	قلق (متوتر)	متوتر	qaliq	тревожный	в стрессе	trevozhnyy	חרד	לחוץ	khared	
+population	society	B1	noun	population		população		f	人口	rénkǒu		población		f	population		f	Bevölkerung		f	जनसंख्या	आबादी	jansaṅkhyā	سكان	عدد السكان	sukkān	население		naselenie	אוכלוסייה		ukhlusiya	
+poverty	society	B1	noun	poverty		pobreza		f	贫困	pínkùn		pobreza		f	pauvreté		f	Armut		f	ग़रीबी		ġarībī	فقر		faqr	бедность		bednost'	עוני		oni	
+equality	society	B1	noun	equality		igualdade		f	平等	píngděng		igualdad		f	égalité		f	Gleichheit	Gleichberechtigung	f	समानता	बराबरी	samāntā	مساواة		musāwāh	равенство		ravenstvo	שוויון		shivyon	
+community	society	B1	noun	community		comunidade		f	社群	shèqún		comunidad		f	communauté		f	Gemeinschaft		f	समुदाय		samudāy	مجتمع	جماعة	mujtamaʿ	сообщество		soobshchestvo	קהילה		kehila	
+social_network	tech	B1	noun	social network		rede social		f	社交网络	shèjiāo wǎngluò		red social		f	réseau social		m	soziales Netzwerk		n	सोशल नेटवर्क		sośal neṭvark	شبكة اجتماعية		shabaka ijtimāʿiyya	социальная сеть		sotsial'naya set'	רשת חברתית		reshet khevratit	
+update	tech	B1	verb	to update		atualizar			更新	gēngxīn		actualizar			mettre à jour			aktualisieren			अपडेट करना		apḍeṭ karnā	يحدّث	حدّث	yuḥaddith	обновлять		obnovlyat'	לעדכן		le'adken	
+log_in	tech	B1	verb	to log in	sign in	fazer login	entrar		登录	dēnglù		iniciar sesión	entrar		se connecter			sich anmelden	einloggen		लॉग इन करना		lôg in karnā	يسجل الدخول		yusajjil ad-dukhūl	войти	авторизоваться	voyti	להתחבר	להיכנס	lehitkhaber	
+wifi	tech	B1	noun	wifi	wireless internet	wi-fi		m	无线网络	wúxiàn wǎngluò		wifi		m	wifi		m	WLAN		n	वाई-फ़ाई		vāī-fāī	واي فاي		wāy fāy	вайфай	Wi-Fi	vayfay	וויי-פיי	אינטרנט אלחוטי	way-fay	
+goal_life	ideas	B1	noun	aim	goal in life	propósito	objetivo de vida	m	理想	lǐxiǎng		meta	objetivo en la vida	f	but	objectif de vie	m	Lebensziel	Ziel	n	जीवन का लक्ष्य	मक़सद	jīvan kā lakṣya	هدف في الحياة	غاية	hadaf fī l-ḥayāh	цель в жизни	цель	tsel' v zhizni	מטרה בחיים		matara bakhayim	
+suggest	ideas	B1	verb	to suggest		sugerir			建议	jiànyì		sugerir	proponer		suggérer	proposer		vorschlagen			सुझाव देना		sujhāv denā	يقترح	اقترح	yaqtariḥ	предлагать		predlagat'	להציע		lehatsi'a	
+imagine	ideas	B1	verb	to imagine		imaginar			想象	xiǎngxiàng		imaginar			imaginer			sich vorstellen			कल्पना करना		kalpanā karnā	يتخيل	تخيل	yatakhayyal	представлять себе		predstavlyat' sebe	לדמיין		ledamyen	

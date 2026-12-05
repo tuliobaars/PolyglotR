@@ -1,0 +1,22 @@
+[
+ {"id": "s1", "text": "Learning a language should feel like a game, and work like a method.",
+  "caption": "Learning a language should feel like a game, and work like a method."},
+ {"id": "s2", "text": "Polyglot R teaches English, Mandarin Chinese and Portuguese, from the language you already speak, with its interface in ten languages.",
+  "caption": "PolyglotR teaches English, Mandarin Chinese and Portuguese from the language you already speak, with its interface in ten languages."},
+ {"id": "s3", "text": "Tell it what you want to do. Travel, work, films. And your path puts what matters first.",
+  "caption": "Tell it what you want to do (travel, work, films) and your path puts what matters first."},
+ {"id": "s4", "text": "Short lessons mix new words, listening, sentences and speaking, and show the rule when you slip.",
+  "caption": "Short lessons mix new words, listening, sentences and speaking, and show the rule when you slip."},
+ {"id": "s5", "text": "Slow the voice down, or mute it, with one tap.",
+  "caption": "Slow the voice down, or mute it, with one tap."},
+ {"id": "s6", "text": "Every word becomes a flashcard, and spaced repetition brings it back just before you forget.",
+  "caption": "Every word becomes a flashcard, and spaced repetition brings it back just before you forget."},
+ {"id": "s7", "text": "For Mandarin, the tone coach draws the pitch of your voice over each tone, and every H S K one and two word is tracked.",
+  "caption": "For Mandarin, the tone coach draws the pitch of your voice over each tone, and every HSK 1 and 2 word is tracked."},
+ {"id": "s8", "text": "Progress shows what you practised, and an adaptive skill check measures where you really stand.",
+  "caption": "Progress shows what you practised, and an adaptive skill check measures where you really stand."},
+ {"id": "s9", "text": "Install it on a phone and it works offline, or run it in Shiny for a whole class.",
+  "caption": "Install it on a phone and it works offline, or run it in Shiny for a whole class."},
+ {"id": "s10", "text": "Polyglot R. Languages, learned.",
+  "caption": "PolyglotR. Languages, learned."}
+]

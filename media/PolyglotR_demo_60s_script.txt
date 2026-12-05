@@ -1,0 +1,12 @@
+PolyglotR demo film, English: voice-over script (Kokoro-82M af_heart, English (synthetic, offline))
+
+[01.00-04.33]  Learning a language should feel like a game, and work like a method.
+[04.93-13.25]  PolyglotR teaches English, Mandarin Chinese and Portuguese from the language you already speak, with its interface in ten languages.
+[13.80-18.72]  Tell it what you want to do (travel, work, films) and your path puts what matters first.
+[19.22-25.00]  Short lessons mix new words, listening, sentences and speaking, and show the rule when you slip.
+[25.45-28.07]  Slow the voice down, or mute it, with one tap.
+[28.57-33.82]  Every word becomes a flashcard, and spaced repetition brings it back just before you forget.
+[34.32-41.39]  For Mandarin, the tone coach draws the pitch of your voice over each tone, and every HSK 1 and 2 word is tracked.
+[41.89-46.89]  Progress shows what you practised, and an adaptive skill check measures where you really stand.
+[47.39-51.96]  Install it on a phone and it works offline, or run it in Shiny for a whole class.
+[52.76-54.65]  PolyglotR. Languages, learned.

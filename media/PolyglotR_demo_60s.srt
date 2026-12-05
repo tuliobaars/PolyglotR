@@ -1,0 +1,39 @@
+1
+00:00:00,950 --> 00:00:04,581
+Learning a language should feel like a game, and work like a method.
+
+2
+00:00:04,881 --> 00:00:13,500
+PolyglotR teaches English, Mandarin Chinese and Portuguese from the language you already speak, with its interface in ten languages.
+
+3
+00:00:13,750 --> 00:00:18,973
+Tell it what you want to do (travel, work, films) and your path puts what matters first.
+
+4
+00:00:19,173 --> 00:00:25,249
+Short lessons mix new words, listening, sentences and speaking, and show the rule when you slip.
+
+5
+00:00:25,399 --> 00:00:28,317
+Slow the voice down, or mute it, with one tap.
+
+6
+00:00:28,517 --> 00:00:34,072
+Every word becomes a flashcard, and spaced repetition brings it back just before you forget.
+
+7
+00:00:34,272 --> 00:00:41,637
+For Mandarin, the tone coach draws the pitch of your voice over each tone, and every HSK 1 and 2 word is tracked.
+
+8
+00:00:41,837 --> 00:00:47,143
+Progress shows what you practised, and an adaptive skill check measures where you really stand.
+
+9
+00:00:47,343 --> 00:00:52,208
+Install it on a phone and it works offline, or run it in Shiny for a whole class.
+
+10
+00:00:52,708 --> 00:00:54,896
+PolyglotR. Languages, learned.

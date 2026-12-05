@@ -1,0 +1,34 @@
+Package: PolyglotR
+Title: Language Learning with a Path, Flashcards, Practice and Skill Checks
+Version: 2.5.0
+Authors@R: 
+    person("PolyglotR", "maintainers", role = c("aut", "cre"), email = "polyglotr@example.org")
+Description: A language-learning app in the spirit of Duolingo and Rosetta Stone:
+    a gamified path of short lessons (vocabulary, grammar, phonetics, idioms,
+    listening, writing and speaking), flashcards with spaced repetition,
+    personalised practice, a speak-and-listen lab using the browser's speech
+    engines, and progress monitoring with an adaptive skill check (item response
+    theory, confidence calibration, PDF reports) and a class dashboard. Ships as
+    a Shiny app (profiles stored on the server, skill checks graded by the
+    server) and as a single standalone HTML file that works offline. Ten
+    languages are taught, each to speakers of the other nine (English, Mandarin
+    Chinese, Portuguese, Hindi, Spanish, French, Arabic, German, Russian and
+    Hebrew), with songs and films mixed to the learner's level, learners' own
+    content corrections and an optional natural voice service; the curriculum is
+    a set of tab-separated files with one column per language.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports:
+    jsonlite,
+    shiny (>= 1.7.0),
+    stats,
+    utils
+Suggests:
+    curl,
+    htmltools,
+    pkgload,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Language: en-GB
+Config/roxygen2/version: 8.0.0
