@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx="0.72" cy="0" r="1.15">
+      <stop offset="0" stop-color="#1d1a38"/>
+      <stop offset="0.62" stop-color="#0b0d16"/>
+    </radialGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2dd4bf"/>
+    </marker>
+    <marker id="arrowGrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#9aa3b8"/>
+    </marker>
+    <style>
+      .title { font-size: 26px; font-weight: 800; fill: #eef0f6; letter-spacing: -0.02em; }
+      .sub { font-size: 13.5px; fill: #9aa3b8; }
+      .panel-title { font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+      .card { fill: #141726; stroke: rgba(255,255,255,0.10); stroke-width: 1; }
+      .h { font-size: 14.5px; font-weight: 700; fill: #eef0f6; }
+      .t { font-size: 12px; fill: #b8bfd0; }
+      .f { font-size: 10.5px; fill: #848ca6; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .num { font-size: 13px; font-weight: 800; fill: #0e1020; }
+      .lab { font-size: 11.5px; font-weight: 700; fill: #2dd4bf; }
+      .labg { font-size: 11px; font-weight: 600; fill: #9aa3b8; }
+      .flow { stroke: #2dd4bf; stroke-width: 2.2; fill: none; }
+      .back { stroke: #9aa3b8; stroke-width: 1.5; fill: none; stroke-dasharray: 5 5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="660" fill="url(#bg)"/>
+
+  <!-- Header & Logo -->
+  <g transform="translate(28 24)">
+    <rect width="38" height="38" rx="10" fill="url(#brand)"/>
+    <circle cx="19" cy="19" r="10.5" fill="none" stroke="#0e1020" stroke-width="2.2"/>
+    <ellipse cx="19" cy="19" rx="4.8" ry="10.5" fill="none" stroke="#0e1020" stroke-width="1.8"/>
+    <line x1="8.5" y1="19" x2="29.5" y2="19" stroke="#0e1020" stroke-width="1.8"/>
+  </g>
+  <text x="80" y="48" class="title">How PolyglotR works</text>
+  <text x="80" y="69" class="sub">One 10-language A1–B2 curriculum and front end shipping as a Shiny app, a single offline HTML file, or an installable PWA</text>
+
+  <!-- 1. Curriculum & Media Sources -->
+  <rect x="28" y="106" width="222" height="418" rx="16" fill="rgba(245,165,36,0.06)" stroke="#f5a524" stroke-opacity="0.45"/>
+  <text x="46" y="136" class="panel-title" fill="#fbbf24">Curriculum &amp; media</text>
+
+  <rect x="44" y="154" width="190" height="106" rx="11" class="card"/>
+  <text x="58" y="178" class="h">TSV curriculum</text>
+  <text x="58" y="198" class="t">10 languages · 90 courses</text>
+  <text x="58" y="216" class="t">42 units · 48.8k IRT items</text>
+  <text x="58" y="244" class="f">inst/extdata/content/*.tsv</text>
+
+  <rect x="44" y="274" width="190" height="108" rx="11" class="card"/>
+  <text x="58" y="298" class="h">Photos &amp; pinyin</text>
+  <text x="58" y="318" class="t">309 CC word photos</text>
+  <text x="58" y="336" class="t">4,023-char ZH→pinyin</text>
+  <text x="58" y="366" class="f">fetch_pictures.py · zh_pinyin</text>
+
+  <rect x="44" y="396" width="190" height="110" rx="11" class="card"/>
+  <text x="58" y="420" class="h">Songs, films &amp; TTS</text>
+  <text x="58" y="440" class="t">LRCLIB · MyMemory · Subs</text>
+  <text x="58" y="458" class="t">Optional Kokoro neural TTS</text>
+  <text x="58" y="490" class="f">dev/tts_server.py</text>
+
+  <!-- 2. Build & Learning Engine -->
+  <rect x="290" y="106" width="398" height="418" rx="18" fill="rgba(129,140,248,0.07)" stroke="#818cf8" stroke-opacity="0.55"/>
+  <text x="310" y="136" class="panel-title" fill="#a5b4fc">Build &amp; learning engine</text>
+
+  <g>
+    <rect x="310" y="154" width="358" height="106" rx="12" class="card"/>
+    <circle cx="334" cy="197" r="13" fill="#a5b4fc"/>
+    <text x="334" y="202" class="num" text-anchor="middle">1</text>
+    <text x="358" y="182" class="h">Build &amp; validate</text>
+    <text x="358" y="202" class="t">Validates all 10 languages &amp; 1,289 UI strings</text>
+    <text x="358" y="219" class="t">(incl. RTL); compiles curriculum.json &amp; keys</text>
+    <text x="358" y="246" class="f">data-raw/build.R · dev/i18n/ui.py</text>
+  </g>
+  <g>
+    <rect x="310" y="274" width="358" height="108" rx="12" class="card"/>
+    <circle cx="334" cy="318" r="13" fill="#a5b4fc"/>
+    <text x="334" y="323" class="num" text-anchor="middle">2</text>
+    <text x="358" y="302" class="h">Adaptive &amp; speech engine</text>
+    <text x="358" y="322" class="t">SM-2 flashcards, 3PL IRT skill check (0–10 + CEFR),</text>
+    <text x="358" y="339" class="t">YIN F0 Mandarin tone coach &amp; R ↔ JS parity</text>
+    <text x="358" y="368" class="f">srcjs/js/ · R/ · parity.json</text>
+  </g>
+  <g>
+    <rect x="310" y="396" width="358" height="110" rx="12" class="card"/>
+    <circle cx="334" cy="441" r="13" fill="#2dd4bf"/>
+    <text x="334" y="446" class="num" text-anchor="middle">3</text>
+    <text x="358" y="424" class="h">Server sync &amp; analytics</text>
+    <text x="358" y="444" class="t">Multi-device profile merge, verified grading,</text>
+    <text x="358" y="461" class="t">class dashboard, salted pg_engagement() logs</text>
+    <text x="358" y="492" class="f">pg_handle() · user_data/ (profiles, checks, csv)</text>
+  </g>
+  <path d="M489 260 v14" class="flow" marker-end="url(#arrow)"/>
+  <path d="M489 382 v14" class="flow" marker-end="url(#arrow)"/>
+
+  <!-- 3. Three Delivery Modes -->
+  <rect x="796" y="106" width="376" height="418" rx="18" fill="rgba(20,184,166,0.07)" stroke="#14b8a6" stroke-opacity="0.55"/>
+  <text x="816" y="136" class="panel-title" fill="#5eead4">Three delivery modes</text>
+
+  <rect x="816" y="154" width="336" height="114" rx="12" class="card"/>
+  <text x="834" y="180" class="h">Shiny app</text>
+  <text x="834" y="200" class="t">PolyglotR::run_app() / app.R (Posit Connect)</text>
+  <text x="834" y="218" class="t">Server profiles, verified checks, media/TTS proxy</text>
+  <text x="834" y="252" class="f">inst/app/www/polyglotr.{js,css}</text>
+
+  <rect x="816" y="282" width="336" height="104" rx="12" class="card"/>
+  <text x="834" y="308" class="h">Standalone offline HTML</text>
+  <text x="834" y="328" class="t">pg_export_html() — one 5.5 MB file for all 10</text>
+  <text x="834" y="346" class="t">languages (localStorage); email or USB-ready</text>
+  <text x="834" y="372" class="f">inst/standalone/polyglotr.html</text>
+
+  <rect x="816" y="400" width="336" height="106" rx="12" fill="rgba(129,140,248,0.09)" stroke="#818cf8" stroke-opacity="0.55"/>
+  <text x="834" y="426" class="h">Installable PWA</text>
+  <text x="834" y="446" class="t">pg_export_pwa() — Add to Home Screen on phone,</text>
+  <text x="834" y="464" class="t">bottom tab bar &amp; service worker offline lessons</text>
+  <text x="834" y="492" class="f">inst/pwa/ (manifest, sw.js, icons)</text>
+
+  <!-- Inter-column arrows -->
+  <path d="M250 268 C 268 268, 274 268, 290 268" class="flow" marker-end="url(#arrow)"/>
+  <path d="M688 207 C 736 207, 744 207, 796 207" class="flow" marker-end="url(#arrow)"/>
+  <text x="742" y="193" class="lab" text-anchor="middle">Shiny bundle</text>
+
+  <path d="M688 328 C 736 328, 744 334, 796 334" class="flow" marker-end="url(#arrow)"/>
+  <text x="742" y="318" class="lab" text-anchor="middle">5.5 MB HTML</text>
+
+  <path d="M688 448 C 736 448, 744 453, 796 453" class="flow" marker-end="url(#arrow)"/>
+  <text x="742" y="438" class="lab" text-anchor="middle">PWA folder</text>
+
+  <path d="M796 128 C 756 96, 718 96, 688 122" class="back" marker-end="url(#arrowGrey)"/>
+  <text x="742" y="92" class="labg" text-anchor="middle">input$pg_msg / pg-msg (autosave, edits, checks)</text>
+
+  <!-- 4. Bottom Strip -->
+  <rect x="290" y="550" width="882" height="84" rx="18" fill="rgba(244,114,182,0.07)" stroke="#f472b6" stroke-opacity="0.5"/>
+  <text x="312" y="579" class="panel-title" fill="#f9a8d4">Automated verification &amp; coverage</text>
+  <text x="312" y="602" class="t">dev/tests/run_all.sh checks 91,666 lessons (1.16M exercises), 240 tone utterances, 10 UI languages (RTL) &amp; Playwright E2E</text>
+  <text x="312" y="620" class="t">Runs in webR + Node + Playwright without a local R install; full devtools::test() suite included</text>
+  <path d="M489 524 v26" class="flow" marker-end="url(#arrow)"/>
+  <rect x="1002" y="567" width="150" height="50" rx="10" class="card"/>
+  <text x="1077" y="589" class="h" text-anchor="middle">94.2% R · 92.9% JS</text>
+  <text x="1077" y="606" class="t" text-anchor="middle">statement / line cov</text>
+</svg>
