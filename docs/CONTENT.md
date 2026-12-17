@@ -121,8 +121,7 @@ All ten languages of `languages.tsv` are taught since 2.5. Adding an eleventh (s
 4. Build. The validator lists everything still missing. Right-to-left scripts are declared with
    `dir = rtl`.
 5. The front-end needs a locale for numbers and dates in `srcjs/js/05-i18n.js`, and, when the script
-   has marks or letters that typed answers should ignore, a line in the folding rules (`fold()` and `normText()` in
-   `srcjs/js/20-engine.js`, `pg_fold()` in `R/utils.R` and `pg_norm_text()` in `R/engine.R`, kept identical by the
+must   `srcjs/js/20-engine.js`, `pg_fold()` in `R/utils.R` and `pg_norm_text()` in `R/engine.R`, kept identical by the
    parity fixture).
    Speech uses the device's voices (matched by `bcp47`) and, when configured, the natural voice service;
    the skill check, PDF reports and the class dashboard need no change.
