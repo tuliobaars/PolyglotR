@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PolyglotR — Offline Study Studio &amp; Adaptive Assessment</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">PR</span>
+      <div>
+        <h1>PolyglotR Study Studio</h1>
+        <p class="subtitle">100% Offline &middot; Zero-LLM &middot; Confidence-Staked IRT Assessment</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span id="mode-badge" class="badge">Offline Local</span>
+      <button id="btn-export-html" class="btn btn-secondary" type="button">Export Portable HTML</button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Workspace Views">
+    <button class="tab active" data-tab="notebook" role="tab" aria-selected="true">Sources &amp; Search</button>
+    <button class="tab" data-tab="graph" role="tab" aria-selected="false">Concept Map</button>
+    <button class="tab" data-tab="guide" role="tab" aria-selected="false">Study Guide &amp; Script</button>
+    <button class="tab" data-tab="flashcards" role="tab" aria-selected="false">Flashcards</button>
+    <button class="tab" data-tab="quiz" role="tab" aria-selected="false">Adaptive Quiz</button>
+    <button class="tab" data-tab="team" role="tab" aria-selected="false">Team &amp; Interview</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: Notebook & Sources -->
+    <section id="tab-notebook" class="panel active">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Ingest Local Markdown</h2>
+          <label class="field">
+            <span>Notebook Title</span>
+            <input id="ingest-title" type="text" value="Study Notes" placeholder="Notebook title">
+          </label>
+          <label class="field">
+            <span>Markdown Content</span>
+            <textarea id="ingest-md" rows="7" placeholder="# Topic&#10;**Term**: Definition..."></textarea>
+          </label>
+          <button id="btn-ingest" class="btn btn-primary" type="button">Compile Study Pack</button>
+          <p id="ingest-status" class="muted" aria-live="polite"></p>
+        </div>
+
+        <div class="card">
+          <h2>Offline BM25 Search</h2>
+          <div class="search-row">
+            <input id="search-input" type="search" placeholder="Search concepts, symbols, or definitions...">
+            <button id="btn-search" class="btn btn-primary" type="button">Search</button>
+          </div>
+          <div id="search-results" class="list"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Grounded Source Reader</h2>
+        <div id="sources-list" class="list"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: Concept Map -->
+    <section id="tab-graph" class="panel">
+      <div class="card">
+        <h2>Interactive Concept &amp; Call Graph</h2>
+        <p class="muted">Click any node to inspect its weight, connections, and SHA-256 source provenance.</p>
+        <div class="graph-layout">
+          <svg id="concept-svg" viewBox="0 0 720 420" role="img" aria-label="Concept Dependency Graph"></svg>
+          <aside id="node-inspector" class="inspector">
+            <h3>Node Inspector</h3>
+            <p class="muted">Select a concept or code symbol node on the graph.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: Study Guide & Two-Voice Script -->
+    <section id="tab-guide" class="panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>TextRank Grounded Summary</h2>
+          <ul id="summary-list" class="bullets"></ul>
+        </div>
+        <div class="card">
+          <h2>Cross-Language Idiom Matrix</h2>
+          <div id="idioms-list" class="list"></div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Two-Voice Study-Guide Script (Host &amp; Expert)</h2>
+        <div id="script-list" class="dialogue"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Flashcards -->
+    <section id="tab-flashcards" class="panel">
+      <div class="card flashcard-shell">
+        <div class="fc-header">
+          <h2>Grounded Flashcards</h2>
+          <span id="fc-counter" class="badge">0 / 0</span>
+        </div>
+        <div id="fc-card" class="flashcard" tabindex="0" role="button" aria-label="Flip flashcard">
+          <div id="fc-category" class="fc-cat"></div>
+          <div id="fc-content" class="fc-body">No flashcards loaded yet.</div>
+          <div id="fc-citation" class="fc-cit"></div>
+        </div>
+        <div class="fc-controls">
+          <button id="btn-fc-flip" class="btn btn-secondary" type="button">Flip Card</button>
+          <button id="btn-fc-again" class="btn btn-danger" type="button">Review Again</button>
+          <button id="btn-fc-good" class="btn btn-primary" type="button">Knew It</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: Confidence-Staked Adaptive Quiz -->
+    <section id="tab-quiz" class="panel">
+      <div id="quiz-setup" class="card">
+        <h2>Start Confidence-Staked Adaptive Exam</h2>
+        <div class="grid-3">
+          <label class="field">
+            <span>Learner Name</span>
+            <input id="quiz-learner" type="text" value="Alex">
+          </label>
+          <label class="field">
+            <span>Team</span>
+            <input id="quiz-team" type="text" value="Core">
+          </label>
+          <label class="field">
+            <span>Predicted Self-Rating (0–10)</span>
+            <input id="quiz-self-rating" type="number" min="0" max="10" step="0.5" value="7.0">
+          </label>
+        </div>
+        <button id="btn-quiz-start" class="btn btn-primary" type="button">Begin Adaptive Exam</button>
+      </div>
+
+      <div id="quiz-active" class="card hidden">
+        <div class="quiz-meta">
+          <span id="quiz-progress" class="badge">Item 1</span>
+          <span id="quiz-theta" class="badge">Theta: 0.000</span>
+        </div>
+        <h3 id="quiz-prompt"></h3>
+        <pre id="quiz-code" class="code-block hidden"></pre>
+        <div id="quiz-options" class="options"></div>
+        <div class="confidence-bar">
+          <label for="quiz-confidence">Confidence Stake: <strong id="quiz-conf-label">70%</strong></label>
+          <input id="quiz-confidence" type="range" min="10" max="98" value="70">
+        </div>
+        <div class="quiz-actions">
+          <button id="btn-quiz-submit" class="btn btn-primary" type="button">Submit Answer</button>
+          <button id="btn-quiz-dk" class="btn btn-secondary" type="button">Don't Know (0 Penalty)</button>
+          <button id="btn-quiz-finish" class="btn btn-danger" type="button">Finish &amp; View Reality Check</button>
+        </div>
+        <div id="quiz-feedback" class="feedback hidden" aria-live="polite"></div>
+        <button id="btn-quiz-next" class="btn btn-primary hidden" type="button">Next Adaptive Item</button>
+      </div>
+
+      <div id="quiz-report" class="card hidden">
+        <h2>Reality-Check Calibration Report</h2>
+        <p id="report-summary"></p>
+        <svg id="gap-chart" viewBox="0 0 640 240" role="img" aria-label="Predicted vs Demonstrated Gap Chart"></svg>
+        <div id="report-table"></div>
+      </div>
+    </section>
+
+    <!-- TAB 6: Team & Interview Dashboard -->
+    <section id="tab-team" class="panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Cohort Skill Gaps</h2>
+          <button id="btn-refresh-team" class="btn btn-secondary" type="button">Refresh Cohort</button>
+          <div id="cohort-summary" class="list"></div>
+        </div>
+        <div class="card">
+          <h2>Structured Interview Mode</h2>
+          <label class="field">
+            <span>Candidate Name</span>
+            <input id="iv-candidate" type="text" placeholder="Candidate name">
+          </label>
+          <label class="field">
+            <span>Interviewer(s)</span>
+            <input id="iv-interviewers" type="text" placeholder="Panel names">
+          </label>
+          <label class="field">
+            <span>Rubric Rating (0–5)</span>
+            <input id="iv-score" type="number" min="0" max="5" step="0.5" value="4.0">
+          </label>
+          <button id="btn-iv-save" class="btn btn-primary" type="button">Record Interview Grade</button>
+          <div id="interviews-list" class="list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--POLYGLOTR:BUNDLE-->
+  <script src="/app.js"></script>
+</body>
+</html>

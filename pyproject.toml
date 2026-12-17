@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyglotr"
+version = "2.0.0"
+description = "Offline Zero-LLM Polyglot Study Studio & Confidence-Staked Adaptive Assessment Platform"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "playwright>=1.44",
+]
+
+[project.scripts]
+polyglotr = "polyglotr.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["polyglotr*"]
+
+[tool.setuptools.package-data]
+polyglotr = ["web/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
