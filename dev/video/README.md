@@ -1,7 +1,8 @@
-# The PolyglotR films: how they are made
+# Optional Media Tooling (`dev/video`)
 
-The pipeline comes from QuantSkill's `dev/video` (deterministic capture, a small motion-graphics
-engine, synthesised music and voice-over), adapted to PolyglotR: new shots, timelines and script.
+> **Optional tooling:** `dev/video/` is standalone video-production tooling retained for rendering demo clips into `media/`. It is not imported by `polyglotr` and is not required to run or test the Python Study Studio.
+
+The pipeline comes from deterministic browser capture, a small motion-graphics engine, synthesised music and voice-over.
 
 ```sh
 python3 -m pip install -r dev/video/requirements.txt     # + ffmpeg, node and Playwright's Chromium

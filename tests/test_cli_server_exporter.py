@@ -32,14 +32,14 @@ def test_studio_api_and_portable_exporter(tmp_path: Path):
         assert len(payload["items"]) >= 2
         assert len(studio.search("Brier Score")) >= 1
 
-        sess = studio.start_exam("Tulio", self_ratings={payload["items"][0]["category_id"]: 7.0}, team="R&D")
+        sess = studio.start_exam("LearnerA", self_ratings={payload["items"][0]["category_id"]: 7.0}, team="R&D")
         q1 = studio.next_question(sess["session_id"])
         assert q1 is not None
         sub = studio.submit_answer(sess["session_id"], q1["id"], {"choice": 0}, confidence=0.8)
         assert "theta" in sub and "brier" in sub
 
         fin = studio.finish_exam(sess["session_id"])
-        assert "Calibration Report: Tulio" in fin["report_html"]
+        assert "Calibration Report: LearnerA" in fin["report_html"]
 
         out_html = export_portable_html(payload, tmp_path / "portable.html")
         text = out_html.read_text(encoding="utf-8")

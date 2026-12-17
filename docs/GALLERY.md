@@ -1,65 +1,21 @@
-# PolyglotR Screenshot Gallery & Demo Films
+# PolyglotR Study Studio Workspace Overview
 
-A complete visual walkthrough of all 39 screens in PolyglotR, captured from the standalone page by `dev/screens.py` with a scripted learner (simulated activity history and device voices; the picture round uses the four shipped sample photos).
+The offline browser studio (`polyglotr/web/index.html`, `styles.css`, `app.js`) runs with zero external CDNs in two modes:
 
-## Demo films
+1. **Local Server Mode** (`python -m polyglotr serve ...`): Backed by the Python stdlib HTTP server and SQLite persistence (`TeamStore`).
+2. **Portable Single-File HTML Mode** (`python -m polyglotr compile ... --out bundle.html`): Self-contained HTML file with embedded CSS, Vanilla JS, study pack, and local JS 3PL IRT EAP scoring engine.
 
-Made from the real app by `dev/video/` (see [media/README.md](../media/README.md)):
+## Workspace Views
 
-| Language | Teaser (30s) | Demo with voice-over (60s) | Captions (`.srt`) |
-|---|---|---|---|
-| **English** | [PolyglotR_teaser_30s.mp4](../media/PolyglotR_teaser_30s.mp4) | [PolyglotR_demo_60s.mp4](../media/PolyglotR_demo_60s.mp4) | [English captions](../media/PolyglotR_demo_60s.srt) |
-| **Português (Brasil)** | [Poster](../media/PolyglotR_teaser_30s_pt-BR_poster.jpg) | [Poster](../media/PolyglotR_demo_60s_pt-BR_poster.jpg) | [Legendas PT-BR](../media/PolyglotR_demo_60s_pt-BR.srt) |
-| **עברית (Hebrew)** | [Poster](../media/PolyglotR_teaser_30s_he_poster.jpg) | [Poster](../media/PolyglotR_demo_60s_he_poster.jpg) | [כתוביות](../media/PolyglotR_demo_60s_he.srt) |
+| Tab | Capabilities |
+|---|---|
+| **Sources & Search** | Inline Markdown ingestion, grounded source chunk reader with SHA-256 provenance badges, and offline Okapi BM25 search. |
+| **Concept Map** | Interactive SVG concept co-occurrence and code call graph with clickable node inspection (kind, weight, source citation). |
+| **Study Guide & Script** | TextRank extractive summary bullets with citations, cross-language idiom comparison matrix, and deterministic two-voice (Host/Expert) study-guide dialogue. |
+| **Flashcards** | Interactive flip cards generated from definitions, code symbols, and cross-language idioms with recall controls. |
+| **Adaptive Quiz** | Confidence-staked 3PL IRT exam with live $\theta$ display, confidence slider, honest "Don't Know (0 Penalty)" pass, Brier/staked feedback, and an inline SVG predicted-vs-demonstrated reality-check gap chart. |
+| **Team & Interview** | SQLite-backed cohort skill-gap summary by category and structured interview rubric grader. |
 
----
+## Optional Demo Media Tooling
 
-## Landing, setup & objectives
-
-| | | |
-|---|---|---|
-| ![Product page](../man/figures/landing.jpg)<br>**Product page & 10-language picker** | ![Hebrew landing dark](../man/figures/landing-he.jpg)<br>**Hebrew browser (RTL dark mode)** | ![Choosing objectives](../man/figures/setup-objectives.jpg)<br>**Choosing learning objectives** |
-| ![The plan](../man/figures/setup-plan.jpg)<br>**Weekly pace & study plan** | ![Positioning test](../man/figures/positioning.jpg)<br>**Positioning test result** | ![Home](../man/figures/home.jpg)<br>**Home with objective readiness** |
-
-## Path, lessons & role-play
-
-| | | |
-|---|---|---|
-| ![Path with objectives](../man/figures/path.jpg)<br>**Objective-driven path** | ![A lesson](../man/figures/lesson.jpg)<br>**Interactive lesson** | ![Feedback with the rule](../man/figures/lesson-feedback.jpg)<br>**Instant feedback with grammar rule** |
-| ![Role-play](../man/figures/roleplay.jpg)<br>**Role-play dialogue** | ![Guidebook](../man/figures/guidebook.jpg)<br>**Unit guidebook** | ![Picture round](../man/figures/lesson-photos.jpg)<br>**Word photo immersion round** |
-
-## Vocabulary, flashcards & practice
-
-| | | |
-|---|---|---|
-| ![Vocabulary](../man/figures/vocabulary.jpg)<br>**Vocabulary book (4 skill marks)** | ![Chinese larger characters](../man/figures/vocabulary-zh.jpg)<br>**Larger Chinese characters** | ![HSK progress](../man/figures/hsk.jpg)<br>**Mandarin HSK 1–2 progress** |
-| ![Flashcards](../man/figures/flashcards.jpg)<br>**SM-2 spaced repetition flashcards** | ![Practice](../man/figures/practice.jpg)<br>**Personalised practice modes** | ![Idioms](../man/figures/idioms.jpg)<br>**Idioms & literal meanings** |
-
-## Speak & listen, tones & character tracing
-
-| | | |
-|---|---|---|
-| ![Speak & listen](../man/figures/speak.jpg)<br>**Listening lab & dialogues** | ![Mandarin tones](../man/figures/tones.jpg)<br>**Mandarin tone chart** | ![Tracing characters](../man/figures/trace.jpg)<br>**Tracing Chinese characters** |
-| ![Tone coach](../man/figures/tone-coach.jpg)<br>**Tone coach (voice pitch contour)** | ![Tones in pinyin](../man/figures/tone-feedback.jpg)<br>**Sounds & tones scored separately** | ![Natural voice settings](../man/figures/settings-voice.jpg)<br>**Voice naturalness & neural TTS** |
-
-## Ten languages, scripts & RTL
-
-| | | |
-|---|---|---|
-| ![Arabic RTL interface](../man/figures/rtl-arabic.jpg)<br>**Interface in Arabic (RTL)** | ![Arabic lesson](../man/figures/lesson-arabic.jpg)<br>**Learning Arabic (RTL + romanisation)** | ![Hindi lesson](../man/figures/lesson-hindi.jpg)<br>**Learning Hindi (IAST)** |
-| ![Spanish grammar note](../man/figures/grammar-note-spanish.jpg)<br>**Spanish grammar note** | | |
-
-## Songs & films and learner content edits
-
-| | | |
-|---|---|---|
-| ![Songs & films library](../man/figures/media-library.jpg)<br>**Songs & films library** | ![Mixing slider](../man/figures/media-player.jpg)<br>**Lyrics mixed to your level + word gloss** | ![Edit content warning](../man/figures/edit-warning.jpg)<br>**Edit content: confirmation warning** |
-| ![Correcting a word](../man/figures/edit-content.jpg)<br>**Personal content correction** | | |
-
-## Progress, class dashboard, settings & mobile PWA
-
-| | | |
-|---|---|---|
-| ![Progress](../man/figures/progress.jpg)<br>**Progress, radar & PDF export** | ![Class dashboard](../man/figures/class.jpg)<br>**Teacher class dashboard** | ![Performance](../man/figures/performance.jpg)<br>**Settings: performance & auto-lite** |
-| ![Audio settings](../man/figures/settings-audio.jpg)<br>**Speed pill, sound effects & mute** | ![Your usage](../man/figures/usage.jpg)<br>**Your usage summary** | ![Phone path dark](../man/figures/phone-path.jpg)<br>**Phone view (dark mode)** |
-| ![Installable PWA on phone](../man/figures/phone-app.jpg)<br>**Installable phone PWA** | | |
+Pre-rendered promotional clips in `media/` and the video-rendering scripts in `dev/video/` are **optional standalone tooling** and are not required to build, run, or test the Python Study Studio.
